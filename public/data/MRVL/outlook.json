@@ -1,0 +1,108 @@
+{
+    "id": "MRVL",
+    "name": "邁威爾科技",
+    "unit": "美元",
+    "source": "Yahoo Finance 44 位分析師共識（2026-11-01）；公司財報",
+    "updatedAt": "2026-11-28",
+    "note": "財年 1 月底結算；AI 客製化晶片（XPU/ASIC）、資料中心光互連與網通晶片；EPS 為 Non-GAAP，以財年（FY）標示",
+    "years": [
+        {
+            "year": "FY2026",
+            "status": "actual",
+            "revenue": "~8.2",
+            "revenueGrowth": "+42%",
+            "eps": "~2.84",
+            "epsGrowth": "",
+            "grossMargin": "~52%",
+            "priceLow": "47",
+            "priceMid": "79",
+            "priceHigh": "122",
+            "pe": "~28x",
+            "dividend": "$0.06 季",
+            "drivers": [
+                "資料中心（AI 客製化晶片、光 DSP）營收占比持續攀升",
+                "與雲端大廠合作的客製化 XPU 專案陸續量產",
+                "財年營收由 $57.7 億成長至 $81.9 億"
+            ],
+            "risks": [
+                "客戶集中於少數雲端大廠，專案時程影響營收",
+                "年度股價波動劇烈（$47~$122）"
+            ]
+        },
+        {
+            "year": "FY2027",
+            "status": "forecast",
+            "revenue": "~12.1",
+            "revenueGrowth": "+47%",
+            "eps": "~4.22",
+            "epsGrowth": "+49%",
+            "grossMargin": "~52%",
+            "priceLow": "170",
+            "priceMid": "240",
+            "priceHigh": "320",
+            "pe": "~57x",
+            "dividend": "$0.06 季",
+            "drivers": [
+                "共識 EPS $3.92~4.61，營收 $119~124 億",
+                "FQ3（至 10 月）EPS 共識 $1.10，營收 $31.5 億（+52%）",
+                "AI 客製化晶片與光互連產品線放量",
+                "今年股價自 $71 低點反彈，最高曾達 $330"
+            ],
+            "risks": [
+                "股價已自高點回落，AI 概念股評價波動大",
+                "毛利率受客製化晶片產品組合稀釋"
+            ]
+        },
+        {
+            "year": "FY2028",
+            "status": "forecast",
+            "revenue": "~19.7",
+            "revenueGrowth": "+63%",
+            "eps": "~7.33",
+            "epsGrowth": "+74%",
+            "grossMargin": "~53%",
+            "priceLow": "230",
+            "priceMid": "340",
+            "priceHigh": "450",
+            "pe": "~46x",
+            "dividend": "$0.06 季",
+            "drivers": [
+                "共識 EPS $6.22~8.21，營收 $181~220 億",
+                "分析師 12 個月目標價 $230~$450，均值約 $341",
+                "新一代客製化 AI 加速器量產貢獻營收"
+            ],
+            "risks": [
+                "預估成長率極高，任何專案延遲都可能造成估值修正",
+                "與 Broadcom 等同業在客製化晶片的競爭"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "MRVL",
+        "currency": "USD",
+        "currentPrice": 140.54,
+        "targetMeanPrice": 292.58282,
+        "targetLowPrice": 175,
+        "targetHighPrice": 450,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 39,
+        "grossMargins": 0.52216,
+        "profitMargins": 0.27934998,
+        "returnOnEquity": 0.16523,
+        "revenueGrowth": 0.365,
+        "earningsGrowth": 0.5,
+        "forwardEps": 7.3942,
+        "trailingEps": 3.04,
+        "forwardPE": 19.006788,
+        "trailingPE": 46.230263,
+        "dividendRate": 0.24,
+        "dividendYield": 0.0017,
+        "currentYearEpsAvg": 4.21908,
+        "currentYearRevenueAvg": 12071264970,
+        "nextYearEpsAvg": 7.3942,
+        "nextYearRevenueAvg": 19825598500,
+        "currentYearEndDate": "Sun Jan 31",
+        "nextYearEndDate": "Mon Jan 31",
+        "fetchedAt": "2026-11-28T21:37:23.601Z"
+    }
+}

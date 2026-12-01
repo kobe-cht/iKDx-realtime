@@ -1,0 +1,330 @@
+[
+  {
+    "CashDividendPaymentDate": "2023-08-14",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2023-07-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2023-07-25"
+  },
+  {
+    "CashDividendPaymentDate": "2023-09-12",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2023-08-17",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2023-08-23"
+  },
+  {
+    "CashDividendPaymentDate": "2023-10-18",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2023-09-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2023-09-25"
+  },
+  {
+    "CashDividendPaymentDate": "2023-11-17",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2023-10-24",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2023-10-30"
+  },
+  {
+    "CashDividendPaymentDate": "2023-12-15",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2023-11-21",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2023-11-27"
+  },
+  {
+    "CashDividendPaymentDate": "2024-01-15",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2023-12-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2023-12-25"
+  },
+  {
+    "CashDividendPaymentDate": "2024-02-22",
+    "CashEarningsDistribution": 0.13,
+    "CashExDividendTradingDate": "2024-01-18",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-01-24"
+  },
+  {
+    "CashDividendPaymentDate": "2024-03-26",
+    "CashEarningsDistribution": 0.13,
+    "CashExDividendTradingDate": "2024-02-29",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-03-06"
+  },
+  {
+    "CashDividendPaymentDate": "2024-04-16",
+    "CashEarningsDistribution": 0.13,
+    "CashExDividendTradingDate": "2024-03-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-03-25"
+  },
+  {
+    "CashDividendPaymentDate": "2024-05-20",
+    "CashEarningsDistribution": 0.2,
+    "CashExDividendTradingDate": "2024-04-23",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-04-29"
+  },
+  {
+    "CashDividendPaymentDate": "2024-06-17",
+    "CashEarningsDistribution": 0.2,
+    "CashExDividendTradingDate": "2024-05-21",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-05-27"
+  },
+  {
+    "CashDividendPaymentDate": "2024-07-16",
+    "CashEarningsDistribution": 0.2,
+    "CashExDividendTradingDate": "2024-06-20",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-06-26"
+  },
+  {
+    "CashDividendPaymentDate": "2024-08-12",
+    "CashEarningsDistribution": 0.18,
+    "CashExDividendTradingDate": "2024-07-17",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-07-23"
+  },
+  {
+    "CashDividendPaymentDate": "2024-09-13",
+    "CashEarningsDistribution": 0.18,
+    "CashExDividendTradingDate": "2024-08-20",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-08-26"
+  },
+  {
+    "CashDividendPaymentDate": "2024-10-16",
+    "CashEarningsDistribution": 0.16,
+    "CashExDividendTradingDate": "2024-09-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-09-25"
+  },
+  {
+    "CashDividendPaymentDate": "2024-11-15",
+    "CashEarningsDistribution": 0.14,
+    "CashExDividendTradingDate": "2024-10-22",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-10-28"
+  },
+  {
+    "CashDividendPaymentDate": "2024-12-13",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2024-11-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-11-25"
+  },
+  {
+    "CashDividendPaymentDate": "2025-01-14",
+    "CashEarningsDistribution": 0.05,
+    "CashExDividendTradingDate": "2024-12-18",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-12-24"
+  },
+  {
+    "CashDividendPaymentDate": "2025-02-17",
+    "CashEarningsDistribution": 0.05,
+    "CashExDividendTradingDate": "2025-01-16",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-01-22"
+  },
+  {
+    "CashDividendPaymentDate": "2025-03-18",
+    "CashEarningsDistribution": 0.05,
+    "CashExDividendTradingDate": "2025-02-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-02-25"
+  },
+  {
+    "CashDividendPaymentDate": "2025-04-16",
+    "CashEarningsDistribution": 0.05,
+    "CashExDividendTradingDate": "2025-03-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-03-25"
+  },
+  {
+    "CashDividendPaymentDate": "2025-05-19",
+    "CashEarningsDistribution": 0.05,
+    "CashExDividendTradingDate": "2025-04-22",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-04-28"
+  },
+  {
+    "CashDividendPaymentDate": "2025-06-16",
+    "CashEarningsDistribution": 0.07,
+    "CashExDividendTradingDate": "2025-05-20",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-05-26"
+  },
+  {
+    "CashDividendPaymentDate": "2025-07-14",
+    "CashEarningsDistribution": 0.07,
+    "CashExDividendTradingDate": "2025-06-18",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-06-24"
+  },
+  {
+    "CashDividendPaymentDate": "2025-08-12",
+    "CashEarningsDistribution": 0.07,
+    "CashExDividendTradingDate": "2025-07-17",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-07-23"
+  },
+  {
+    "CashDividendPaymentDate": "2025-09-12",
+    "CashEarningsDistribution": 0.08,
+    "CashExDividendTradingDate": "2025-08-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-08-25"
+  },
+  {
+    "CashDividendPaymentDate": "2025-10-15",
+    "CashEarningsDistribution": 0.08,
+    "CashExDividendTradingDate": "2025-09-17",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-09-23"
+  },
+  {
+    "CashDividendPaymentDate": "2025-11-14",
+    "CashEarningsDistribution": 0.08,
+    "CashExDividendTradingDate": "2025-10-21",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-10-27"
+  },
+  {
+    "CashDividendPaymentDate": "2025-12-15",
+    "CashEarningsDistribution": 0.09,
+    "CashExDividendTradingDate": "2025-11-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-11-25"
+  },
+  {
+    "CashDividendPaymentDate": "2026-01-14",
+    "CashEarningsDistribution": 0.09,
+    "CashExDividendTradingDate": "2025-12-17",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-12-23"
+  },
+  {
+    "CashDividendPaymentDate": "2026-02-13",
+    "CashEarningsDistribution": 0.1,
+    "CashExDividendTradingDate": "2026-01-20",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-01-26"
+  },
+  {
+    "CashDividendPaymentDate": "2026-03-27",
+    "CashEarningsDistribution": 0.1,
+    "CashExDividendTradingDate": "2026-03-03",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-03-09"
+  },
+  {
+    "CashDividendPaymentDate": "2026-04-15",
+    "CashEarningsDistribution": 0.11,
+    "CashExDividendTradingDate": "2026-03-18",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-03-24"
+  },
+  {
+    "CashDividendPaymentDate": "2026-05-18",
+    "CashEarningsDistribution": 0.13,
+    "CashExDividendTradingDate": "2026-04-21",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-04-27"
+  },
+  {
+    "CashDividendPaymentDate": "2026-06-15",
+    "CashEarningsDistribution": 0.13,
+    "CashExDividendTradingDate": "2026-05-20",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-05-26"
+  },
+  {
+    "CashDividendPaymentDate": "2026-07-13",
+    "CashEarningsDistribution": 0.26,
+    "CashExDividendTradingDate": "2026-06-17",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-06-23"
+  },
+  {
+    "CashDividendPaymentDate": "2026-08-14",
+    "CashEarningsDistribution": 0.38,
+    "CashExDividendTradingDate": "2026-07-21",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-07-27"
+  },
+  {
+    "CashDividendPaymentDate": "2026-09-14",
+    "CashEarningsDistribution": 0.38,
+    "CashExDividendTradingDate": "2026-08-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-08-25"
+  },
+  {
+    "CashDividendPaymentDate": "2026-10-16",
+    "CashEarningsDistribution": 0.38,
+    "CashExDividendTradingDate": "2026-09-17",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-09-23"
+  },
+  {
+    "CashDividendPaymentDate": "2026-11-16",
+    "CashEarningsDistribution": 0.38,
+    "CashExDividendTradingDate": "2026-10-21",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-10-27"
+  },
+  {
+    "CashDividendPaymentDate": "2026-12-14",
+    "CashEarningsDistribution": 0.38,
+    "CashExDividendTradingDate": "2026-11-18",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-11-24"
+  }
+]

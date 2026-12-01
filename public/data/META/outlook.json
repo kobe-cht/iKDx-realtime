@@ -1,0 +1,177 @@
+{
+    "id": "META",
+    "name": "Meta",
+    "unit": "美元",
+    "source": "Erste Group Bank / BofA / stockanalysis.com 62 位分析師共識",
+    "updatedAt": "2026-11-28",
+    "note": "廣告為主要營收；Reality Labs 元宇宙投資長期未獲利",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "~223",
+            "revenueGrowth": "+26%",
+            "eps": "~26.55",
+            "epsGrowth": "+30%",
+            "grossMargin": "~81%",
+            "priceLow": "480",
+            "priceMid": "560",
+            "priceHigh": "650",
+            "pe": "~22x",
+            "dividend": "$0.525 季",
+            "drivers": [
+                "Llama 開源 AI 領導地位",
+                "Instagram/Reels 廣告變現持續強勁",
+                "AI 推薦演算法提升廣告 ROAS"
+            ],
+            "risks": [
+                "Reality Labs 持續鉅額虧損",
+                "TikTok 競爭與監管政策"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "255~262",
+            "revenueGrowth": "+14~18%",
+            "eps": "28~29",
+            "epsGrowth": "+5~9%",
+            "grossMargin": "81~82%",
+            "priceLow": "600",
+            "priceMid": "760",
+            "priceHigh": "900",
+            "pe": "~21x",
+            "dividend": "$0.525 季",
+            "drivers": [
+                "Q2 2026 營收 $60.8B（+28% YoY）超預期",
+                "Instagram/Reels 廣告時長與變現效率持續提升",
+                "AI 推薦演算法持續優化廣告 ROAS",
+                "stockanalysis.com：62 位分析師共識目標價 $754"
+            ],
+            "risks": [
+                "AI 資本支出持續高企，壓縮短期利潤率",
+                "Reality Labs 持續鉅額虧損"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "295~320",
+            "revenueGrowth": "+13~19%",
+            "eps": "30~34",
+            "epsGrowth": "+7~17%",
+            "grossMargin": "81~83%",
+            "priceLow": "650",
+            "priceMid": "800",
+            "priceHigh": "950",
+            "pe": "~24x",
+            "dividend": "$0.55 季",
+            "drivers": [
+                "Erste Group Bank：FY2027 EPS 估 $34.70，高於市場共識 $29.35",
+                "AI 廣告投放效率持續優化，ARPU 成長",
+                "BofA：即使下修目標價，仍反映 Instagram 使用時長成長 10%"
+            ],
+            "risks": [
+                "AI 資本支出效益若不如預期，估值面臨修正（BofA 已示警）",
+                "廣告市場競爭（TikTok/YouTube）"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "335~365",
+            "revenueGrowth": "+12~14%",
+            "eps": "36~40",
+            "epsGrowth": "+15~20%",
+            "grossMargin": "82~83%",
+            "priceLow": "720",
+            "priceMid": "880",
+            "priceHigh": "1,050",
+            "pe": "~23x",
+            "dividend": "$0.58 季",
+            "drivers": [
+                "AI 廣告個人化持續提升轉換率與 ARPU",
+                "Reality Labs 虧損逐步收窄，AI 眼鏡/穿戴裝置商業化初現",
+                "Llama 開源生態鞏固企業/開發者黏著度"
+            ],
+            "risks": [
+                "元宇宙硬體業務長期投資回報仍不確定",
+                "監管風險（隱私法規、反壟斷）"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "375~410",
+            "revenueGrowth": "+11~13%",
+            "eps": "42~47",
+            "epsGrowth": "+15~18%",
+            "grossMargin": "82~84%",
+            "priceLow": "800",
+            "priceMid": "980",
+            "priceHigh": "1,180",
+            "pe": "~22x",
+            "dividend": "$0.62 季",
+            "drivers": [
+                "AI 廣告+訂閱雙引擎成熟，毛利率維持高水準",
+                "AI 眼鏡/穿戴裝置成為第二成長曲線",
+                "Llama 生態系持續擴大企業 AI 應用場景"
+            ],
+            "risks": [
+                "廣告市場成長天花板，需靠新業務接棒",
+                "AI 資本支出週期波動"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "415~455",
+            "revenueGrowth": "+10~11%",
+            "eps": "48~54",
+            "epsGrowth": "+13~15%",
+            "grossMargin": "83~85%",
+            "priceLow": "870",
+            "priceMid": "1,070",
+            "priceHigh": "1,300",
+            "pe": "~21x",
+            "dividend": "$0.66 季",
+            "drivers": [
+                "AI 廣告全面成熟，全球最大社群廣告平台地位穩固",
+                "元宇宙/AR 眼鏡業務進入規模化貢獻期",
+                "股利+回購雙軌，長期股東回報穩健"
+            ],
+            "risks": [
+                "成長率放緩後估值回歸合理區間",
+                "監管環境持續惡化（隱私/反壟斷/內容）"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "META",
+        "currency": "USD",
+        "currentPrice": 628.96,
+        "targetMeanPrice": 842.53656,
+        "targetLowPrice": 650,
+        "targetHighPrice": 1050,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 58,
+        "grossMargins": 0.81034,
+        "profitMargins": 0.31145,
+        "returnOnEquity": 0.32264,
+        "revenueGrowth": 0.261,
+        "earningsGrowth": 2.648,
+        "forwardEps": 35.55798,
+        "trailingEps": 30.31,
+        "forwardPE": 17.688295,
+        "trailingPE": 20.750908,
+        "dividendRate": 2.1,
+        "dividendYield": 0.0033000002,
+        "currentYearEpsAvg": 29.00854,
+        "currentYearRevenueAvg": 256909605020,
+        "nextYearEpsAvg": 33.73591,
+        "nextYearRevenueAvg": 313138927170,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:14.208Z"
+    }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "CashDividendPaymentDate": null,
+    "CashEarningsDistribution": 0,
+    "CashExDividendTradingDate": null,
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "2022-05-19",
+    "date": "2022-05-25"
+  },
+  {
+    "CashDividendPaymentDate": null,
+    "CashEarningsDistribution": 0,
+    "CashExDividendTradingDate": null,
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "2023-05-24",
+    "date": "2023-05-30"
+  }
+]

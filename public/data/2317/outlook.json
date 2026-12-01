@@ -1,0 +1,176 @@
+{
+    "id": "2317",
+    "name": "鴻海",
+    "unit": "新台幣",
+    "source": "Yahoo Finance 分析師共識（20 位）+ 富邦投顧",
+    "updatedAt": "2026-11-28",
+    "note": "EPS/股價單位：新台幣；AI 伺服器代工龍頭，3+3 策略",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "~7,600,000",
+            "revenueGrowth": "+40%",
+            "eps": "~13.9",
+            "epsGrowth": "+35%",
+            "grossMargin": "~6.1%",
+            "priceLow": "150",
+            "priceMid": "200",
+            "priceHigh": "260",
+            "pe": "~19x",
+            "dividend": "NT$7.17",
+            "drivers": [
+                "AI 伺服器代工市占第一，NVIDIA GB200/GB300 主要組裝夥伴",
+                "iPhone 主要組裝廠，維持全球第一 EMS 地位",
+                "電動車（MIH 平台）持續佈局"
+            ],
+            "risks": [
+                "毛利率長期偏低",
+                "蘋果訂單集中度風險"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "8,400,000~9,200,000",
+            "revenueGrowth": "+11~21%",
+            "eps": "18~23",
+            "epsGrowth": "+29~65%",
+            "grossMargin": "6.0~6.5%",
+            "priceLow": "220",
+            "priceMid": "310",
+            "priceHigh": "420",
+            "pe": "~13x",
+            "dividend": "NT$8~10",
+            "drivers": [
+                "股價已站上 NT$260+，分析師目標價均值上修至 NT$348",
+                "GB300 出貨與客戶需求維持暢旺，Q4 展望正常推進",
+                "AI 伺服器占營收比重持續提升，帶動毛利結構改善"
+            ],
+            "risks": [
+                "AI 資本支出集中度風險（少數超大型雲端客戶）",
+                "新台幣升值侵蝕代工毛利"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "9,600,000~10,800,000",
+            "revenueGrowth": "+14~17%",
+            "eps": "22~28",
+            "epsGrowth": "+22~24%",
+            "grossMargin": "6.2~6.8%",
+            "priceLow": "280",
+            "priceMid": "390",
+            "priceHigh": "520",
+            "pe": "~14x",
+            "dividend": "NT$10~13",
+            "drivers": [
+                "下一代 AI 加速卡（Rubin 平台）代工訂單導入",
+                "電動車 MIH 平台商業化進展，第二成長曲線成形",
+                "機器人/自動化製造能力延伸至新客戶"
+            ],
+            "risks": [
+                "EMS 產業毛利率結構性偏低，難以大幅提升",
+                "地緣政治：中國產能佔比與美中貿易關係"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "10,700,000~12,200,000",
+            "revenueGrowth": "+11~13%",
+            "eps": "25~32",
+            "epsGrowth": "+14~15%",
+            "grossMargin": "6.3~7.0%",
+            "priceLow": "320",
+            "priceMid": "440",
+            "priceHigh": "590",
+            "pe": "~14x",
+            "dividend": "NT$12~15",
+            "drivers": [
+                "AI 伺服器代工規模持續擴大，全球產能佈局分散化完成",
+                "電動車代工業務貢獻度提升",
+                "機器人/自動化新業務逐步放量"
+            ],
+            "risks": [
+                "AI 資本支出週期若放緩，訂單能見度下降",
+                "同業競爭（廣達、緯創）搶單壓縮利潤"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "11,700,000~13,400,000",
+            "revenueGrowth": "+9~10%",
+            "eps": "28~36",
+            "epsGrowth": "+12~13%",
+            "grossMargin": "6.5~7.2%",
+            "priceLow": "350",
+            "priceMid": "480",
+            "priceHigh": "640",
+            "pe": "~13x",
+            "dividend": "NT$14~17",
+            "drivers": [
+                "全球 AI 基礎設施代工龍頭地位穩固",
+                "多元化業務（電動車/機器人）貢獻提升整體毛利率",
+                "股利持續成長，長線資金偏好度提升"
+            ],
+            "risks": [
+                "成長率自然放緩，估值回歸合理區間",
+                "客戶集中度風險仍為長期隱憂"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "12,700,000~14,600,000",
+            "revenueGrowth": "+8~9%",
+            "eps": "30~39",
+            "epsGrowth": "+7~8%",
+            "grossMargin": "6.7~7.5%",
+            "priceLow": "380",
+            "priceMid": "520",
+            "priceHigh": "690",
+            "pe": "~13x",
+            "dividend": "NT$16~19",
+            "drivers": [
+                "AI/電動車/機器人三大成長引擎進入成熟期",
+                "全球產能分散化完成，供應鏈韌性提升",
+                "股利穩定成長，機構長線持股比重提高"
+            ],
+            "risks": [
+                "EMS 產業本益比天花板限制估值上升空間",
+                "新興代工廠商（印度/東南亞）競爭加劇"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "2317.TW",
+        "currency": "TWD",
+        "currentPrice": 219,
+        "targetMeanPrice": 340.9,
+        "targetLowPrice": 267,
+        "targetHighPrice": 435,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 20,
+        "grossMargins": 0.06042,
+        "profitMargins": 0.02266,
+        "returnOnEquity": 0.13494,
+        "revenueGrowth": 0.465,
+        "earningsGrowth": 0.338,
+        "forwardEps": 24.35659,
+        "trailingEps": 16.42,
+        "forwardPE": 8.990436,
+        "trailingPE": 13.337394,
+        "dividendRate": 7.17,
+        "dividendYield": 0.0327,
+        "currentYearEpsAvg": 19.43,
+        "currentYearRevenueAvg": 11203480752230,
+        "nextYearEpsAvg": 24.35922,
+        "nextYearRevenueAvg": 14668304847370,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:03.252Z"
+    }
+}

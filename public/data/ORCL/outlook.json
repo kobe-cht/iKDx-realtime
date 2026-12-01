@@ -1,0 +1,189 @@
+{
+    "id": "ORCL",
+    "name": "甲骨文",
+    "unit": "美元",
+    "source": "分析師共識（FactSet/WallStreetZen/Barchart/stockanalysis.com 44位）；管理層指引",
+    "updatedAt": "2026-11-28",
+    "note": "RPO 積壓達 $5,530 億（史上最大）；OCI AI 超級叢集主要供應商；$500B CapEx 承諾",
+    "years": [
+        {
+            "year": "FY2025",
+            "status": "actual",
+            "revenue": "57",
+            "revenueGrowth": "+11%",
+            "eps": "4.40",
+            "epsGrowth": "+13%",
+            "grossMargin": "~72%",
+            "priceLow": "97",
+            "priceMid": "152",
+            "priceHigh": "197",
+            "pe": "~35x",
+            "dividend": "$0.50/季",
+            "drivers": [
+                "雲端轉型加速，OCI 雲端基礎設施成長 +48%",
+                "OpenAI 戰略夥伴，合約積壓（RPO）突破 $140B",
+                "AI 超級叢集（superclusters）建設需求暴增",
+                "連續 4 季 EPS 超預期，執行力獲市場肯定"
+            ],
+            "risks": [
+                "股價從 $346 高點大幅修正，估值重置中",
+                "AWS/Azure 競爭，OCI 市占仍偏小（約 3~4%）"
+            ]
+        },
+        {
+            "year": "FY2026",
+            "status": "actual",
+            "revenue": "74~76",
+            "revenueGrowth": "+30~33%",
+            "eps": "5.97",
+            "epsGrowth": "+36%",
+            "grossMargin": "~73%",
+            "priceLow": "130",
+            "priceMid": "200",
+            "priceHigh": "265",
+            "pe": "~33x",
+            "dividend": "$0.50/季",
+            "drivers": [
+                "⚡ Q4 FY2026 今日（6/10）收盤後公布財報",
+                "Q4 預估：EPS $1.96~2.00，營收 $19.48B（MarketBeat/ChartMill 共識）",
+                "全年 EPS 共識 $5.97（Barchart，年增 +35.7%）",
+                "RPO 合約積壓達 $5,530 億美元（YoY +325%！史上最大）",
+                "雲端基礎設施 OCI 收入上季成長 +84%",
+                "Meta/NVIDIA/OpenAI 相繼簽訂長期大合約",
+                "52 位分析師平均目標價：$251.66~263.62"
+            ],
+            "risks": [
+                "$500 億 CapEx 承諾（FY2026）大幅壓縮 FCF",
+                "RPO 積壓能否如期轉換為實際營收（關鍵觀察點）",
+                "股價 ~$192，仍低於 $346 歷史高點（-44%）"
+            ]
+        },
+        {
+            "year": "FY2027",
+            "status": "forecast",
+            "revenue": "88~92",
+            "revenueGrowth": "+19~21%",
+            "eps": "8.14",
+            "epsGrowth": "+36%",
+            "grossMargin": "~74%",
+            "priceLow": "185",
+            "priceMid": "265",
+            "priceHigh": "330",
+            "pe": "~33x",
+            "dividend": "$0.54/季",
+            "drivers": [
+                "🎯 管理層正式上調 FY2027 營收目標至 $900 億（重大里程碑）",
+                "WallStreetZen 分析師 EPS 共識 $8.14（最高 $9.72）",
+                "RPO $5,530 億積壓大量轉換為 FY2027-FY2028 營收",
+                "OCI AI 超級叢集產能持續擴大（$500 億 CapEx 回報兌現期）",
+                "企業 Oracle DB→OCI 雲端遷移大規模加速",
+                "Barchart：41 位分析師，29 位「強烈買入」，均值目標 $304"
+            ],
+            "risks": [
+                "FY2027 EPS 成長若僅 +6%（Barchart 預估）恐令市場失望",
+                "CapEx 投入回報確認為最大觀察重點"
+            ]
+        },
+        {
+            "year": "FY2028",
+            "status": "forecast",
+            "revenue": "110~130",
+            "revenueGrowth": "+25~40%",
+            "eps": "11.23",
+            "epsGrowth": "+38%",
+            "grossMargin": "~75%",
+            "priceLow": "240",
+            "priceMid": "310",
+            "priceHigh": "420",
+            "pe": "~28x",
+            "dividend": "$0.58/季",
+            "drivers": [
+                "WallStreetZen EPS 預估 $11.23（最低 $9.85，最高 $13.94）",
+                "RPO 積壓轉換高峰期，現金流大幅改善",
+                "OCI 成為企業 AI 雲端第四極（AWS/Azure/GCP/OCI）",
+                "Oracle Fusion ERP+AI 代理整合，企業客戶黏著度高",
+                "資料庫護城河（數十年企業黏著度）幾乎無可替代"
+            ],
+            "risks": [
+                "EPS 預估離散度極大（$9.85~$13.94），不確定性高",
+                "AI 基礎設施建設週期若觸頂，新合約簽訂放緩"
+            ]
+        },
+        {
+            "year": "FY2029",
+            "status": "forecast",
+            "revenue": "130~160",
+            "revenueGrowth": "+20~25%",
+            "eps": "13~16",
+            "epsGrowth": "+16~42%",
+            "grossMargin": "~75%",
+            "priceLow": "265",
+            "priceMid": "340",
+            "priceHigh": "480",
+            "pe": "~24x",
+            "dividend": "$0.62/季",
+            "drivers": [
+                "RPO $5,530 億積壓在 FY2027~FY2029 間持續轉換為高確定性營收",
+                "OCI AI 超級叢集全球多地部署完成",
+                "傳統 Oracle 授權+現代 OCI 雲端雙引擎成長",
+                "股利穩定成長，長線機構存股吸引力提升"
+            ],
+            "risks": [
+                "Salesforce/SAP/Workday 競爭企業應用市場",
+                "CTO/CIO 優先選擇 AWS/Azure 的市場慣性難克服"
+            ]
+        },
+        {
+            "year": "FY2030",
+            "status": "forecast",
+            "revenue": "155~190",
+            "revenueGrowth": "+18~25%",
+            "eps": "16~22",
+            "epsGrowth": "+15~38%",
+            "grossMargin": "~76%",
+            "priceLow": "280",
+            "priceMid": "360",
+            "priceHigh": "520",
+            "pe": "~20x",
+            "dividend": "$0.66/季",
+            "drivers": [
+                "$900 億 FY2027 目標達成後，2028~2030 進入高毛利擴張期",
+                "OCI 鞏固 AI 雲端第四極地位，與前三甲差距縮小",
+                "Oracle 資料庫護城河（20~30 年企業黏著度）難以替代",
+                "股利穩定成長，52 位分析師長期看好"
+            ],
+            "risks": [
+                "市場分析師 2030 年長期預估離散度仍大",
+                "AWS/Azure 若加速搶占企業 AI 市場，OCI 成長率承壓"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "ORCL",
+        "currency": "USD",
+        "currentPrice": 107.13,
+        "targetMeanPrice": 236.184,
+        "targetLowPrice": 110,
+        "targetHighPrice": 400,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 40,
+        "grossMargins": 0.63957,
+        "profitMargins": 0.2636,
+        "returnOnEquity": 0.41192,
+        "revenueGrowth": 0.296,
+        "earningsGrowth": 0.545,
+        "forwardEps": 11.05881,
+        "trailingEps": 6.58,
+        "forwardPE": 9.687299,
+        "trailingPE": 16.281155,
+        "dividendRate": 2,
+        "dividendYield": 0.0187,
+        "currentYearEpsAvg": 8.15047,
+        "currentYearRevenueAvg": 90462336210,
+        "nextYearEpsAvg": 11.05881,
+        "nextYearRevenueAvg": 131818019210,
+        "currentYearEndDate": "Mon May 31",
+        "nextYearEndDate": "Wed May 31",
+        "fetchedAt": "2026-11-28T21:37:18.909Z"
+    }
+}

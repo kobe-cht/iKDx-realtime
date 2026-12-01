@@ -1,0 +1,183 @@
+{
+    "id": "TSLA",
+    "name": "特斯拉",
+    "unit": "美元",
+    "source": "Erste Group Bank / Cantor Fitzgerald / stockanalysis.com 47 位分析師共識",
+    "updatedAt": "2026-11-28",
+    "note": "分析師分歧極大；機器人/自駕為最大變數",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "~97",
+            "revenueGrowth": "-1%",
+            "eps": "~1.50",
+            "epsGrowth": "-71%",
+            "grossMargin": "~18%",
+            "priceLow": "214",
+            "priceMid": "350",
+            "priceHigh": "499",
+            "pe": "~230x",
+            "dividend": "無",
+            "drivers": [
+                "電動車全球銷售量領先，Cybertruck 開始出貨",
+                "FSD 完全自駕功能持續進化",
+                "儲能業務（Megapack）快速成長",
+                "Optimus 人形機器人早期展示受關注"
+            ],
+            "risks": [
+                "馬斯克政治爭議影響品牌形象，銷量下滑",
+                "獲利大幅衰退 -71%，EPS 歷史低點"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "100~106",
+            "revenueGrowth": "+3~9%",
+            "eps": "1.1~1.3",
+            "epsGrowth": "持平~+15%",
+            "grossMargin": "18~19%",
+            "priceLow": "150",
+            "priceMid": "350",
+            "priceHigh": "548",
+            "pe": "~280x",
+            "dividend": "無",
+            "drivers": [
+                "Q2 2026 財報：EPS $0.33 未達預期 $0.51，但營收 $28.24B 優於共識",
+                "Cantor Fitzgerald：下修全年營收至 $102.2B，毛利率估 18%",
+                "Cybercab 機器人計程車商業化試點持續擴大",
+                "Optimus 機器人量產計畫路線圖公布"
+            ],
+            "risks": [
+                "⚠️ Q2 財報後遭多家分析師下修目標價（獲利未達預期）",
+                "競爭：中國比亞迪/小米全球擴張",
+                "估值極高，任何負面消息放大跌幅"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "108~130",
+            "revenueGrowth": "+8~23%",
+            "eps": "1.6~3.5",
+            "epsGrowth": "+45~170%",
+            "grossMargin": "19~22%",
+            "priceLow": "280",
+            "priceMid": "480",
+            "priceHigh": "802",
+            "pe": "~110x",
+            "dividend": "無",
+            "drivers": [
+                "Erste Group Bank：FY2027 EPS 估 $1.60（謹慎情境）",
+                "Cybercab robotaxi 服務規模化帶動營收結構轉型",
+                "FSD 軟體授權高毛利化（>80% 毛利率）",
+                "能源業務（Megapack/Powerwall）持續高速成長"
+            ],
+            "risks": [
+                "FSD 監管批准時程延誤",
+                "分析師預估分歧持續擴大（Buy/Hold/Sell 三分天下）"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "180~250",
+            "revenueGrowth": "+30~50%",
+            "eps": "7~14",
+            "epsGrowth": "+75~200%",
+            "grossMargin": "22~26%",
+            "priceLow": "350",
+            "priceMid": "600",
+            "priceHigh": "956",
+            "pe": "~55x",
+            "dividend": "無",
+            "drivers": [
+                "Robotaxi 服務全球主要城市鋪展",
+                "Optimus 機器人 B 端（工廠）大規模部署",
+                "能源儲存成為第三大業務支柱",
+                "特斯拉從汽車公司升格為 AI/機器人公司"
+            ],
+            "risks": [
+                "Waymo/百度等 robotaxi 先發競爭",
+                "電動車產業競爭壓縮汽車毛利"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "230~320",
+            "revenueGrowth": "+25~40%",
+            "eps": "11~20",
+            "epsGrowth": "+60~80%",
+            "grossMargin": "24~28%",
+            "priceLow": "450",
+            "priceMid": "750",
+            "priceHigh": "1,200",
+            "pe": "~46x",
+            "dividend": "無",
+            "drivers": [
+                "FSD/Robotaxi：高毛利軟體服務占比突破 30%",
+                "Optimus 機器人 C 端（家庭）市場開始打開",
+                "馬斯克生態協同效應（xAI、SpaceX）",
+                "若 Optimus 大規模部署，市值重估潛力極大"
+            ],
+            "risks": [
+                "超高估值下任何業績不達預期即大跌",
+                "馬斯克個人風險（政府職位爭議）"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "300~450",
+            "revenueGrowth": "+20~40%",
+            "eps": "15~30",
+            "epsGrowth": "+30~80%",
+            "grossMargin": "25~30%",
+            "priceLow": "500",
+            "priceMid": "900",
+            "priceHigh": "1,500",
+            "pe": "~40x",
+            "dividend": "無",
+            "drivers": [
+                "Benzinga：分析師估 2030 目標價約 $1,003",
+                "AI 機器人+自駕雙引擎，最具想像空間的公司",
+                "馬斯克願景：全球 1 億台 Optimus 機器人",
+                "Tesla 能源 = 類公用事業高估值穩定現金流"
+            ],
+            "risks": [
+                "高度依賴馬斯克個人品牌與執行",
+                "預測離散度最大，最不確定的標的"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "TSLA",
+        "currency": "USD",
+        "currentPrice": 400,
+        "targetMeanPrice": 419.05,
+        "targetLowPrice": 128.11,
+        "targetHighPrice": 600,
+        "recommendationKey": "buy",
+        "numberOfAnalystOpinions": 41,
+        "grossMargins": 0.19285999,
+        "profitMargins": 0.031070001,
+        "returnOnEquity": 0.03844,
+        "revenueGrowth": -0.002,
+        "earningsGrowth": -0.436,
+        "forwardEps": 2.15922,
+        "trailingEps": 0.91,
+        "forwardPE": 184.86168,
+        "trailingPE": 439.56042,
+        "dividendRate": null,
+        "dividendYield": 0,
+        "currentYearEpsAvg": 1.72866,
+        "currentYearRevenueAvg": 107830119250,
+        "nextYearEpsAvg": 2.16378,
+        "nextYearRevenueAvg": 122315408100,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:17.342Z"
+    }
+}

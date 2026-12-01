@@ -1,0 +1,186 @@
+{
+  "id": "ANT",
+  "name": "Anthropic",
+  "unit": "美元",
+  "source": "SEC Form S-1 申報文件 / Reuters / Bloomberg / BBC News / stockanalysis.com / Goldman Sachs 研究報告（2026/11/19 IPO 後最新資料）",
+  "updatedAt": "2026-11-23",
+  "note": "2026/11/19 以 $83/股於 Nasdaq 完成 IPO，股票代號 ANT；財年為自然年。2026 年股價區間為上市後實際分析師目標價；2027 年起股價尚無分析師長期目標（承銷投行安靜期中），故留白。2027~2029 年營收區間為本站依兩個具名分析師錨點（Brad Gerstner：2028 年需約 $300B 支撐 $3T 估值敘事；Goldman Sachs：2030 年營收上看 $600B）內插估算，非官方財測、非分析師共識，詳見各年度風險說明。EPS/P/E 因公司目前虧損且無長期每股盈餘估計，暫不顯示。",
+  "years": [
+    {
+      "year": "2025",
+      "status": "actual",
+      "revenue": "4.59",
+      "revenueGrowth": "+1,088%",
+      "eps": "虧損",
+      "epsGrowth": "",
+      "grossMargin": "~52%",
+      "priceLow": "",
+      "priceMid": "",
+      "priceHigh": "",
+      "pe": "",
+      "dividend": "無",
+      "drivers": [
+        "FY2025 營收達 $4.59B（+1,088% YoY），主因企業 API 用量與 Claude Code 採用大幅成長",
+        "2025/3 Series E 募資 $3.5B（估值 $61.5B）；2025/9 Series F 募資 $13B（估值 $183B），由 Iconiq Capital、Fidelity、Lightspeed 領投",
+        "2025/9 企業調查顯示：75% 採用 Claude 的企業已進入「全任務委派」自動化模式",
+        "2025/6 推出 Claude Gov 模型，擴大政府／國安市場；2025/7 與美國國防部簽署 $200M 兩年合約",
+        "2025/10 與 Google Cloud 達成合作，取得逾 100 萬個 TPU 算力；2025/11 Microsoft/Nvidia 承諾最高 $15B 投資"
+      ],
+      "risks": [
+        "全年淨虧損擴大至 $41.97B（+405% YoY，2024年虧損 $8.31B），燒錢速度持續加快",
+        "2025/12/31 與 Coatue、GIC 簽署估值 $350B 的 $10B 募資 term sheet，短短數月估值翻倍，一級市場泡沫化疑慮浮現",
+        "尚未掛牌，無公開交易股價；高度依賴 Amazon（AWS）、Google（雲端/TPU）兩大股東兼雲端供應商，議價力與供應鏈獨立性受限"
+      ]
+    },
+    {
+      "year": "2026",
+      "status": "forecast",
+      "revenue": "35~40",
+      "revenueGrowth": "+660~770%",
+      "eps": "-59.74",
+      "epsGrowth": "",
+      "grossMargin": "42~52%",
+      "priceLow": "83",
+      "priceMid": "118",
+      "priceHigh": "155",
+      "pe": "",
+      "dividend": "無",
+      "drivers": [
+        "2026/2 Series G 募資 $30B（估值 $380B）；2026/5 Series H 募資 $65B（估值達 $965B），成為當時全球估值最高的 AI 純公司",
+        "2026/11/18 以 $83/股完成 IPO（980萬股 A 類股），同步私募配售 $26B（Nvidia、Alphabet/Google、Microsoft、AMD、Broadcom、Micron、台積電參與），公開申購超額達發行規模 6 倍",
+        "上市首日（11/19）開盤飆漲至 $111.50（+34%），收盤 $97（+17%，BBC 報導創史上最佳掛牌表現之一）",
+        "H1 2026 營收達 $16.29B；公司聲稱 Q2 營運結果轉為正向；高盛（亦為本次 IPO 主辦券商之一）預估 2030 年營收將突破 $600B（約為 2025 年營收 130 倍）",
+        "多方算力擴張：AMD（2GW 運算合作，AMD 投資最高 $5B）、Akamai（$1.8B 雲端合約）、Nscale（約 $45B 西維吉尼亞資料中心合約）"
+      ],
+      "risks": [
+        "上市次日（11/20）股價重挫 8.5% 至 $88.91，逼近 $83 發行價，蜜月期迅速消退，Yahoo Finance 以「分析師評價分歧」為題報導",
+        "承銷的 22 家投行仍處於安靜期，尚未發表正式研究報告；Seeking Alpha 警告 IPO 中位定價 $74 隱含需 51.6% 毛利率，現有運算成本結構恐難支撐",
+        "S-1 揭露 94 頁風險因素，其中包含規模過大、保險業無法承保的「災難性 AI 事件」風險",
+        "與美國國防部關係生變：2026/2-3 月因拒絕移除「禁止大規模監控與全自動武器」限制遭下令停用，2026/10 國防部完成全面淘汰 Anthropic 產品",
+        "著作權訴訟壓力：Bartz v. Anthropic 書籍著作權案已以 $1.5B 和解，音樂著作權相關訴訟仍在進行",
+        "EPS 為 TTM 數字，主因可轉換債券公允價值認列產生巨額非現金帳面虧損，非反映實際營運現金流"
+      ]
+    },
+    {
+      "year": "2027",
+      "status": "forecast",
+      "revenue": "90~130",
+      "revenueGrowth": "+125~270%",
+      "eps": "",
+      "epsGrowth": "",
+      "grossMargin": "",
+      "priceLow": "",
+      "priceMid": "",
+      "priceHigh": "",
+      "pe": "",
+      "dividend": "無",
+      "drivers": [
+        "營收區間為本站依 Gerstner／Goldman 兩個錨點內插估算（見頂部 note），非官方財測或分析師共識",
+        "承銷安靜期結束後，預期將有更多投行發布正式評等與目標價，市場資訊透明度提升"
+      ],
+      "risks": [
+        "目前僅有上市前後零星分析師評等（Buy 居多），尚無足夠樣本量建立長期共識預測；股價/EPS/P/E 因缺乏可靠來源故意留白",
+        "國防部合作關係已於 2026 年中斷，政府/國安營收線能否由其他業務彌補仍待觀察"
+      ]
+    },
+    {
+      "year": "2028",
+      "status": "forecast",
+      "revenue": "220~320",
+      "revenueGrowth": "+70~255%",
+      "eps": "",
+      "epsGrowth": "",
+      "grossMargin": "",
+      "priceLow": "",
+      "priceMid": "",
+      "priceHigh": "",
+      "pe": "",
+      "dividend": "無",
+      "drivers": [
+        "Brad Gerstner（Altimeter）：以 2028 年預期營收 10 倍估值計算，到 2027 年底企業價值可達 $3T，隱含需約 $300B 的 2028 年營收支撐（本行營收區間以此為上端錨點，非官方財測）",
+        "TipRanks（約一年前報導）：公司曾上修 2028 年營收與現金流財測，但未揭露具體數字"
+      ],
+      "risks": [
+        "AI 資本支出與運算成本是否持續下降，將直接決定能否達到上述營收/估值門檻，具高度不確定性",
+        "OpenAI、Google Gemini 等競爭對手同步擴產能，市占率與定價權皆可能受壓"
+      ]
+    },
+    {
+      "year": "2029",
+      "status": "forecast",
+      "revenue": "380~480",
+      "revenueGrowth": "+20~120%",
+      "eps": "",
+      "epsGrowth": "",
+      "grossMargin": "",
+      "priceLow": "",
+      "priceMid": "",
+      "priceHigh": "",
+      "pe": "",
+      "dividend": "無",
+      "drivers": [
+        "介於 2028 年估算門檻（~$300B）與高盛 2030 年預估（>$600B）之間的過渡年度，本站以等比內插估算，目前無獨立第三方預測可引用"
+      ],
+      "risks": [
+        "本年度缺乏具名分析師或機構預測，營收區間僅為區間內插，請勿作為投資依據"
+      ]
+    },
+    {
+      "year": "2030",
+      "status": "forecast",
+      "revenue": "550~650",
+      "revenueGrowth": "+15~70%",
+      "eps": "",
+      "epsGrowth": "",
+      "grossMargin": "",
+      "priceLow": "",
+      "priceMid": "",
+      "priceHigh": "",
+      "pe": "",
+      "dividend": "無",
+      "drivers": [
+        "高盛（Goldman Sachs）預估 Anthropic 2030 年營收將突破 $600B，約為 2025 年營收（$4.59B）的 130 倍（24/7 Wall St. 報導）",
+        "若 Claude Code／企業自動化代理持續滲透，加上政府、雲端大廠（AWS/Google/Microsoft）合作持續擴大，為達成此目標的主要路徑"
+      ],
+      "risks": [
+        "130 倍營收成長隱含極高執行風險，任何一年成長不如預期都可能導致估值大幅修正",
+        "高度依賴少數雲端/晶片夥伴（Amazon、Google、Microsoft、Nvidia、AMD）的算力供應，單一夥伴關係生變風險不可忽視",
+        "AI 監管、著作權訴訟、政府合約等非技術性風險持續存在，且目前尚無法完整量化"
+      ]
+    }
+  ],
+  "live": {
+    "symbol": "ANT",
+    "currency": "USD",
+    "marketStatus": "public",
+    "ipoStatus": "completed",
+    "ipoDate": "2026-11-19",
+    "ipoPrice": 83,
+    "ipoOpenPrice": 111.5,
+    "ipoDayHigh": 115.1,
+    "ipoDayCloseChangePct": 0.17,
+    "ipoPrivatePlacementAmount": 26000000000,
+    "currentPrice": 88.91,
+    "priceAsOf": "2026-11-20",
+    "week52Low": 83.05,
+    "week52High": 115.1,
+    "marketCap": 1190000000000,
+    "sharesOutstanding": 13370000000,
+    "volume": 400655325,
+    "targetMeanPrice": 118.17,
+    "targetLowPrice": 83,
+    "targetHighPrice": 155,
+    "recommendationKey": "buy",
+    "numberOfAnalystOpinions": 9,
+    "seriesHDate": "2026-05",
+    "seriesHRaiseAmount": 65000000000,
+    "seriesHValuation": 965000000000,
+    "fy2025Revenue": 4585000000,
+    "fy2025NetLoss": -41965000000,
+    "h1_2026Revenue": 16286000000,
+    "h1_2026NetLoss": -80748000000,
+    "q2_2026OperatingResultPositive": true,
+    "employees": 5300,
+    "fetchedAt": "2026-11-23T00:00:00.000Z"
+  }
+}

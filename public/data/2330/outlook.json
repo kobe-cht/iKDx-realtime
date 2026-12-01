@@ -1,0 +1,182 @@
+{
+    "id": "2330",
+    "name": "台積電",
+    "unit": "新台幣",
+    "source": "公司官方指引（2026/7 法說會上修）+ FactSet／Citi 共識",
+    "updatedAt": "2026-11-28",
+    "note": "EPS/股價單位：新台幣；營收：十億新台幣",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "2,897",
+            "revenueGrowth": "+36%",
+            "eps": "54~57",
+            "epsGrowth": "+50%",
+            "grossMargin": "57.8%",
+            "priceLow": "1,200",
+            "priceMid": "1,600",
+            "priceHigh": "1,960",
+            "pe": "~28x",
+            "dividend": "—",
+            "drivers": [
+                "N3 製程全面量產，先進製程占 74%",
+                "AI/HPC 平台占營收 51%，年增強勁",
+                "蘋果 A 系列、NVIDIA H100/H200 獨家代工",
+                "全年營收創歷史新高（USD +35.9%）"
+            ],
+            "risks": [
+                "N3 初期毛利率低於公司均值",
+                "地緣政治壓力（台海緊張局勢）"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "3,800~4,100",
+            "revenueGrowth": "+32~38%",
+            "eps": "90~98",
+            "epsGrowth": "+58~72%",
+            "grossMargin": "66~68%",
+            "priceLow": "1,900",
+            "priceMid": "2,500",
+            "priceHigh": "3,000",
+            "pe": "~27x",
+            "dividend": "—",
+            "drivers": [
+                "2026/7 法說會：全年美元營收成長上修至「略高於 40%」（原 >30%）",
+                "2026 資本支出上修至 $64B，反映 AI 需求超預期",
+                "FactSet 最新目標價區間 NT$2,600~3,300，均值已達 NT$3,141",
+                "N2 HVM 量產（台灣/高雄），A16 H2 投產"
+            ],
+            "risks": [
+                "美元兌新台幣升值侵蝕換算收益",
+                "N2 初期毛利拖累 + 海外廠成本上升"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "5,100~5,600",
+            "revenueGrowth": "+30~37%",
+            "eps": "125~140",
+            "epsGrowth": "+35~43%",
+            "grossMargin": "67~69%",
+            "priceLow": "2,600",
+            "priceMid": "3,200",
+            "priceHigh": "3,800",
+            "pe": "~25x",
+            "dividend": "—",
+            "drivers": [
+                "Citi 上修 2027 營收預估至 NT$6.95T，較共識高 12%",
+                "亞利桑那/日本熊本 N3 廠全面量產",
+                "N3 毛利率超越公司均值，2nm 家族開始放量",
+                "AI 資料中心 CAGR 持續 50%+"
+            ],
+            "risks": [
+                "全球供應鏈庫存調整風險",
+                "三星/英特爾先進製程持續追趕"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "6,200~6,900",
+            "revenueGrowth": "+22~27%",
+            "eps": "148~170",
+            "epsGrowth": "+18~21%",
+            "grossMargin": "68~70%",
+            "priceLow": "3,100",
+            "priceMid": "3,800",
+            "priceHigh": "4,500",
+            "pe": "~23x",
+            "dividend": "—",
+            "drivers": [
+                "A14（N2 衍生）2nm 家族大量量產",
+                "日本 N3 晶圓廠正式投產",
+                "下一代 AI 晶片（Rubin Ultra）於台積電製造",
+                "AI 收入目標接近 $120B USD"
+            ],
+            "risks": [
+                "先進製程競爭白熱化",
+                "中美貿易限制範圍擴大風險"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "7,400~8,300",
+            "revenueGrowth": "+19~23%",
+            "eps": "180~215",
+            "epsGrowth": "+22~26%",
+            "grossMargin": "69~72%",
+            "priceLow": "3,800",
+            "priceMid": "4,700",
+            "priceHigh": "5,800",
+            "pe": "~22x",
+            "dividend": "—",
+            "drivers": [
+                "AI 營收目標至少 $1,200 億美元（官方指引）",
+                "整體 CAGR 約 25%（官方中期目標）",
+                "1.4nm 節點進入研發成熟期",
+                "全球四大晶圓廠網路完整運營"
+            ],
+            "risks": [
+                "超級 AI 資本支出週期可能放緩",
+                "估值本益比回歸壓力"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "8,800~9,900",
+            "revenueGrowth": "+16~19%",
+            "eps": "215~260",
+            "epsGrowth": "+19~21%",
+            "grossMargin": "69~73%",
+            "priceLow": "4,500",
+            "priceMid": "5,500",
+            "priceHigh": "7,000",
+            "pe": "~22x",
+            "dividend": "—",
+            "drivers": [
+                "AI 基礎設施時代高毛利穩定期",
+                "自動駕駛/邊緣 AI 帶來新需求",
+                "股利持續成長（>25% 派息率）",
+                "Foundry 2.0 市場領導地位鞏固"
+            ],
+            "risks": [
+                "市場成熟後估值收縮",
+                "競爭者逐步縮短差距"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "2330.TW",
+        "currency": "TWD",
+        "currentPrice": 2180,
+        "targetMeanPrice": 3417,
+        "targetLowPrice": 2700,
+        "targetHighPrice": 5000,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 35,
+        "grossMargins": 0.65846,
+        "profitMargins": 0.51116,
+        "returnOnEquity": 0.4186,
+        "revenueGrowth": 0.509,
+        "earningsGrowth": 0.687,
+        "forwardEps": 149.95303,
+        "trailingEps": 97.47,
+        "forwardPE": 14.537886,
+        "trailingPE": 22.365856,
+        "dividendRate": 24,
+        "dividendYield": 0.011,
+        "currentYearEpsAvg": 110.62572,
+        "currentYearRevenueAvg": 5586709946670,
+        "nextYearEpsAvg": 149.95303,
+        "nextYearRevenueAvg": 7714642200890,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:36:56.983Z"
+    }
+}

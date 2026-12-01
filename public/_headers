@@ -6,3 +6,45 @@
 /data/*
   Cache-Control: public, max-age=0, s-maxage=10, must-revalidate
   Access-Control-Allow-Origin: *
+
+# ========== 爬蟲歷史資料（從 iKDx 搬移過來的 crawler/ 產生） ==========
+# 規則依檔案順序套用；同一個 header 被多條規則套用時值會以逗號串接，
+# 所以較窄的規則一律放在後面，並先用「! Cache-Control」移除前面規則加的值再重設。
+# （Access-Control-Allow-Origin 只在上方 /data/* 設一次，下面不重複，避免變成「*, *」）
+
+# 各股/基金/指數目錄下的歷史檔（all.json、YYYYMMDD.json、eps.json、per.json、dividend.json、outlook.json…）：
+# 會被爬蟲覆寫，不能永久快取 → 中期快取 + 逾期向來源驗證（與 iKDx 的 /data/*.json 規則一致）
+/data/:id/:file
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+
+# 例外：即時股價維持上方的短快取（必須放在 /data/:id/:file 之後）
+/data/:id/realtime.json
+  ! Cache-Control
+  Cache-Control: public, max-age=0, s-maxage=10, must-revalidate
+
+# 例外：世界行情維持上方的短快取
+/data/world/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, s-maxage=10, must-revalidate
+
+# 全域清單檔（爬蟲產生、更新頻率低）
+/data/stock_list.json
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+
+/data/us_stock_list.json
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+
+/data/fund_list.json
+  ! Cache-Control
+  Cache-Control: public, max-age=300, must-revalidate
+
+# 全站總 index — 一律不快取（前端靠它得知最新期間檔檔名）
+/data/index.json
+  ! Cache-Control
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Pragma: no-cache
+  Expires: 0
+  CDN-Cache-Control: no-store

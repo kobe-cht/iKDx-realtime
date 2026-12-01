@@ -1,0 +1,190 @@
+{
+  "id": "SPCX",
+  "name": "SpaceX",
+  "unit": "美元",
+  "source": "CNBC / Morningstar / MarketBeat / Zacks（2026/6 IPO 後最新資料）",
+  "updatedAt": "2026-08-17",
+  "note": "2026/6/12 完成 IPO，股票代號 SPCX，籌資 $750 億美元，市值一度突破 $2T；財年為自然年",
+  "years": [
+    {
+      "year": "2025",
+      "status": "private",
+      "revenue": "15.5",
+      "revenueGrowth": "+30%",
+      "eps": "虧損",
+      "epsGrowth": "淨虧損 $4.94B",
+      "grossMargin": "Starlink ~54%",
+      "priceLow": "212",
+      "priceMid": "421",
+      "priceHigh": "600",
+      "pe": "市值 $800B（二級市場）",
+      "dividend": "無",
+      "drivers": [
+        "Starlink 突破 900 萬用戶（+95% YoY），橫跨 160 國",
+        "Starlink 營收 $10.6B（+67%，占總營收 67%）",
+        "太空發射業務 $4.1B，全年完成 170 次發射",
+        "現金流轉正（馬斯克公開聲明）",
+        "二級市場交易價 $421/股，估值達 $800B"
+      ],
+      "risks": [
+        "全年淨虧損 $4.94B，仍處燒錢期",
+        "Morningstar 公平估值 $780B vs IPO 目標 $1.5T（溢價近 2 倍）"
+      ]
+    },
+    {
+      "year": "2026",
+      "status": "forecast",
+      "revenue": "26~29",
+      "revenueGrowth": "+68~85%",
+      "eps": "接近盈虧平衡",
+      "epsGrowth": "虧損持續收窄",
+      "grossMargin": "Starlink ~55%+",
+      "priceLow": "115",
+      "priceMid": "150",
+      "priceHigh": "229",
+      "pe": "市值一度突破 $2T（IPO 首日）",
+      "dividend": "無",
+      "drivers": [
+        "✅ 2026/6/12 完成史上最大 IPO，籌資 $750 億美元，IPO 開盤價 $150",
+        "首日交易量超 5 億股，逼近 Facebook 2012 上市紀錄",
+        "Q2 2026 營收達 $78 億，YoY +92%，AI 算力租賃業務貢獻七倍成長",
+        "Starlink 營收成長 29%、Launch 業務成長 67%",
+        "MarketBeat：40 位分析師平均目標價 $229，最高 $800"
+      ],
+      "risks": [
+        "股價自 IPO 高點 $176.52 回落至約 $140，蜜月期效應消退",
+        "40 位分析師目標價落差極大（$115~$800），估值分歧劇烈",
+        "淨損持續，盈利能力尚未完全確立"
+      ]
+    },
+    {
+      "year": "2027",
+      "status": "forecast",
+      "revenue": "40~48",
+      "revenueGrowth": "+50~65%",
+      "eps": "可能小幅獲利",
+      "epsGrowth": "扭虧為盈關鍵年",
+      "grossMargin": "56~59%",
+      "priceLow": "115",
+      "priceMid": "190",
+      "priceHigh": "300",
+      "pe": "市值 ~$400~700B",
+      "dividend": "無",
+      "drivers": [
+        "Starlink ARPU 回升（漲價效應持續）＋用戶目標 1,500 萬",
+        "軌道資料中心（Space-based Data Centers）進入商業化",
+        "Starship 完成載人任務，太空旅遊市場開啟",
+        "xAI 整合完成，算力＋衛星網路協同效應顯現",
+        "政府合約（NASA 月球任務 / Pentagon）持續擴大"
+      ],
+      "risks": [
+        "WEEX 分析師：IPO 蜜月期退去，股價基準預估 $160~240",
+        "盈利時程若再延誤，市場信心動搖",
+        "Starship 商業化進度落後的執行風險"
+      ]
+    },
+    {
+      "year": "2028",
+      "status": "forecast",
+      "revenue": "62~85",
+      "revenueGrowth": "+45~75%",
+      "eps": "$1~3（估算）",
+      "epsGrowth": "首次明確獲利",
+      "grossMargin": "57~61%",
+      "priceLow": "140",
+      "priceMid": "230",
+      "priceHigh": "380",
+      "pe": "市值 ~$600B~1T",
+      "dividend": "無",
+      "drivers": [
+        "軌道資料中心 AI 基礎設施商機兌現（Reuters：正向投資人招商）",
+        "Starlink 企業 / 政府方案佔比提升，ARPU 大幅改善",
+        "Starship 完全可重複使用，每次發射成本降至 $10M 以下",
+        "xAI + Starlink 全球覆蓋，邊緣 AI 算力革命性商機"
+      ],
+      "risks": [
+        "WEEX 分析師：$180~285 為基準，需要「盈利而非願景」驅動",
+        "CapEx 持續高企，太空基礎設施建設資本密集",
+        "全球低軌衛星競爭（Amazon Kuiper / 中國 SpaceSail）"
+      ]
+    },
+    {
+      "year": "2029",
+      "status": "forecast",
+      "revenue": "100~140",
+      "revenueGrowth": "+45~65%",
+      "eps": "$3~6（估算）",
+      "epsGrowth": "高速成長",
+      "grossMargin": "59~64%",
+      "priceLow": "180",
+      "priceMid": "320",
+      "priceHigh": "550",
+      "pe": "市值 ~$1~1.5T",
+      "dividend": "無",
+      "drivers": [
+        "Starlink 用戶目標 3,000 萬＋，ARPU 持續改善",
+        "軌道資料中心成為獨立高毛利業務，媲美 AWS",
+        "火星任務商業化前期，政府 / 私人太空合約激增",
+        "成為地球最大頻寬提供者（>90% 太空網路流量已達成）",
+        "xAI 最強 LLM＋全球衛星算力構成難以複製的護城河"
+      ],
+      "risks": [
+        "馬斯克個人風險（同時兼顧 Tesla / xAI / X / 政府職位）",
+        "監管風險：全球各國低軌衛星頻率使用費 / 許可證"
+      ]
+    },
+    {
+      "year": "2030",
+      "status": "forecast",
+      "revenue": "150~220",
+      "revenueGrowth": "+40~57%",
+      "eps": "$6~12（估算）",
+      "epsGrowth": "成長型獲利",
+      "grossMargin": "61~66%",
+      "priceLow": "250",
+      "priceMid": "450",
+      "priceHigh": "800",
+      "pe": "市值 ~$1.5~2.5T",
+      "dividend": "無",
+      "drivers": [
+        "Cathie Wood（ARK）：2030 年估值目標 $1.5~2.5T+（樂觀情境）",
+        "Starlink＋軌道 AI 算力＋Starship 三位一體，顛覆全球通訊 / 運算",
+        "火星殖民計畫帶來的估值溢價（難量化但極具想像空間）",
+        "2030 年全球太空產業市值可達 $1T，SpaceX 占 40%+ 市占",
+        "xAI 整合後的數據＋算力＋衛星護城河，競爭者難以企及"
+      ],
+      "risks": [
+        "高度依賴馬斯克個人願景與執行力，單點風險極高",
+        "$5T 估值需要完美執行各業務線，容錯率極低",
+        "若 IPO 後估值回歸理性，2030 達 $5T 難度極大"
+      ]
+    }
+  ],
+  "live": {
+    "symbol": "SPCX",
+    "currency": "USD",
+    "marketStatus": "public",
+    "ipoStatus": "completed",
+    "ipoDate": "2026-06-12",
+    "ipoOpenPrice": 150,
+    "ipoDayHigh": 176.52,
+    "ipoRaiseAmount": 75000000000,
+    "currentPrice": 140,
+    "targetMeanPrice": 229,
+    "targetLowPrice": 115,
+    "targetHighPrice": 800,
+    "q2_2026Revenue": 7800000000,
+    "q2_2026RevenueGrowth": 0.92,
+    "starlinkSubscribers": 10000000,
+    "starlinkCountries": 160,
+    "netLoss2025": -4940000000,
+    "cashFlowPositive": true,
+    "xaiAcquisitionDate": "2026-02",
+    "xaiCombinedValuation": 1250000000000,
+    "analystBullTarget2030": 2500000000000,
+    "analystBearTarget2030": 780000000000,
+    "recommendationKey": "speculative",
+    "numberOfAnalystOpinions": 40,
+    "fetchedAt": "2026-08-17T00:00:00.000Z"
+  }
+}

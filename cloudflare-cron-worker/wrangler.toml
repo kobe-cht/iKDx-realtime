@@ -1,0 +1,34 @@
+# 注意：name 與原本 iKDx repo 內的 worker 相同（ikdx-cron-worker）。
+# 從本 repo 執行 `wrangler deploy` 會「取代」舊的 iKDx worker；在部署之前，
+# 舊 worker 仍會照舊觸發 17kobe/iKDx 的爬蟲 workflow。
+name = "ikdx-cron-worker"
+main = "index.js"
+compatibility_date = "2024-11-01"
+
+# Cron Triggers（免費方案最多 5 個，目前使用滿 5 個）
+# 所有 workflow 一律觸發 kobe-cht/iKDx-realtime（爬蟲已集中到本 repo）
+# 台股：UTC 05:35 = 台灣時間 13:35 收盤後第一次抓取（fetch-stocks-technical-price.yml）
+# 台股：UTC 05:55 = 台灣時間 13:55 收盤後第二次抓取（穩固用）
+#       cron 含週六（2-7，Cloudflare 的 1=週日、7=週六）：週六 worker 改觸發 fetch-index-price.yml，只抓大盤指數日線
+# 美股：UTC 21:30 美東冬令時收盤後抓取（fetch-us-stocks-technical-price.yml）
+# 台股即時 + 世界行情：每 10 分鐘全天觸發（共用同一個 cron，因為免費方案最多 5 個），
+#         worker 內以 timeFilter 決定實際要觸發哪個 workflow：
+#           台股即時 fetch-realtime.yml          台灣時間週一到週五 09:00~13:50
+#           世界行情 fetch-world-realtime.yml    UTC 週一到週五 00:00~21:59 每 10 分鐘，其餘時間每小時一次
+# 美股即時：UTC 13-22 每小時的 :03/:13/:23/:33/:43/:53 觸發，
+#         worker 內以紐約當地時間區間（09:30-16:10 盤中、17:00-18:00 指數收盤補抓）篩選實際要觸發的時刻，自動處理夏冬令
+[triggers]
+crons = [
+    "35 5 * * 2-6",
+    "55 5 * * 2-7",
+    "30 21 * * 2-6",
+    "*/10 * * * *",
+    "3,13,23,33,43,53 13-22 * * 2-6",
+]
+
+# 環境變數（機密請使用 wrangler secret put 設定，切勿寫在此檔）
+# wrangler secret put KOBE_GITHUB_TOKEN
+# （舊版用來觸發 17kobe/iKDx 的 GITHUB_TOKEN 已不再使用，可用 wrangler secret delete GITHUB_TOKEN 移除）
+[vars]
+GITHUB_OWNER_FOR_REALTIME = "kobe-cht"
+GITHUB_REPO_FOR_REALTIME = "iKDx-realtime"

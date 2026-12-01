@@ -1,0 +1,71 @@
+name: Fetch Funds Data
+# 基金淨值與配息：平日 UTC 02:00（台灣 10:00）；基金淨值週末不更新
+on:
+    schedule:
+        - cron: '0 2 * * 1-5'
+    workflow_dispatch:
+
+concurrency:
+    group: ${{ github.workflow }}
+    cancel-in-progress: false
+
+jobs:
+    fetch-funds:
+        runs-on: ubuntu-latest
+
+        # 設定權限以允許推送
+        permissions:
+            contents: write
+
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '20'
+                  cache: 'npm'
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Run crawlers
+              run: |
+                  node crawler/fetch-funds-price.js
+                  node crawler/fetch-funds-dividend.js
+
+            - name: Commit & Push
+              run: |
+                  git config --local user.email "github-actions[bot]@users.noreply.github.com"
+                  git config --local user.name "github-actions[bot]"
+
+                  # 只 stage 本爬蟲寫入的檔案（不使用 git add -A 整個 repo）；
+                  # realtime.json / global.json / world/ 由其他 workflow 負責，不在此提交
+                  git add -A -- \
+                      public/data/index.json \
+                      ':(glob)public/data/*/all.json' \
+                      ':(glob)public/data/*/[0-9]*.json' \
+                      ':(glob)public/data/*/dividend.json'
+
+                  if git diff --cached --quiet; then
+                    echo "No changes to commit"
+                    exit 0
+                  fi
+
+                  TW_TIME=$(TZ=Asia/Taipei date +"%Y-%m-%d %H:%M")
+                  git commit -m "✨ feat(crawler): update fund price & dividend - $TW_TIME"
+                  # 推之前 rebase，避免與 realtime / world 等 workflow 同時推送衝突（與 fetch-realtime.yml 相同策略）
+                  # --autostash：自動暫存未 stage 的變更，避免「cannot pull with rebase: unstaged changes」
+                  for i in $(seq 1 8); do
+                    git pull --rebase --autostash -X theirs origin main || true
+                    if git push; then
+                      echo "Push succeeded on attempt $i"
+                      exit 0
+                    fi
+                    echo "Push failed (attempt $i), retrying..."
+                    # 隨機退避，避免多支 workflow 同時重試再次相撞
+                    sleep $((RANDOM % 10 + 5))
+                  done
+                  echo "::error::Push failed after 8 attempts"
+                  exit 1

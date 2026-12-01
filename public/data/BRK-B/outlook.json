@@ -1,0 +1,182 @@
+{
+    "id": "BRK-B",
+    "name": "波克夏",
+    "unit": "美元",
+    "source": "StockAnalysis / MarketBeat / 24/7 Wall St / Forbes",
+    "updatedAt": "2026-11-28",
+    "note": "2025 年巴菲特退休，Greg Abel 接任 CEO；不配息",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "371",
+            "revenueGrowth": "+0%",
+            "eps": "~31",
+            "epsGrowth": "-25%",
+            "grossMargin": "N/A",
+            "priceLow": "390",
+            "priceMid": "472",
+            "priceHigh": "519",
+            "pe": "~18x",
+            "dividend": "不配息",
+            "drivers": [
+                "巴菲特退休，Greg Abel 接任 CEO",
+                "現金儲備 $334B 創歷史最高，子彈充足",
+                "GEICO 保險毛利率大幅改善",
+                "波克夏為「美國經濟代言人」，防禦屬性強"
+            ],
+            "risks": [
+                "巴菲特光環消失，Greg Abel 領導力待驗證",
+                "Todd Combs 離職，投資團隊重組"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "400~420",
+            "revenueGrowth": "+8~13%",
+            "eps": "22~24",
+            "epsGrowth": "-30%~-25%",
+            "grossMargin": "N/A",
+            "priceLow": "479",
+            "priceMid": "532",
+            "priceHigh": "604",
+            "pe": "~23x",
+            "dividend": "不配息",
+            "drivers": [
+                "8/8 公布財報，市場關注 Greg Abel 首年完整表現",
+                "$334B+ 現金儲備伺機大型併購/回購",
+                "GEICO 保險承保獲利持續改善",
+                "24/7 Wall St：12 個月目標價 $587.92（+16.6% 上漲空間）"
+            ],
+            "risks": [
+                "分析師預估 EPS 較去年下修（GAAP 獲利波動大，受投資組合市值影響）",
+                "蘋果（AAPL）市值波動影響帳面價值"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "420~445",
+            "revenueGrowth": "+5~6%",
+            "eps": "26~30",
+            "epsGrowth": "+18~25%",
+            "grossMargin": "N/A",
+            "priceLow": "530",
+            "priceMid": "600",
+            "priceHigh": "680",
+            "pe": "~21x",
+            "dividend": "不配息",
+            "drivers": [
+                "Greg Abel 的投資眼光若被認可，估值折價收窄",
+                "大型收購可能落地，機率增加",
+                "美國經濟下行時，防禦性持股占優",
+                "股票回購持續，每股收益持續提升"
+            ],
+            "risks": [
+                "大型併購機會價格偏高，選擇有限",
+                "金融系統性風險（持股銀行類）"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "410~450",
+            "revenueGrowth": "+4~8%",
+            "eps": "38~43",
+            "epsGrowth": "+5~12%",
+            "grossMargin": "N/A",
+            "priceLow": "570",
+            "priceMid": "630",
+            "priceHigh": "730",
+            "pe": "~16x",
+            "dividend": "不配息",
+            "drivers": [
+                "多元化業務抵禦衰退，防禦屬性凸顯",
+                "長期收購標的（能源/工業/醫療）佈局",
+                "浮存金規模持續擴大，利息收入穩定",
+                "歷史上每 8~10 年翻一番的核心邏輯不變"
+            ],
+            "risks": [
+                "成長性不足，跑輸 AI 科技股",
+                "利率下降導致浮存金收益下滑"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "430~480",
+            "revenueGrowth": "+4~8%",
+            "eps": "42~48",
+            "epsGrowth": "+5~12%",
+            "grossMargin": "N/A",
+            "priceLow": "620",
+            "priceMid": "710",
+            "priceHigh": "820",
+            "pe": "~16x",
+            "dividend": "不配息",
+            "drivers": [
+                "長線價值重估，機構偏好防禦型持股",
+                "旗下企業（能源/鐵路/消費）穩健現金流",
+                "AI 資本密集時代，低科技含量業務估值回歸",
+                "歷史 10 年 CAGR ~12%，長期可信度高"
+            ],
+            "risks": [
+                "AI 時代價值股相對弱勢",
+                "外部黑天鵝（自然災害對保險損失）"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "460~520",
+            "revenueGrowth": "+4~8%",
+            "eps": "46~55",
+            "epsGrowth": "+5~12%",
+            "grossMargin": "N/A",
+            "priceLow": "700",
+            "priceMid": "860",
+            "priceHigh": "950",
+            "pe": "~17x",
+            "dividend": "不配息",
+            "drivers": [
+                "CoinCodex/Benzinga 目標價 $860~900",
+                "Greg Abel 確立接班人地位，信心回升",
+                "2025 → 2030 複利效果，預計翻近一倍",
+                "美國 GDP 穩健成長，旗下業務跟隨受益"
+            ],
+            "risks": [
+                "市場大幅回調時帳面損失巨大",
+                "競爭對手低成本指數化侵蝕報酬"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "BRK-B",
+        "currency": "USD",
+        "currentPrice": 580.79,
+        "targetMeanPrice": 564.6667,
+        "targetLowPrice": 510,
+        "targetHighPrice": 628,
+        "recommendationKey": "hold",
+        "numberOfAnalystOpinions": 3,
+        "grossMargins": 0.26602,
+        "profitMargins": 0.19497,
+        "returnOnEquity": 0.10574,
+        "revenueGrowth": 0.112,
+        "earningsGrowth": -0.276,
+        "forwardEps": 22.81662,
+        "trailingEps": 35.82,
+        "forwardPE": 25.454689,
+        "trailingPE": 16.214127,
+        "dividendRate": null,
+        "dividendYield": 0,
+        "currentYearEpsAvg": 22.72563,
+        "currentYearRevenueAvg": 419516750000,
+        "nextYearEpsAvg": 22.81662,
+        "nextYearRevenueAvg": 422997500000,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:20.471Z"
+    }
+}

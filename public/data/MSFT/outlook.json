@@ -1,0 +1,182 @@
+{
+    "id": "MSFT",
+    "name": "微軟",
+    "unit": "美元",
+    "source": "Erste Group Bank / JPMorgan / stockanalysis.com 56 位分析師共識",
+    "updatedAt": "2026-11-28",
+    "note": "財年 6 月底結算；Azure 雲端為核心成長引擎",
+    "years": [
+        {
+            "year": "FY2025",
+            "status": "actual",
+            "revenue": "~270",
+            "revenueGrowth": "+15%",
+            "eps": "~13.10",
+            "epsGrowth": "+12%",
+            "grossMargin": "~70%",
+            "priceLow": "380",
+            "priceMid": "420",
+            "priceHigh": "468",
+            "pe": "~33x",
+            "dividend": "$0.83 季",
+            "drivers": [
+                "Azure 雲端持續高速成長（+30%+）",
+                "GitHub Copilot、M365 Copilot 付費席次快速拉升",
+                "OpenAI 戰略投資，AI 能力全面整合",
+                "Teams/LinkedIn 企業應用黏著度高"
+            ],
+            "risks": [
+                "CapEx 大幅增加壓縮自由現金流",
+                "OpenAI 估值高企，潛在虧損風險"
+            ]
+        },
+        {
+            "year": "FY2026",
+            "status": "forecast",
+            "revenue": "~320",
+            "revenueGrowth": "+18~20%",
+            "eps": "16.92",
+            "epsGrowth": "+13~15%",
+            "grossMargin": "69~71%",
+            "priceLow": "370",
+            "priceMid": "460",
+            "priceHigh": "570",
+            "pe": "~28x",
+            "dividend": "$0.83 季",
+            "drivers": [
+                "Q2 FY2026 營收 $81.3B（+17%），Azure +39% 超預期",
+                "Copilot 付費席次 1500 萬個，YoY +160%",
+                "Anthropic/NVIDIA 三方合作，Claude 整合所有微軟產品",
+                "$625B 合約剩餘義務（RPO）提供成長能見度"
+            ],
+            "risks": [
+                "CapEx 單季 $37.5B 壓縮自由現金流",
+                "OpenAI 2029 前盈利能力存疑"
+            ]
+        },
+        {
+            "year": "FY2027",
+            "status": "forecast",
+            "revenue": "~395",
+            "revenueGrowth": "+22~24%",
+            "eps": "19.40~19.50",
+            "epsGrowth": "+15~16%",
+            "grossMargin": "70~72%",
+            "priceLow": "500",
+            "priceMid": "600",
+            "priceHigh": "720",
+            "pe": "~29x",
+            "dividend": "$0.91 季",
+            "drivers": [
+                "Erste Group Bank 上修 FY2027 EPS 至 $19.46（原 $19.40），遠高於市場共識 $16.70",
+                "JPMorgan：目標價上調至 $625，隱含約 30% 上漲空間",
+                "Azure Copilot SaaS 化完成，高毛利 AI 服務占比提升",
+                "$625B 合約剩餘義務（RPO）提供成長能見度"
+            ],
+            "risks": [
+                "Google GCP/AWS AI 競爭加劇",
+                "企業 AI 投資回報率若不達預期，採購放緩"
+            ]
+        },
+        {
+            "year": "FY2028",
+            "status": "forecast",
+            "revenue": "~465",
+            "revenueGrowth": "+17~19%",
+            "eps": "23.5~24.5",
+            "epsGrowth": "+21~26%",
+            "grossMargin": "71~73%",
+            "priceLow": "560",
+            "priceMid": "680",
+            "priceHigh": "820",
+            "pe": "~30x",
+            "dividend": "$0.92 季",
+            "drivers": [
+                "AI 代理（Copilot Studio）為企業客戶創造高 ARPU",
+                "Windows AI 版本升級帶動換機潮",
+                "CapEx 回報開始兌現，自由現金流重新大幅成長",
+                "Bing/廣告 AI 加持，廣告收入回升"
+            ],
+            "risks": [
+                "反壟斷監管（歐盟、美國）加劇",
+                "AI 晶片供應鏈成本居高不下"
+            ]
+        },
+        {
+            "year": "FY2029",
+            "status": "forecast",
+            "revenue": "~510",
+            "revenueGrowth": "+13~16%",
+            "eps": "~26",
+            "epsGrowth": "+13~16%",
+            "grossMargin": "72~74%",
+            "priceLow": "650",
+            "priceMid": "780",
+            "priceHigh": "950",
+            "pe": "~29x",
+            "dividend": "$0.97 季",
+            "drivers": [
+                "企業 AI 全面滲透，MSFT 為最大軟體受益者",
+                "Office/Azure/LinkedIn/Bing 全面 AI 化完成",
+                "量子計算（Azure Quantum）布局初步商業化",
+                "股息+回購持續，年化股東回報高"
+            ],
+            "risks": [
+                "AI 服務定價壓力（市場競爭白熱化）",
+                "鉅額 CapEx 若效益不足拖累估值"
+            ]
+        },
+        {
+            "year": "FY2030",
+            "status": "forecast",
+            "revenue": "~580",
+            "revenueGrowth": "+12~15%",
+            "eps": "~30",
+            "epsGrowth": "+12~15%",
+            "grossMargin": "73~75%",
+            "priceLow": "750",
+            "priceMid": "890",
+            "priceHigh": "1,100",
+            "pe": "~28x",
+            "dividend": "$1.02 季",
+            "drivers": [
+                "AI SaaS 飛輪效應，複利成長確定性高",
+                "企業級 AI 護城河最深的公司之一",
+                "連續 20 年+股利增長記錄",
+                "WallStreetZen 12 月目標價 $567（短期），長期更高"
+            ],
+            "risks": [
+                "成長率自然減速，估值難持高倍數",
+                "監管環境惡化（AI/反壟斷）"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "MSFT",
+        "currency": "USD",
+        "currentPrice": 492.85,
+        "targetMeanPrice": 637.3617,
+        "targetLowPrice": 440,
+        "targetHighPrice": 870,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 54,
+        "grossMargins": 0.67657,
+        "profitMargins": 0.41169998,
+        "returnOnEquity": 0.34221,
+        "revenueGrowth": 0.188,
+        "earningsGrowth": 0.323,
+        "forwardEps": 24.22781,
+        "trailingEps": 19.16,
+        "forwardPE": 20.342325,
+        "trailingPE": 25.72286,
+        "dividendRate": 3.92,
+        "dividendYield": 0.008,
+        "currentYearEpsAvg": 20.02857,
+        "currentYearRevenueAvg": 395964321340,
+        "nextYearEpsAvg": 24.22781,
+        "nextYearRevenueAvg": 477996506320,
+        "currentYearEndDate": "Wed Jun 30",
+        "nextYearEndDate": "Fri Jun 30",
+        "fetchedAt": "2026-11-28T21:37:09.514Z"
+    }
+}

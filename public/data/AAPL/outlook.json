@@ -1,0 +1,183 @@
+{
+    "id": "AAPL",
+    "name": "蘋果",
+    "unit": "美元",
+    "source": "Erste Group Bank / KeyBanc / stockanalysis.com 46 位分析師共識",
+    "updatedAt": "2026-11-28",
+    "note": "財年 9 月底結算；25 億台裝置生態系為護城河",
+    "years": [
+        {
+            "year": "FY2025",
+            "status": "actual",
+            "revenue": "416",
+            "revenueGrowth": "+4%",
+            "eps": "7.95",
+            "epsGrowth": "+10%",
+            "grossMargin": "~47%",
+            "priceLow": "169",
+            "priceMid": "220",
+            "priceHigh": "260",
+            "pe": "~28x",
+            "dividend": "$0.25 季",
+            "drivers": [
+                "服務業務 $100B 年營收，高毛利率穩定成長",
+                "iPhone 16 系列帶動換機潮",
+                "大中華市場回穩，Q1 達 $25B+",
+                "蘋果智慧（Apple Intelligence）AI 功能推出"
+            ],
+            "risks": [
+                "iPhone 銷售成長有限，市場飽和",
+                "反壟斷/App Store 監管壓力（歐盟）"
+            ]
+        },
+        {
+            "year": "FY2026",
+            "status": "forecast",
+            "revenue": "460~480",
+            "revenueGrowth": "+10~15%",
+            "eps": "8.68",
+            "epsGrowth": "+9%",
+            "grossMargin": "47~49%",
+            "priceLow": "210",
+            "priceMid": "270",
+            "priceHigh": "370",
+            "pe": "~31x",
+            "dividend": "$0.27 季",
+            "drivers": [
+                "Q1 FY2026 EPS $2.84 超預期，iPhone 創歷史新高 $85B",
+                "服務業務突破 $30B/季歷史新高",
+                "iPhone 17 需求被描述為「空前」",
+                "摺疊 iPhone 2026/2027 推出機率極高（市場預期 85%）"
+            ],
+            "risks": [
+                "美國對中國關稅影響 iPhone 供應鏈成本",
+                "AI 功能差異化不足，難以提高售價溢價"
+            ]
+        },
+        {
+            "year": "FY2027",
+            "status": "forecast",
+            "revenue": "495~510",
+            "revenueGrowth": "+4~7%",
+            "eps": "9.0~9.6",
+            "epsGrowth": "+3~10%",
+            "grossMargin": "48~50%",
+            "priceLow": "250",
+            "priceMid": "320",
+            "priceHigh": "400",
+            "pe": "~33x",
+            "dividend": "$0.29 季",
+            "drivers": [
+                "摺疊 iPhone 傳延後或取消，Jefferies 下修 FY2028/2029 EPS 預估",
+                "共識 FY2027 EPS $9.52，KeyBanc 較保守估 $9.01",
+                "服務業務（廣告/Apple TV+/健康）持續擴張",
+                "$100B 回購授權，每股盈餘持續提升"
+            ],
+            "risks": [
+                "⚠️ 摺疊 iPhone 若取消，Jefferies 下修 2026-2031 iPhone ASP CAGR 至 6.8%（原估 9.0%）",
+                "中美貿易戰升溫影響大陸市場",
+                "KeyBanc：「先別急著買」評級，估值偏高"
+            ]
+        },
+        {
+            "year": "FY2028",
+            "status": "forecast",
+            "revenue": "525~555",
+            "revenueGrowth": "+6~9%",
+            "eps": "9.7~10.3",
+            "epsGrowth": "+8~9%",
+            "grossMargin": "49~51%",
+            "priceLow": "285",
+            "priceMid": "370",
+            "priceHigh": "490",
+            "pe": "~35x",
+            "dividend": "$0.31 季",
+            "drivers": [
+                "AR 眼鏡（Apple Vision 輕量版）大眾市場布局",
+                "健康科技：Apple Watch 醫療設備認證擴大",
+                "印度製造完成供應鏈分散化",
+                "AI/服務複利成長，自由現金流持續增加"
+            ],
+            "risks": [
+                "AR 頭戴設備市場滲透率能否達預期",
+                "硬體業務成長天花板"
+            ]
+        },
+        {
+            "year": "FY2029",
+            "status": "forecast",
+            "revenue": "610~660",
+            "revenueGrowth": "+7~10%",
+            "eps": "~12",
+            "epsGrowth": "+9~14%",
+            "grossMargin": "50~52%",
+            "priceLow": "320",
+            "priceMid": "430",
+            "priceHigh": "560",
+            "pe": "~35x",
+            "dividend": "$0.33 季",
+            "drivers": [
+                "25 億台裝置生態系深度貨幣化（服務 ARPU 提升）",
+                "蘋果汽車/自駕相關技術可能重新啟動",
+                "機器人/AR/健康 AI 三位一體布局",
+                "回購+股息雙軌，股東總回報穩定"
+            ],
+            "risks": [
+                "成長率持續放緩，估值難維持溢價",
+                "競爭對手（三星摺疊）市占爭奪"
+            ]
+        },
+        {
+            "year": "FY2030",
+            "status": "forecast",
+            "revenue": "660~720",
+            "revenueGrowth": "+7~10%",
+            "eps": "~13.5",
+            "epsGrowth": "+8~12%",
+            "grossMargin": "51~53%",
+            "priceLow": "360",
+            "priceMid": "480",
+            "priceHigh": "640",
+            "pe": "~34x",
+            "dividend": "$0.36 季",
+            "drivers": [
+                "服務業務可能達 $200B 年營收，提升整體毛利",
+                "全球最高忠誠度品牌，抗跌防禦屬性佳",
+                "AI 軟體訂閱模式（Apple Intelligence Pro）貢獻利潤",
+                "24/7 Wall St 目標 $323（12 個月），長期分析師更樂觀"
+            ],
+            "risks": [
+                "市場成熟後本益比壓縮",
+                "AI 生態被 Google/MSFT/NVDA 稀釋"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "AAPL",
+        "currency": "USD",
+        "currentPrice": 358.54,
+        "targetMeanPrice": 345.6313,
+        "targetLowPrice": 250,
+        "targetHighPrice": 425,
+        "recommendationKey": "buy",
+        "numberOfAnalystOpinions": 39,
+        "grossMargins": 0.48786,
+        "profitMargins": 0.27604,
+        "returnOnEquity": 1.42257,
+        "revenueGrowth": 0.117,
+        "earningsGrowth": 0.141,
+        "forwardEps": 10.57273,
+        "trailingEps": 8.98,
+        "forwardPE": 33.91177,
+        "trailingPE": 39.926506,
+        "dividendRate": 1.08,
+        "dividendYield": 0.003,
+        "currentYearEpsAvg": 9.42944,
+        "currentYearRevenueAvg": 528236958590,
+        "nextYearEpsAvg": 10.59913,
+        "nextYearRevenueAvg": 571120334580,
+        "currentYearEndDate": "Thu Sep 30",
+        "nextYearEndDate": "Sat Sep 30",
+        "fetchedAt": "2026-11-28T21:37:15.772Z"
+    }
+}

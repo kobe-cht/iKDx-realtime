@@ -1,0 +1,177 @@
+{
+    "id": "2308",
+    "name": "台達電",
+    "unit": "新台幣",
+    "source": "Yahoo Finance 分析師共識（22 位）+ 2026 Q3 財報 + 產業報告",
+    "updatedAt": "2026-11-28",
+    "note": "EPS/股價單位：新台幣；AI 伺服器電源解決方案領導廠",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "~5,549",
+            "revenueGrowth": "+32%",
+            "eps": "~23.1",
+            "epsGrowth": "+71%",
+            "grossMargin": "~34%",
+            "priceLow": "800",
+            "priceMid": "1,330",
+            "priceHigh": "1,750",
+            "pe": "~59x",
+            "dividend": "NT$11.6",
+            "drivers": [
+                "AI 伺服器電源（NVIDIA Blackwell 主要供應商），電源業務營收翻倍成長",
+                "EV 電源解決方案持續放量",
+                "工業自動化與電動車充電椿穩健貢獻"
+            ],
+            "risks": [
+                "AI 資本支出週期波動",
+                "新台幣升值侵蝕海外營收"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "7,350~7,550",
+            "revenueGrowth": "+32~36%",
+            "eps": "36~38",
+            "epsGrowth": "+56~64%",
+            "grossMargin": "35~36%",
+            "priceLow": "1,100",
+            "priceMid": "1,600",
+            "priceHigh": "2,100",
+            "pe": "~43x",
+            "dividend": "NT$17~19",
+            "drivers": [
+                "前三季 EPS 26.63（Q1 7.91、Q2 9.68、Q3 9.04），Q4 若維持 9~11 元，全年約 36~38 元",
+                "NVIDIA GB300/Rubin 平台電源與液冷方案出貨持續，前八月營收年增約 41%",
+                "資料中心電源基礎設施單櫃功率攀升，ASP 同步走高"
+            ],
+            "risks": [
+                "Q3 EPS 9.04 低於市場預期（約 10.4~11.5），毛利率 34.1% 低於預期的 35.7%，主因零組件短缺與客戶建廠延遲造成存貨評價損失",
+                "股價自 2,585 高點回落逾 5 成，外資賣超，估值倍數壓縮",
+                "客戶集中度風險（高度依賴 NVIDIA 供應鏈時程）"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "9,300~10,300",
+            "revenueGrowth": "+27~36%",
+            "eps": "48~56",
+            "epsGrowth": "+30~51%",
+            "grossMargin": "35~37%",
+            "priceLow": "1,400",
+            "priceMid": "2,000",
+            "priceHigh": "2,600",
+            "pe": "~38x",
+            "dividend": "NT$24~28",
+            "drivers": [
+                "Rubin Ultra／下一代 AI 平台液冷方案全面放量",
+                "電動車充電椿基礎設施建設加速（歐美政策帶動）",
+                "自動化/機器人電源模組新成長曲線"
+            ],
+            "risks": [
+                "先進電源技術資本支出壓力",
+                "全球資料中心建設週期若放緩，訂單能見度下降"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "11,000~12,500",
+            "revenueGrowth": "+18~22%",
+            "eps": "57~67",
+            "epsGrowth": "+19~20%",
+            "grossMargin": "36~38%",
+            "priceLow": "1,600",
+            "priceMid": "2,250",
+            "priceHigh": "2,900",
+            "pe": "~36x",
+            "dividend": "NT$28~34",
+            "drivers": [
+                "AI 資料中心電源/散熱方案成熟期，毛利結構持續優化",
+                "工業自動化與機器人電源需求擴大",
+                "全球電動車滲透率提升，充電基礎設施加速鋪展"
+            ],
+            "risks": [
+                "同業競爭加劇，ASP 面臨下修壓力",
+                "地緣政治供應鏈成本上升"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "12,800~14,600",
+            "revenueGrowth": "+16~17%",
+            "eps": "66~78",
+            "epsGrowth": "+16~17%",
+            "grossMargin": "37~39%",
+            "priceLow": "1,750",
+            "priceMid": "2,500",
+            "priceHigh": "3,250",
+            "pe": "~35x",
+            "dividend": "NT$33~39",
+            "drivers": [
+                "電源與散熱解決方案領導地位持續鞏固",
+                "AI 基礎設施建設進入穩定成長期",
+                "自動化/EV/資料中心三大成長引擎並行"
+            ],
+            "risks": [
+                "AI CapEx 若觸頂，成長率明顯放緩",
+                "毛利率成長空間有限，估值壓縮風險"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "14,500~16,700",
+            "revenueGrowth": "+13~14%",
+            "eps": "75~90",
+            "epsGrowth": "+14~15%",
+            "grossMargin": "37~40%",
+            "priceLow": "1,950",
+            "priceMid": "2,800",
+            "priceHigh": "3,650",
+            "pe": "~34x",
+            "dividend": "NT$38~45",
+            "drivers": [
+                "AI 基礎設施電源龍頭地位確立，長期現金流穩健",
+                "電動車/自動化長期需求提供第二成長曲線",
+                "股利持續成長，機構長線資金偏好"
+            ],
+            "risks": [
+                "成長率自然放緩，估值回歸合理區間",
+                "技術替代風險（新型散熱/供電架構）"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "2308.TW",
+        "currency": "TWD",
+        "currentPrice": 1125,
+        "targetMeanPrice": 2244.9546,
+        "targetLowPrice": 1260,
+        "targetHighPrice": 4120,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 22,
+        "grossMargins": 0.35268003,
+        "profitMargins": 0.12336001,
+        "returnOnEquity": 0.28527,
+        "revenueGrowth": 0.311,
+        "earningsGrowth": 0.263,
+        "forwardEps": 60.37381,
+        "trailingEps": 33.24,
+        "forwardPE": 18.633883,
+        "trailingPE": 33.844765,
+        "dividendRate": 11.6,
+        "dividendYield": 0.010299999,
+        "currentYearEpsAvg": 37.64402,
+        "currentYearRevenueAvg": 757591105970,
+        "nextYearEpsAvg": 60.37389,
+        "nextYearRevenueAvg": 1063176424790,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:00.122Z"
+    }
+}

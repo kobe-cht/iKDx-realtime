@@ -1,0 +1,179 @@
+{
+    "id": "2412",
+    "name": "中華電",
+    "unit": "新台幣",
+    "source": "Yahoo Finance 分析師共識（6 位）+ 公司法說會（2026/11/4，Q3 財報）",
+    "updatedAt": "2026-11-28",
+    "note": "EPS/股價單位：新台幣；台灣最大電信商，高股息防禦標的",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "2,361",
+            "revenueGrowth": "+5%",
+            "eps": "4.99",
+            "epsGrowth": "+6%",
+            "grossMargin": "~36%",
+            "priceLow": "115",
+            "priceMid": "128",
+            "priceHigh": "145",
+            "pe": "~27x",
+            "dividend": "NT$5.2",
+            "drivers": [
+                "全年營收/營業利益/淨利/EPS 全數創 8 年新高，優於財測",
+                "衛星（OneWeb/SES/Astranis）與 pre-6G 列為兩大新引擎",
+                "5G 用戶持續增長，行動與寬頻市占穩居第一",
+                "穩定高股息（殖利率 3~4%）"
+            ],
+            "risks": [
+                "電信業務成長受限於人口紅利",
+                "資本支出（5G/光纖/衛星）持續壓力"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "2,550~2,590",
+            "revenueGrowth": "+8~10%",
+            "eps": "5.50~5.65",
+            "epsGrowth": "+10~13%",
+            "grossMargin": "37~38%",
+            "priceLow": "135",
+            "priceMid": "150",
+            "priceHigh": "165",
+            "pe": "~27x",
+            "dividend": "NT$5.4~5.7",
+            "drivers": [
+                "前三季 EPS 4.25（Q1 1.30、Q2 1.38、Q3 1.57），累計營收、營業利益、稅前與稅後淨利皆已超過全年財測，管理層有信心全年優於財測",
+                "Q3 EPS 1.57、稅後淨利 122.2 億（年增 29.5%），含子公司青埔開發案的一次性資產活化利益，為 2009 年以來單季同期最高",
+                "企業 ICT 營收年增 19%（雲端 +45%、IDC +26%、資安 +22%），Q3 ICT 新增訂單年增 84%，1–9 月訂單已達 2025 全年的 1.4 倍",
+                "5G 智慧型手機滲透率達 49.6%，行動市占創高，並規劃 5G SA 與 Google AI 合作"
+            ],
+            "risks": [
+                "Q3 的資產活化利益屬一次性，管理層表示短期不預期有同等規模貢獻，Q4 EPS 預期回到約 1.3 元",
+                "企業客戶群稅前利益年減 3.1%（績效獎金提列與低毛利 ICT 專案占比上升）",
+                "現價（約 157）已高於分析師目標均價 136.5，估值偏高"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "2,620~2,700",
+            "revenueGrowth": "+2~5%",
+            "eps": "5.30~5.55",
+            "epsGrowth": "-5~0%",
+            "grossMargin": "37~39%",
+            "priceLow": "133",
+            "priceMid": "144",
+            "priceHigh": "160",
+            "pe": "~26x",
+            "dividend": "NT$5.3~5.6",
+            "drivers": [
+                "pre-6G／AIoT 技術逐步商轉，企業數位轉型需求增加",
+                "衛星事業規模擴大，海外/離島覆蓋商機浮現",
+                "穩定配息政策延續，機構存股買盤支撐"
+            ],
+            "risks": [
+                "電信市場飽和，價格競爭壓縮毛利",
+                "衛星事業前期投資回收期較長"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "2,620~2,750",
+            "revenueGrowth": "+3~4%",
+            "eps": "5.45~5.75",
+            "epsGrowth": "+3~4%",
+            "grossMargin": "37~39%",
+            "priceLow": "132",
+            "priceMid": "146",
+            "priceHigh": "165",
+            "pe": "~25x",
+            "dividend": "NT$5.4~5.7",
+            "drivers": [
+                "pre-6G 技術標準逐步成熟，領先卡位新一代通訊",
+                "企業雲端/資安/AIoT 服務組合持續擴大",
+                "衛星事業對海外/物聯網客戶貢獻提升"
+            ],
+            "risks": [
+                "電信基礎業務成長天花板明顯",
+                "新業務投資回報時程不確定"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "2,700~2,850",
+            "revenueGrowth": "+3%",
+            "eps": "5.60~5.95",
+            "epsGrowth": "+3~4%",
+            "grossMargin": "38~40%",
+            "priceLow": "136",
+            "priceMid": "152",
+            "priceHigh": "172",
+            "pe": "~25x",
+            "dividend": "NT$5.5~5.8",
+            "drivers": [
+                "衛星+pre-6G 雙引擎成為第二成長曲線",
+                "企業數位轉型/AI 應用服務貢獻持續提升",
+                "股利連續成長，防禦型存股地位穩固"
+            ],
+            "risks": [
+                "整體電信產業成長率長期偏低",
+                "新技術資本支出持續壓縮自由現金流"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "2,780~2,950",
+            "revenueGrowth": "+3%",
+            "eps": "5.75~6.15",
+            "epsGrowth": "+3~4%",
+            "grossMargin": "38~40%",
+            "priceLow": "140",
+            "priceMid": "158",
+            "priceHigh": "180",
+            "pe": "~25x",
+            "dividend": "NT$5.7~6.0",
+            "drivers": [
+                "衛星通訊/pre-6G 進入穩定貢獻期",
+                "台灣最大電信商地位穩固，現金流可預測性高",
+                "殖利率具吸引力，機構長線資金持續青睞"
+            ],
+            "risks": [
+                "電信業務成熟後估值難有明顯重評價",
+                "新興通訊技術（低軌衛星國際業者）競爭"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "2412.TW",
+        "currency": "TWD",
+        "currentPrice": 165.5,
+        "targetMeanPrice": 144.5,
+        "targetLowPrice": 129,
+        "targetHighPrice": 160,
+        "recommendationKey": "hold",
+        "numberOfAnalystOpinions": 6,
+        "grossMargins": 0.3682,
+        "profitMargins": 0.16606002,
+        "returnOnEquity": 0.11372,
+        "revenueGrowth": 0.167,
+        "earningsGrowth": 0.294,
+        "forwardEps": 5.4906,
+        "trailingEps": 5.41,
+        "forwardPE": 30.142426,
+        "trailingPE": 30.591497,
+        "dividendRate": 5.2,
+        "dividendYield": 0.031400003,
+        "currentYearEpsAvg": 5.32815,
+        "currentYearRevenueAvg": 255990273770,
+        "nextYearEpsAvg": 5.4906,
+        "nextYearRevenueAvg": 259457041020,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:04.818Z"
+    }
+}

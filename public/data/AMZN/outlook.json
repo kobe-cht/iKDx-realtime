@@ -1,0 +1,178 @@
+{
+    "id": "AMZN",
+    "name": "亞馬遜",
+    "unit": "美元",
+    "source": "Erste Group Bank / MarketBeat / stockanalysis.com 60 位分析師共識",
+    "updatedAt": "2026-11-28",
+    "note": "AWS 為核心利潤引擎；零售+雲端+AI 三大業務線",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "~700",
+            "revenueGrowth": "+12%",
+            "eps": "~6.31",
+            "epsGrowth": "+15%",
+            "grossMargin": "~49%",
+            "priceLow": "180",
+            "priceMid": "220",
+            "priceHigh": "260",
+            "pe": "~35x",
+            "dividend": "無",
+            "drivers": [
+                "AWS 成長重新加速（+19%+）",
+                "電商業務轉型為高毛利模式",
+                "Anthropic 戰略合作 + 自研 Trainium AI 晶片"
+            ],
+            "risks": [
+                "AWS 競爭加劇（Azure/GCP）",
+                "電商物流成本壓力"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "820~850",
+            "revenueGrowth": "+17~21%",
+            "eps": "8.5~9.0",
+            "epsGrowth": "+35~43%",
+            "grossMargin": "50~52%",
+            "priceLow": "230",
+            "priceMid": "320",
+            "priceHigh": "400",
+            "pe": "~31x",
+            "dividend": "無",
+            "drivers": [
+                "Q2 2026 EPS $5.75 大幅超預期（共識 $1.82，含一次性項目）",
+                "市值已突破 $3 兆美元，股價逼近 $278",
+                "AWS/廣告業務雙引擎維持高速成長",
+                "Amazon 市值突破 $3T 里程碑"
+            ],
+            "risks": [
+                "電商物流/人力成本上升",
+                "AWS 競爭（Azure/GCP）持續加劇"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "930~980",
+            "revenueGrowth": "+13~15%",
+            "eps": "9.9~10.0",
+            "epsGrowth": "+16%",
+            "grossMargin": "51~53%",
+            "priceLow": "260",
+            "priceMid": "330",
+            "priceHigh": "400",
+            "pe": "~28x",
+            "dividend": "無",
+            "drivers": [
+                "Erste Group Bank 連續上修 FY2027 EPS，最新達 $9.96（原共識僅 $7.71）",
+                "AWS AI 基礎設施服務（Trainium/Bedrock）加速放量",
+                "廣告業務持續高毛利成長",
+                "MarketBeat 平均目標價 $322.56"
+            ],
+            "risks": [
+                "AWS 競爭壓力（Azure/GCP AI 搶單）",
+                "CapEx 大幅提升壓縮短期自由現金流"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "1,040~1,110",
+            "revenueGrowth": "+12~13%",
+            "eps": "11.5~12.5",
+            "epsGrowth": "+16~25%",
+            "grossMargin": "52~54%",
+            "priceLow": "300",
+            "priceMid": "380",
+            "priceHigh": "460",
+            "pe": "~27x",
+            "dividend": "無",
+            "drivers": [
+                "AWS AI 服務進入規模化收益期，毛利率持續改善",
+                "電商業務物流自動化/機器人降低履約成本",
+                "廣告+訂閱（Prime）業務持續高速成長"
+            ],
+            "risks": [
+                "AI 資本支出回報若不如預期，拖累利潤率",
+                "全球電商競爭（沃爾瑪、Temu、Shein）"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "1,160~1,250",
+            "revenueGrowth": "+11~13%",
+            "eps": "13.5~14.5",
+            "epsGrowth": "+16~17%",
+            "grossMargin": "53~55%",
+            "priceLow": "340",
+            "priceMid": "430",
+            "priceHigh": "520",
+            "pe": "~27x",
+            "dividend": "無",
+            "drivers": [
+                "AWS 穩居全球雲端龍頭，AI 推理服務貢獻顯著",
+                "電商+物流網路全面自動化完成",
+                "廣告業務成為第三大高毛利成長引擎"
+            ],
+            "risks": [
+                "成長率隨規模擴大自然放緩",
+                "反壟斷監管風險（電商+雲端雙重審查）"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "1,290~1,390",
+            "revenueGrowth": "+11~12%",
+            "eps": "15.5~17",
+            "epsGrowth": "+15~17%",
+            "grossMargin": "54~56%",
+            "priceLow": "380",
+            "priceMid": "480",
+            "priceHigh": "580",
+            "pe": "~26x",
+            "dividend": "無",
+            "drivers": [
+                "AWS/廣告/電商三引擎成熟期，自由現金流大幅提升",
+                "全球物流網路效率持續優化，履約成本佔比降低",
+                "AI 基礎設施投資回報全面兌現"
+            ],
+            "risks": [
+                "市場成熟後估值倍數面臨壓縮",
+                "地緣政治/關稅政策影響跨境電商"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "AMZN",
+        "currency": "USD",
+        "currentPrice": 254.12,
+        "targetMeanPrice": 326.34033,
+        "targetLowPrice": 230,
+        "targetHighPrice": 405,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 60,
+        "grossMargins": 0.51374,
+        "profitMargins": 0.16900998,
+        "returnOnEquity": 0.27416,
+        "revenueGrowth": 0.121,
+        "earningsGrowth": -0.031,
+        "forwardEps": 10.92608,
+        "trailingEps": 12.37,
+        "forwardPE": 23.258112,
+        "trailingPE": 20.54325,
+        "dividendRate": null,
+        "dividendYield": 0,
+        "currentYearEpsAvg": 12.79857,
+        "currentYearRevenueAvg": 829232641140,
+        "nextYearEpsAvg": 10.67043,
+        "nextYearRevenueAvg": 960547943550,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:12.641Z"
+    }
+}

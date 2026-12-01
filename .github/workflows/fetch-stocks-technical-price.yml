@@ -1,0 +1,78 @@
+name: Fetch Stock Technical Data
+# 抓股票清單及各股股價，儲存至 public/data/stock_list.json 及 public/data/<代號>/all.json、YYYYMMDD.json
+# 排程由 cloudflare-cron-worker 以 workflow_dispatch 觸發（台灣時間 13:35、13:55），
+# 不設原生 schedule，避免與 worker 重複觸發、節省 GitHub Actions 額度。
+# 註：原 iKDx 版本另有「Fetch CNN Index」步驟（crawler/fetch-global-data.js → global.json），
+#     本 repo 的 global.json 已由 scripts/fetch-cnn-realtime.js（fetch-realtime.yml）產生，故不再執行。
+on:
+    workflow_dispatch:
+
+concurrency:
+    group: ${{ github.workflow }}
+    cancel-in-progress: false
+
+jobs:
+    fetch-stock-data:
+        runs-on: ubuntu-latest
+        timeout-minutes: 30
+
+        # 設定權限以允許推送
+        permissions:
+            contents: write
+        env:
+            # FinMind token（選填；未設定時以免 token 的較低額度呼叫）
+            FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '20'
+                  cache: 'npm'
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Fetch Stock Data
+              run: node crawler/fetch-stocks-technical-price.js
+
+            - name: Fetch Market Index (TAIEX, S&P 500 & SOX)
+              run: node crawler/fetch-index-price.js
+
+            - name: Commit & Push
+              run: |
+                  git config --local user.email "github-actions[bot]@users.noreply.github.com"
+                  git config --local user.name "github-actions[bot]"
+
+                  # 只 stage 本爬蟲寫入的檔案（不使用 git add -A 整個 repo）；
+                  # realtime.json / global.json / world/ 由其他 workflow 負責，不在此提交
+                  git add -A -- \
+                      public/data/stock_list.json \
+                      public/data/index.json \
+                      ':(glob)public/data/*/all.json' \
+                      ':(glob)public/data/*/[0-9]*.json'
+
+                  if git diff --cached --quiet; then
+                    echo "No changes to commit"
+                    exit 0
+                  fi
+
+                  TW_TIME=$(TZ=Asia/Taipei date +"%Y-%m-%d %H:%M")
+                  git commit -m "Update stock data - $TW_TIME"
+                  # 推之前 rebase，避免與 realtime / world 等 workflow 同時推送衝突（與 fetch-realtime.yml 相同策略）
+                  # --autostash：自動暫存未 stage 的變更，避免「cannot pull with rebase: unstaged changes」
+                  for i in $(seq 1 8); do
+                    git pull --rebase --autostash -X theirs origin main || true
+                    if git push; then
+                      echo "Push succeeded on attempt $i"
+                      exit 0
+                    fi
+                    echo "Push failed (attempt $i), retrying..."
+                    # 隨機退避，避免多支 workflow 同時重試再次相撞
+                    sleep $((RANDOM % 10 + 5))
+                  done
+                  echo "::error::Push failed after 8 attempts"
+                  exit 1

@@ -1,11 +1,16 @@
 /**
- * 同步股票白名單腳本（單一真實來源：主專案 iKDx）
+ * 同步股票白名單腳本
  *
- * 讀取主專案 src/configs/stock-ids.js 的白名單，重新產生 realtime repo 需要的：
+ * 讀取白名單 stock-ids.js，重新產生 realtime repo 需要的：
  *   - target_stock_ids.json   （台股「有抓收盤」的目標 ID 清單）
  *   - us_stock_list.json       （美股個股 + ETF，含中文名稱）
  *
- * 使用時機：主專案白名單（TARGET_STOCK_IDS / US_STOCK_IDS / US_ETF_IDS）有增減時，
+ * 白名單來源（依序）：
+ *   1. 環境變數 IKDX_MAIN_REPO 指定的主專案：<IKDX_MAIN_REPO>/src/configs/stock-ids.js
+ *   2. 本 repo 的 crawler/lib/stock-ids.js（爬蟲搬移後的單一真實來源，crawler/config.js 也讀這份）
+ *   3. 相鄰資料夾的主專案 ../iKDx/src/configs/stock-ids.js（舊行為，作為備援）
+ *
+ * 使用時機：白名單（TARGET_STOCK_IDS / US_STOCK_IDS / US_ETF_IDS）有增減時，
  *           在 realtime repo 執行一次，再 commit & push。
  *
  * 用法：
@@ -19,10 +24,18 @@ const { pathToFileURL } = require('url');
 
 const ROOT = path.join(__dirname, '..');
 
-// 主專案路徑：預設為同工作區的相鄰資料夾 ../iKDx，可用環境變數覆寫
-const MAIN_REPO = process.env.IKDX_MAIN_REPO ? path.resolve(process.env.IKDX_MAIN_REPO) : path.join(ROOT, '..', 'iKDx');
+const LOCAL_STOCK_IDS_PATH = path.join(ROOT, 'crawler', 'lib', 'stock-ids.js');
+const SIBLING_STOCK_IDS_PATH = path.join(ROOT, '..', 'iKDx', 'src', 'configs', 'stock-ids.js');
 
-const STOCK_IDS_PATH = path.join(MAIN_REPO, 'src', 'configs', 'stock-ids.js');
+function resolveStockIdsPath() {
+    if (process.env.IKDX_MAIN_REPO) {
+        return path.join(path.resolve(process.env.IKDX_MAIN_REPO), 'src', 'configs', 'stock-ids.js');
+    }
+    if (fs.existsSync(LOCAL_STOCK_IDS_PATH)) return LOCAL_STOCK_IDS_PATH;
+    return SIBLING_STOCK_IDS_PATH;
+}
+
+const STOCK_IDS_PATH = resolveStockIdsPath();
 
 // 由 stock-ids.js 原始碼解析 `'ID', // 名稱` 形式，建立 id → 名稱對照表
 function parseNameMap(sourceText) {
@@ -48,12 +61,14 @@ function readJsonSafe(filePath, fallback) {
 
 async function main() {
     if (!fs.existsSync(STOCK_IDS_PATH)) {
-        console.error(`❌ 找不到主專案白名單檔：${STOCK_IDS_PATH}`);
-        console.error('   請確認 iKDx 與 iKDx-realtime 為相鄰資料夾，或設定 IKDX_MAIN_REPO 環境變數。');
+        console.error(`❌ 找不到白名單檔：${STOCK_IDS_PATH}`);
+        console.error('   請確認 crawler/lib/stock-ids.js 存在，或設定 IKDX_MAIN_REPO 環境變數指向主專案。');
         process.exit(1);
     }
 
-    // 動態 import 主專案的 ESM 設定檔（純資料、無 Node/瀏覽器 API）
+    console.log(`白名單來源：${path.relative(ROOT, STOCK_IDS_PATH)}`);
+
+    // 動態 import ESM 白名單檔（純資料、無 Node/瀏覽器 API）
     const stockIds = await import(pathToFileURL(STOCK_IDS_PATH).href);
     const { TARGET_STOCK_IDS, US_STOCK_IDS, US_ETF_IDS } = stockIds;
 

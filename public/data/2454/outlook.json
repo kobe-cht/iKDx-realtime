@@ -1,0 +1,183 @@
+{
+    "id": "2454",
+    "name": "聯發科",
+    "unit": "新台幣",
+    "source": "FactSet 26 位分析師共識 + SemiAnalysis TPU 出貨預測（2026/8）",
+    "updatedAt": "2026-11-28",
+    "note": "EPS/股價單位：新台幣；股利殖利率約 6%+",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "5,960",
+            "revenueGrowth": "+12%",
+            "eps": "66.16",
+            "epsGrowth": "-1%",
+            "grossMargin": "~49%",
+            "priceLow": "1,070",
+            "priceMid": "1,500",
+            "priceHigh": "2,295",
+            "pe": "~23x",
+            "dividend": "NT$53.5",
+            "drivers": [
+                "手機晶片旗艦天璣系列穩住市占",
+                "AI ASIC 訂單（Google TPU）開始佈局",
+                "聯發科攜手微軟研究院開發 AI 技術",
+                "全年 EPS 66.16 元，維持歷史高水準"
+            ],
+            "risks": [
+                "手機主流需求疲軟，AI ASIC 量產延遲",
+                "Google TPU 專案時程傳出雜音"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "6,600~7,300",
+            "revenueGrowth": "+11~22%",
+            "eps": "68~85",
+            "epsGrowth": "+3~29%",
+            "grossMargin": "49~51%",
+            "priceLow": "2,600",
+            "priceMid": "3,900",
+            "priceHigh": "5,000",
+            "pe": "~46x",
+            "dividend": "NT$55~65",
+            "drivers": [
+                "股價 8 月已衝上 NT$3,920（較 3 個月前目標區間大幅上修）",
+                "AI ASIC 2026 年營收目標仍達 $20 億美元",
+                "Google TPU v7e 已量產出貨，貢獻營收持續放量",
+                "外資預估 2026/2027 營收年增率上修"
+            ],
+            "risks": [
+                "⚠️ SemiAnalysis（2026/8）下修 TPU v7 出貨量：320萬→270萬台，股價單日重挫 4%",
+                "手機業務偏弱，毛利率短期承壓",
+                "新台幣升值侵蝕海外收益"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "8,800~10,200",
+            "revenueGrowth": "+33~40%",
+            "eps": "108~135",
+            "epsGrowth": "+59~65%",
+            "grossMargin": "53~56%",
+            "priceLow": "3,200",
+            "priceMid": "4,600",
+            "priceHigh": "6,200",
+            "pe": "~34x",
+            "dividend": "NT$80~100",
+            "drivers": [
+                "AI ASIC 2027 年營收目標 $123 億美元（倍增期）",
+                "占整體營收比重達 39%（外資最新上修）",
+                "Google TPU v8e／新一代 TPU（傳與 AMD 合作設計）放量",
+                "四大券商共識：真正主升段在 2027"
+            ],
+            "risks": [
+                "AI ASIC 設計案延誤或客戶砍單風險（近期已見先例）",
+                "Google 傳分散供應鏈至 AMD，長期訂單能見度存疑"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "11,000~12,800",
+            "revenueGrowth": "+22~28%",
+            "eps": "150~180",
+            "epsGrowth": "+30~50%",
+            "grossMargin": "55~58%",
+            "priceLow": "2,800",
+            "priceMid": "3,500",
+            "priceHigh": "4,500",
+            "pe": "~25x",
+            "dividend": "NT$100~130",
+            "drivers": [
+                "AI ASIC 占營收超過 40%，毛利結構大幅改善",
+                "下一代 TPU v9/v10 合作持續擴大",
+                "手機晶片受惠摺疊 iPhone 需求",
+                "主權 AI/企業 AI 推動邊緣晶片需求"
+            ],
+            "risks": [
+                "Broadcom、高通等競爭者搶占 AI ASIC 市場",
+                "全球景氣回落壓縮資本支出"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "12,000~14,000",
+            "revenueGrowth": "+18~25%",
+            "eps": "165~200",
+            "epsGrowth": "+18~25%",
+            "grossMargin": "57~60%",
+            "priceLow": "3,200",
+            "priceMid": "4,200",
+            "priceHigh": "5,500",
+            "pe": "~23x",
+            "dividend": "NT$120~150",
+            "drivers": [
+                "AI ASIC 進入成熟量產，毛利率接近旗艦手機",
+                "整體毛利率跨越 55% 後估值重評價",
+                "5G/AI 邊緣計算晶片整合商機",
+                "股利成長，長期現金殖利率仍維持高水準"
+            ],
+            "risks": [
+                "自研晶片（Google/Amazon）比例提升蠶食訂單",
+                "IC 設計整體競爭格局惡化"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "14,000~16,000",
+            "revenueGrowth": "+15~20%",
+            "eps": "185~220",
+            "epsGrowth": "+12~20%",
+            "grossMargin": "58~61%",
+            "priceLow": "3,800",
+            "priceMid": "4,800",
+            "priceHigh": "6,000",
+            "pe": "~22x",
+            "dividend": "NT$140~170",
+            "drivers": [
+                "AI ASIC 占營收超過 50%，公司轉型完成",
+                "元宇宙/機器人 AI 晶片新需求打開",
+                "台積電先進製程合作關係穩固",
+                "股利持續成長，機構長線資金偏好"
+            ],
+            "risks": [
+                "估值天花板：規模愈大成長率難維持",
+                "地緣政治供應鏈風險"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "2454.TW",
+        "currency": "TWD",
+        "currentPrice": 3680,
+        "targetMeanPrice": 6163.423,
+        "targetLowPrice": 4000,
+        "targetHighPrice": 10400,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 26,
+        "grossMargins": 0.46240002,
+        "profitMargins": 0.16025999,
+        "returnOnEquity": 0.22211,
+        "revenueGrowth": 0.183,
+        "earningsGrowth": 0.104,
+        "forwardEps": 154.6238,
+        "trailingEps": 62.2,
+        "forwardPE": 23.7997,
+        "trailingPE": 59.163986,
+        "dividendRate": 53.5,
+        "dividendYield": 0.0145000005,
+        "currentYearEpsAvg": 72.9833,
+        "currentYearRevenueAvg": 685684867110,
+        "nextYearEpsAvg": 155.31268,
+        "nextYearRevenueAvg": 1196740645230,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:36:58.548Z"
+    }
+}

@@ -1,0 +1,118 @@
+name: Fetch US Stock Fundamental Data (EPS, Dividend, ROE)
+# 各時段分不同星期執行，避免單日消耗超過 25 次/Key 的 API 限額
+# 10 組 API Key × 25 次/天 = 250 次/天額度（Key 只從 GitHub Secrets ALPHA_VANTAGE_KEY_1..10 取得）
+# Slot 0（半導體）：週日、週一、週四 UTC 01:00
+# Slot 1（雲端/AI/軟體）：週二、週五 UTC 01:00
+# Slot 2（消費科技+金融+其他）：週三、週六 UTC 01:00
+# Slot 3（ETF）：每天 UTC 01:30
+# 使用 Alpha Vantage API（多組 Key 輪替），失敗時以 yfinance / stockanalysis 備援
+on:
+    schedule:
+        - cron: '0 1 * * 0,1,4' # Slot 0 - 週日、週一、週四 UTC 01:00
+        - cron: '0 1 * * 2,5' # Slot 1 - 週二、週五 UTC 01:00
+        - cron: '0 1 * * 3,6' # Slot 2 - 週三、週六 UTC 01:00
+        - cron: '30 1 * * *' # Slot 3 - 每天 UTC 01:30
+    workflow_dispatch:
+        inputs:
+            slot_index:
+                description: '時段索引 (0=半導體, 1=雲端AI, 2=消費金融, 3=ETFs，留空=全部)'
+                required: false
+                default: ''
+
+concurrency:
+    group: ${{ github.workflow }}-${{ github.event.schedule || github.event.inputs.slot_index }}
+    cancel-in-progress: false
+
+jobs:
+    fetch-us-stock-fundamental-data:
+        runs-on: ubuntu-latest
+
+        # 設定權限以允許推送
+        permissions:
+            contents: write
+        env:
+            # Alpha Vantage API Keys（只從 GitHub Secrets 取得，原始碼內不含任何 key）
+            ALPHA_VANTAGE_KEY_1: ${{ secrets.ALPHA_VANTAGE_KEY_1 }}
+            ALPHA_VANTAGE_KEY_2: ${{ secrets.ALPHA_VANTAGE_KEY_2 }}
+            ALPHA_VANTAGE_KEY_3: ${{ secrets.ALPHA_VANTAGE_KEY_3 }}
+            ALPHA_VANTAGE_KEY_4: ${{ secrets.ALPHA_VANTAGE_KEY_4 }}
+            ALPHA_VANTAGE_KEY_5: ${{ secrets.ALPHA_VANTAGE_KEY_5 }}
+            ALPHA_VANTAGE_KEY_6: ${{ secrets.ALPHA_VANTAGE_KEY_6 }}
+            ALPHA_VANTAGE_KEY_7: ${{ secrets.ALPHA_VANTAGE_KEY_7 }}
+            ALPHA_VANTAGE_KEY_8: ${{ secrets.ALPHA_VANTAGE_KEY_8 }}
+            ALPHA_VANTAGE_KEY_9: ${{ secrets.ALPHA_VANTAGE_KEY_9 }}
+            ALPHA_VANTAGE_KEY_10: ${{ secrets.ALPHA_VANTAGE_KEY_10 }}
+
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '20'
+                  cache: 'npm'
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Install Python yfinance (備援使用)
+              run: pip install yfinance --quiet
+
+            - name: 判斷時段索引 (SLOT_INDEX)
+              run: |
+                  INPUT="${{ github.event.inputs.slot_index }}"
+                  SCHEDULE="${{ github.event.schedule }}"
+                  if [[ -n "$INPUT" ]]; then
+                    echo "SLOT_INDEX=$INPUT" >> $GITHUB_ENV
+                  elif [[ "$SCHEDULE" == "0 1 * * 0,1,4" ]]; then
+                    echo "SLOT_INDEX=0" >> $GITHUB_ENV
+                  elif [[ "$SCHEDULE" == "0 1 * * 2,5" ]]; then
+                    echo "SLOT_INDEX=1" >> $GITHUB_ENV
+                  elif [[ "$SCHEDULE" == "0 1 * * 3,6" ]]; then
+                    echo "SLOT_INDEX=2" >> $GITHUB_ENV
+                  elif [[ "$SCHEDULE" == "30 1 * * *" ]]; then
+                    echo "SLOT_INDEX=3" >> $GITHUB_ENV
+                  fi
+
+            - name: Fetch US Stock Fundamental Data
+              run: node crawler/fetch-us-stocks-fundamental.js
+
+            - name: Commit & Push
+              run: |
+                  git config --local user.email "github-actions[bot]@users.noreply.github.com"
+                  git config --local user.name "github-actions[bot]"
+
+                  # 只 stage 本爬蟲寫入的檔案（不使用 git add -A 整個 repo）；
+                  # realtime.json / global.json / world/ 由其他 workflow 負責，不在此提交
+                  git add -A -- \
+                      ':(glob)public/data/*/eps.json' \
+                      ':(glob)public/data/*/per.json' \
+                      ':(glob)public/data/*/dividend.json' \
+                      ':(glob)public/data/*/roe.json' \
+                      ':(glob)public/data/*/fcf.json' \
+                      ':(glob)public/data/*/revenue.json' \
+                      ':(glob)public/data/*/gross_margin.json' \
+                      ':(glob)public/data/*/net_margin.json'
+
+                  if git diff --cached --quiet; then
+                    echo "No changes to commit"
+                    exit 0
+                  fi
+
+                  TW_TIME=$(TZ=Asia/Taipei date +"%Y-%m-%d %H:%M")
+                  git commit -m "📦 build(us-stock): 更新美股基本面資料 - $TW_TIME"
+                  # 推之前 rebase，避免與 realtime / world 等 workflow 同時推送衝突（與 fetch-realtime.yml 相同策略）
+                  # --autostash：自動暫存未 stage 的變更，避免「cannot pull with rebase: unstaged changes」
+                  for i in $(seq 1 8); do
+                    git pull --rebase --autostash -X theirs origin main || true
+                    if git push; then
+                      echo "Push succeeded on attempt $i"
+                      exit 0
+                    fi
+                    echo "Push failed (attempt $i), retrying..."
+                    # 隨機退避，避免多支 workflow 同時重試再次相撞
+                    sleep $((RANDOM % 10 + 5))
+                  done
+                  echo "::error::Push failed after 8 attempts"
+                  exit 1

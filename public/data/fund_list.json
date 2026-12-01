@@ -1,0 +1,197 @@
+[
+    {
+        "id": "F00000VTAH",
+        "name": "富達全球科技基金",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=FTZR0"
+    },
+    {
+        "id": "F000001V09",
+        "name": "安聯台灣智慧基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACDD19"
+    },
+    {
+        "id": "F0GBR04AR8",
+        "name": "貝萊德世界黃金基金A2",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010001.djhtm?a=SHZ18"
+    },
+    {
+        "id": "F0GBR04K8F",
+        "name": "貝萊德世界能源基金A2",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010001.djhtm?a=shza6"
+    },
+    {
+        "id": "F00001EM6G",
+        "name": "元大2至10年投資級企業債券基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACYT175"
+    },
+    {
+        "id": "F0HKG05X22",
+        "name": "安聯台灣科技基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACDD04"
+    },
+    {
+        "id": "F0HKG05X2C",
+        "name": "統一奔騰基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACPS10"
+    },
+    {
+        "id": "F0HKG05X20",
+        "name": "野村優質基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACIC01"
+    },
+    {
+        "id": "F0HKG05X4I",
+        "name": "安聯台灣大壩基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACDD01"
+    },
+    {
+        "id": "F0HKG05X0O",
+        "name": "統一黑馬基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACPS02"
+    },
+    {
+        "id": "F0HKG05X09",
+        "name": "群益馬拉松基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACCA03"
+    },
+    {
+        "id": "F0HKG05X0E",
+        "name": "野村成長基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACIC04"
+    },
+    {
+        "id": "ACCA09",
+        "name": "群益創新科技基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACCA09"
+    },
+    {
+        "id": "ACFH06",
+        "name": "復華數位經濟基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACFH06"
+    },
+    {
+        "id": "ACYT151",
+        "name": "元大台灣卓越50ETF連結基金A不配息",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACYT151"
+    },
+    {
+        "id": "ACYT153",
+        "name": "元大台灣高股息ETF連結基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACYT153"
+    },
+    {
+        "id": "ACCA278",
+        "name": "群益台灣高息ETF-B(台幣)",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=ACCA278"
+    },
+    {
+        "id": "AC0052",
+        "name": "富邦台灣科技指數基金",
+        "type": "fund",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/ya/yp010000.djhtm?a=AC0052"
+    },
+    {
+        "id": "F000011TN5",
+        "name": "貝萊德世界科技基金A2(美元)",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=SHZ71"
+    },
+    {
+        "id": "FLZ07",
+        "name": "富蘭克林高科技基金美元A",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=FLZ07"
+    },
+    {
+        "id": "ALZ60",
+        "name": "聯博全球高收益基金AT(美元)",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=ALZ60"
+    },
+    {
+        "id": "JFZ57",
+        "name": "摩根太平洋科技基金",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=JFZ57"
+    },
+    {
+        "id": "ALZ01",
+        "name": "聯博美國成長基金A(美元)",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=ALZ01"
+    },
+    {
+        "id": "FLZ92",
+        "name": "富坦穩定月收益美元A(Mdis)",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=FLZ92"
+    },
+    {
+        "id": "TLZ64",
+        "name": "安聯收益成長-AM穩定月收(美元)",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=TLZ64"
+    },
+    {
+        "id": "FLZ30",
+        "name": "富蘭克林坦伯頓新興國家固定收益",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=FLZ30"
+    },
+    {
+        "id": "ALZ59",
+        "name": "聯博美國收益基金AT(美元)",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=ALZ59"
+    },
+    {
+        "id": "JFZ91",
+        "name": "摩根新興市場本地債券基金",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=JFZ91"
+    },
+    {
+        "id": "FLZ33",
+        "name": "富蘭克林美國政府基金美元A",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=FLZ33"
+    },
+    {
+        "id": "PIZA4",
+        "name": "鋒裕匯理新興市場債券基金",
+        "type": "fund",
+        "currency": "USD",
+        "moneyDjUrl": "https://www.moneydj.com/funddj/yp/yp010001.djhtm?a=PIZA4"
+    }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "CashDividendPaymentDate": "2019-09-19",
+    "CashEarningsDistribution": 0.38,
+    "CashExDividendTradingDate": "2019-08-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2019-08-25"
+  },
+  {
+    "CashDividendPaymentDate": "2026-07-17",
+    "CashEarningsDistribution": 0.5,
+    "CashExDividendTradingDate": "2026-06-22",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-06-28"
+  }
+]

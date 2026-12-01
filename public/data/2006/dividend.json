@@ -1,0 +1,82 @@
+[
+  {
+    "CashDividendPaymentDate": "2017-09-08",
+    "CashEarningsDistribution": 1.3,
+    "CashExDividendTradingDate": "2017-08-04",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2017-08-12"
+  },
+  {
+    "CashDividendPaymentDate": "2018-08-03",
+    "CashEarningsDistribution": 1.4,
+    "CashExDividendTradingDate": "2018-06-29",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2018-07-07"
+  },
+  {
+    "CashDividendPaymentDate": "2019-08-16",
+    "CashEarningsDistribution": 1.2,
+    "CashExDividendTradingDate": "2019-07-16",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2019-07-22"
+  },
+  {
+    "CashDividendPaymentDate": "2020-07-17",
+    "CashEarningsDistribution": 1.35,
+    "CashExDividendTradingDate": "2020-06-12",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2020-06-20"
+  },
+  {
+    "CashDividendPaymentDate": "2021-07-22",
+    "CashEarningsDistribution": 1.5,
+    "CashExDividendTradingDate": "2021-06-25",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2021-07-03"
+  },
+  {
+    "CashDividendPaymentDate": "2022-04-29",
+    "CashEarningsDistribution": 6.4,
+    "CashExDividendTradingDate": "2022-03-25",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2022-04-02"
+  },
+  {
+    "CashDividendPaymentDate": "2023-05-04",
+    "CashEarningsDistribution": 3.5,
+    "CashExDividendTradingDate": "2023-03-30",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2023-04-05"
+  },
+  {
+    "CashDividendPaymentDate": "2024-04-26",
+    "CashEarningsDistribution": 4.2,
+    "CashExDividendTradingDate": "2024-03-22",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2024-03-30"
+  },
+  {
+    "CashDividendPaymentDate": "2025-04-23",
+    "CashEarningsDistribution": 4,
+    "CashExDividendTradingDate": "2025-03-20",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2025-03-26"
+  },
+  {
+    "CashDividendPaymentDate": "2026-04-24",
+    "CashEarningsDistribution": 4.3,
+    "CashExDividendTradingDate": "2026-03-20",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-03-28"
+  }
+]

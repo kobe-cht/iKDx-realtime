@@ -4,7 +4,9 @@
 
 ## 功能
 
-透過 GitHub Actions 在台灣時間每週一到週五 9:00 至 13:50 期間抓取目標股票的即時股價。工作流程由專案外部的 cloudflare-cron-worker 約每 10 分鐘觸發一次（排程設定在 worker，不在本專案；見下方「GitHub Actions」）。
+透過 GitHub Actions 在台灣時間每週一到週五 9:00 至 13:50 期間抓取目標股票的即時股價。工作流程由本 repo 的 [`cloudflare-cron-worker/`](cloudflare-cron-worker/) 約每 10 分鐘觸發一次（排程設定在 worker，不在 workflow 檔；見下方「GitHub Actions」）。
+
+另外，原本在主專案 iKDx 的收盤、基本面、基金、匯率等爬蟲也已搬到本 repo（見「收盤與基本面爬蟲」）。
 
 ## 目標股票清單
 
@@ -20,17 +22,18 @@
 
 ## 同步白名單
 
-主專案的白名單（`TARGET_STOCK_IDS` / `US_STOCK_IDS` / `US_ETF_IDS`）有增減時，於本機執行：
+白名單（`TARGET_STOCK_IDS` / `US_STOCK_IDS` / `US_ETF_IDS`）有增減時，於本機執行：
 
 ```bash
 npm run sync-lists
 ```
 
-腳本會讀取**同工作區相鄰的** `../iKDx/src/configs/stock-ids.js`（單一真實來源），
-重新產生 `target_stock_ids.json` 與 `us_stock_list.json`，並列出新增/移除的差異。
+腳本預設讀取本 repo 的 [`crawler/lib/stock-ids.js`](crawler/lib/stock-ids.js)（爬蟲搬移後的單一真實來源，
+`crawler/config.js` 也讀這份），重新產生 `target_stock_ids.json` 與 `us_stock_list.json`，並列出新增/移除的差異。
 完成後 commit & push，GitHub Actions 下次排程即套用。
 
-> 若主專案不在相鄰資料夾，可用 `IKDX_MAIN_REPO=/path/to/iKDx npm run sync-lists` 指定路徑。
+> 若要改用主專案的白名單，可用 `IKDX_MAIN_REPO=/path/to/iKDx npm run sync-lists` 指定路徑；
+> 本 repo 沒有 `crawler/lib/stock-ids.js` 時，才退回讀取相鄰的 `../iKDx/src/configs/stock-ids.js`。
 
 ## 資料格式
 
@@ -133,6 +136,51 @@ npm run sync-world            # 補上新代碼（預設 Yahoo 來源）；--pru
 
 `econ.json` 格式：`{ generated, ok, total, items: { <指標代碼>: { v 最新值, prev 前一期, d 變動, unit 單位, ref 期間('2026-09' | '2026-Q3' | '2026-10-24'), via 來源, light? 燈號, stale? } } }`。
 
+## 收盤與基本面爬蟲（從 iKDx 搬移）
+
+原本放在主專案 iKDx 的爬蟲已全部搬到本 repo 的 [`crawler/`](crawler/)，本 repo 是**唯一**抓資料的地方；
+輸出同樣寫在 `public/data/`，由 Cloudflare Pages 自動部署（不再需要 iKDx 的 build / GitHub Pages 部署步驟）。
+`crawler/` 是 ESM（資料夾內 `package.json` 設 `"type": "module"`），請一律在 repo 根目錄執行。細節見 [`crawler/README.md`](crawler/README.md)。
+
+| workflow                                                  | 觸發                                                           | 腳本                                                      | 輸出（`public/data/` 下）                                                    |
+| --------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| `fetch-stocks-technical-price.yml`                        | cron-worker：台灣 13:35、13:55（週一到週五）                    | `fetch-stocks-technical-price.js`、`fetch-index-price.js` | `stock_list.json`、`<代號>/all.json`、`<代號>/YYYYMMDD.json`、`index.json`    |
+| `fetch-index-price.yml`                                   | cron-worker：週六台灣 13:55                                     | `fetch-index-price.js`                                    | `TAIEX/`、`SP500/`、`SOX/` 的 `all.json`、`YYYYMMDD.json`                     |
+| `fetch-us-stocks-technical-price.yml`                     | cron-worker：UTC 21:30                                          | `fetch-us-stocks-technical-price.js`                      | 美股 `<代號>/all.json`、`YYYYMMDD.json`、`index.json`                          |
+| `fetch-stocks-fundamental-dividend.yml`                   | schedule：平日 UTC 01:30                                        | `fetch-stocks-fundamental-dividend.js`                    | `<代號>/dividend.json`                                                        |
+| `fetch-stocks-fundamental-dy-per-pbr.yml`                 | schedule：平日 UTC 09:00                                        | `fetch-stocks-fundamental-dy-per-pbr.js`                  | `<代號>/dividend_yield.json`、`per.json`、`pbr.json`                          |
+| `fetch-stocks-fundamental-revenue-eps-gm-nm-roe-fcf.yml`  | schedule：平日 UTC 07:00 / 10:00 / 12:00（3 批）                | `fetch-stocks-fundamental-revenue-eps-gm-nm-roe-fcf.js`   | `<代號>/eps.json`、`revenue.json`、`gross_margin.json`、`net_margin.json`、`roe.json`、`fcf.json` |
+| `fetch-us-stocks-fundamental.yml`                         | schedule：UTC 01:00（依星期分 slot）、01:30（ETF）               | `fetch-us-stocks-fundamental.js`                          | 美股 `<代號>/eps.json`、`per.json`、`dividend.json`、`roe.json`、`fcf.json`、`revenue.json`… |
+| `fetch-stocks-outlook.yml`                                | schedule：週六 UTC 14:00                                        | `fetch-stocks-outlook.js`                                 | `<代號>/outlook.json`                                                         |
+| `fetch-funds.yml`                                         | schedule：平日 UTC 02:00                                        | `fetch-funds-price.js`、`fetch-funds-dividend.js`         | 基金 `<代號>/all.json`、`YYYYMMDD.json`、`dividend.json`、`index.json`         |
+| `fetch-currency-exchange.yml`                             | schedule：平日 UTC 05:50                                        | `fetch-currency-exchange.js`                              | `USD/all.json`、`USD/YYYYMMDD.json`、`index.json`                             |
+
+所有 workflow 皆可在 GitHub Actions 頁面手動觸發（`workflow_dispatch`），每支都有自己的 `concurrency` group；
+commit 時**只 stage 該爬蟲寫入的檔案**（不會動到 `realtime.json`、`global.json`、`world/`），
+推送前 `git pull --rebase` 並重試，避免與每 10 分鐘的即時 workflow 互相衝突。
+
+- `public/data/index.json`：全站總 index（各股期間檔檔名），由各爬蟲結束時呼叫 `generate-master-index.js` 重新產生；
+  只有 `realtime.json` 的目錄與 `world/` 不會列入。
+- `global.json`（CNN 恐慌與貪婪指數）仍以 `scripts/fetch-cnn-realtime.js` 為準（格式相同、`cnnUpdateTime` 固定為台灣時間）；
+  主專案的 `crawler/cnn-index.js` 雖一併搬來，但**不在任何 workflow 執行**，避免兩邊互相覆寫。
+- 歷史資料已從 iKDx 的 `public/data/` 複製一份作為起點，爬蟲會在既有檔案上增量合併。
+
+### 需要設定的 GitHub Secrets（Settings → Secrets and variables → Actions）
+
+| Secret                                         | 用途                                                                                       |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| `ALPHA_VANTAGE_KEY_1` … `ALPHA_VANTAGE_KEY_10` | 美股基本面（Alpha Vantage，每組每天 25 次）；全部未設定時只用 yfinance 備援                 |
+| `FINMIND_TOKEN`（選填）                        | FinMind API；未設定時以免 token 的較低額度呼叫                                              |
+
+> 本 repo 為公開 repo：金鑰只從環境變數讀取，**原始碼內不得寫入任何 key / token**。
+
+### Cloudflare cron worker
+
+排程觸發器的原始碼在 [`cloudflare-cron-worker/`](cloudflare-cron-worker/)（從 iKDx 搬來），所有 workflow 一律觸發本 repo，
+使用 worker secret `KOBE_GITHUB_TOKEN`（`npx wrangler secret put KOBE_GITHUB_TOKEN`）。
+worker 名稱沿用 `ikdx-cron-worker`，從本 repo 部署會**取代**原本 iKDx 的 worker；部署前舊 worker 仍會觸發 iKDx 的爬蟲。
+詳見 [`cloudflare-cron-worker/README.md`](cloudflare-cron-worker/README.md)。
+
 ## 本地測試
 
 ```bash
@@ -147,11 +195,17 @@ npm run fetch-tw-top
 npm run fetch-world-top
 npm run fetch-world-fng
 
+# 收盤 / 基本面爬蟲（會連網抓整批資料，請斟酌執行）
+npm run crawl:tw-price
+npm run crawl:us-fundamental  # 需設定 ALPHA_VANTAGE_KEY_1..10，並 pip install yfinance
+npm run crawl:master-index    # 只重建 public/data/index.json，不連網
+```
+
 > 本機在 HTTP proxy 後面時，axios 會被擋（HTTP 400）：加上環境變數 `NODE_USE_ENV_PROXY=1`（Node 24+）即可。GitHub Actions 不需要。
 
 ## GitHub Actions
 
-工作流程檔裡沒有 cron；由專案外部的 cloudflare-cron-worker 以 `workflow_dispatch` 觸發，大約每 10 分鐘一次（實際頻率以 worker 的設定為準）：
+即時類 workflow 檔裡沒有 cron；由本 repo 的 [`cloudflare-cron-worker/`](cloudflare-cron-worker/) 以 `workflow_dispatch` 觸發，大約每 10 分鐘一次（實際頻率以 worker 的設定為準）：
 
 - 台股：台灣時間週一至週五 09:00 - 13:50
 - 美股：紐約時間週一至週五 09:30 - 16:10（含收盤後 16:03 抓最終收盤價）

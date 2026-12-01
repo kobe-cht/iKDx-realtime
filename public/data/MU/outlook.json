@@ -1,0 +1,132 @@
+{
+    "id": "MU",
+    "name": "美光科技",
+    "unit": "美元",
+    "source": "Yahoo Finance 45 位分析師共識（2026-11-01）；公司財報",
+    "updatedAt": "2026-11-28",
+    "note": "財年 8 月底結算；DRAM/HBM/NAND 記憶體龍頭，受 AI 資料中心需求帶動進入超級景氣循環；EPS 為 GAAP，以財年（FY）標示",
+    "years": [
+        {
+            "year": "FY2025",
+            "status": "actual",
+            "revenue": "~37.4",
+            "revenueGrowth": "+49%",
+            "eps": "7.86",
+            "epsGrowth": "+519%",
+            "grossMargin": "",
+            "priceLow": "62",
+            "priceMid": "119",
+            "priceHigh": "130",
+            "pe": "~15x",
+            "dividend": "$0.115 季",
+            "drivers": [
+                "HBM3E 出貨放量，DRAM 價格自谷底回升",
+                "AI 伺服器帶動高容量 DDR5、企業級 SSD 需求",
+                "財年由虧損轉為大幅獲利"
+            ],
+            "risks": [
+                "記憶體屬高度景氣循環產業，價格反轉速度快",
+                "客戶集中於 NVIDIA 等 AI 供應鏈"
+            ]
+        },
+        {
+            "year": "FY2026",
+            "status": "actual",
+            "revenue": "~133.2",
+            "revenueGrowth": "+256%",
+            "eps": "75.06",
+            "epsGrowth": "+855%",
+            "grossMargin": "~75%",
+            "priceLow": "114",
+            "priceMid": "933",
+            "priceHigh": "1255",
+            "pe": "~12x",
+            "dividend": "$0.15 季",
+            "drivers": [
+                "DRAM／HBM 供不應求，合約價大幅上漲",
+                "單季毛利率由 56% 升至 87%，營運槓桿極端放大",
+                "財年稅後淨利約 $850 億，現金流大幅改善"
+            ],
+            "risks": [
+                "毛利率處於歷史高位，後續難以再成長",
+                "股價單年漲幅過大，估值對景氣反轉極敏感"
+            ]
+        },
+        {
+            "year": "FY2027",
+            "status": "forecast",
+            "revenue": "~275.5",
+            "revenueGrowth": "+107%",
+            "eps": "~176.5",
+            "epsGrowth": "+135%",
+            "grossMargin": "~85%",
+            "priceLow": "700",
+            "priceMid": "1560",
+            "priceHigh": "2400",
+            "pe": "~9x",
+            "dividend": "$0.15 季",
+            "drivers": [
+                "共識 EPS $161~215，營收 $2,124~3,140 億（Yahoo 共識）",
+                "HBM4 世代放量，AI 資料中心記憶體需求持續超過供給",
+                "FQ1（至 11 月）EPS 共識 $38.3，營收 $617 億",
+                "分析師目標價均值約 $1,562（區間 $361~$3,000，分歧極大）"
+            ],
+            "risks": [
+                "DRAM 新增產能（含中國業者）可能使價格於 2027 後反轉",
+                "目標價區間極寬，部分分析師目標價已落後股價",
+                "AI 資本支出放緩將直接衝擊 HBM 需求"
+            ]
+        },
+        {
+            "year": "FY2028",
+            "status": "forecast",
+            "revenue": "~319.7",
+            "revenueGrowth": "+16%",
+            "eps": "~207.8",
+            "epsGrowth": "+18%",
+            "grossMargin": "~80%",
+            "priceLow": "700",
+            "priceMid": "1700",
+            "priceHigh": "3000",
+            "pe": "~8x",
+            "dividend": "$0.15 季",
+            "drivers": [
+                "共識 EPS $136~336，區間寬代表景氣循環高峰後的不確定性",
+                "HBM 長約鎖定部分供給，緩衝價格波動",
+                "成長率由爆發轉為溫和，估值焦點移向獲利持續性"
+            ],
+            "risks": [
+                "景氣循環見頂後獲利衰退風險（低端 EPS 預估低於 FY2027）",
+                "資本支出攀升壓縮自由現金流"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "MU",
+        "currency": "USD",
+        "currentPrice": 646.95,
+        "targetMeanPrice": 1529.6888,
+        "targetLowPrice": 361,
+        "targetHighPrice": 3000,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 45,
+        "grossMargins": 0.80716,
+        "profitMargins": 0.63796,
+        "returnOnEquity": 0.8826,
+        "revenueGrowth": 3.793,
+        "earningsGrowth": 10.595,
+        "forwardEps": 204.98972,
+        "trailingEps": 79.98,
+        "forwardPE": 3.156012,
+        "trailingPE": 8.088897,
+        "dividendRate": 0.6,
+        "dividendYield": 0.00090000004,
+        "currentYearEpsAvg": 175.08318,
+        "currentYearRevenueAvg": 275314170530,
+        "nextYearEpsAvg": 204.98972,
+        "nextYearRevenueAvg": 316395708050,
+        "currentYearEndDate": "Tue Aug 31",
+        "nextYearEndDate": "Thu Aug 31",
+        "fetchedAt": "2026-11-28T21:37:22.037Z"
+    }
+}

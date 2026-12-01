@@ -1,0 +1,182 @@
+{
+    "id": "2885",
+    "name": "元大金",
+    "unit": "新台幣",
+    "source": "Win 投資 / HelloSafe / 鉅亨網 / Yahoo Finance 分析師共識",
+    "updatedAt": "2026-11-28",
+    "note": "EPS/股價單位：新台幣；連續 18 年穩定配息",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "1,284",
+            "revenueGrowth": "+0%",
+            "eps": "2.74",
+            "epsGrowth": "-1%",
+            "grossMargin": "N/A",
+            "priceLow": "28",
+            "priceMid": "34",
+            "priceHigh": "40",
+            "pe": "~12x",
+            "dividend": "NT$1.85",
+            "drivers": [
+                "元大證券：台灣最大券商，受惠台股日均量",
+                "保險浮存金投資收益穩健",
+                "連續 18 年配息，防禦型存股首選",
+                "台股 AI 行情帶動手續費收入增加"
+            ],
+            "risks": [
+                "股市量縮直接衝擊手續費收入",
+                "金融業整體競爭加劇"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "1,550~1,750",
+            "revenueGrowth": "+21~36%",
+            "eps": "4.2~4.7",
+            "epsGrowth": "+53~72%",
+            "grossMargin": "N/A",
+            "priceLow": "55",
+            "priceMid": "70",
+            "priceHigh": "80",
+            "pe": "~16x",
+            "dividend": "NT$2.8~3.2",
+            "drivers": [
+                "⚡ 股價已大幅超越 3 個月前預估區間（現價 NT$69.7 vs 原目標中值 NT$51）",
+                "Q1 2026 營收年增 77.69%，元大金成長最神勇",
+                "全年 13 家金控獲利創史上同期第 2 高，證券/資管收入強勁",
+                "元大投信 100% 整合入元大金，資管規模擴大"
+            ],
+            "risks": [
+                "Fed 政策轉向可能壓縮利差收益",
+                "股價漲幅已大，短線獲利回吐風險增加",
+                "台股若大幅修正，成交量大幅下滑"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "1,650~1,900",
+            "revenueGrowth": "+6~9%",
+            "eps": "4.4~5.0",
+            "epsGrowth": "+5~6%",
+            "grossMargin": "N/A",
+            "priceLow": "62",
+            "priceMid": "78",
+            "priceHigh": "90",
+            "pe": "~16x",
+            "dividend": "NT$3.0~3.4",
+            "drivers": [
+                "降息環境下債券評價回升，保險子公司受益",
+                "元大投顧/投信整合完成，財管業務提升",
+                "海外（韓國、東南亞）擴張提供新成長引擎"
+            ],
+            "risks": [
+                "金融業監管趨嚴",
+                "全球股市若進入空頭，券商業務受創"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "1,750~2,050",
+            "revenueGrowth": "+6~8%",
+            "eps": "4.7~5.4",
+            "epsGrowth": "+6~8%",
+            "grossMargin": "N/A",
+            "priceLow": "68",
+            "priceMid": "86",
+            "priceHigh": "100",
+            "pe": "~16x",
+            "dividend": "NT$2.5~3.0",
+            "drivers": [
+                "海外業務（韓國元大儲蓄銀行）貢獻成長",
+                "AI 財富管理服務/機器人投顧商機",
+                "台股市場持續發展，龍頭地位鞏固",
+                "長期 EPS 複利成長，估值重評價空間"
+            ],
+            "risks": [
+                "台灣房市/信貸風險可能傳導至金融業",
+                "利率長期低位壓縮淨利差（NIM）"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "1,850~2,200",
+            "revenueGrowth": "+6~7%",
+            "eps": "5.0~5.8",
+            "epsGrowth": "+6~7%",
+            "grossMargin": "N/A",
+            "priceLow": "74",
+            "priceMid": "94",
+            "priceHigh": "110",
+            "pe": "~16x",
+            "dividend": "NT$2.8~3.3",
+            "drivers": [
+                "金融業數位轉型完成，成本效率提升",
+                "台股 AI 資本市場長期活躍，券商受益",
+                "ETF 市場規模持續擴大（00878 等旗艦產品）",
+                "每股帳面價值穩定增長"
+            ],
+            "risks": [
+                "全球金融系統性風險（美國衰退傳導）",
+                "競爭者數位券商搶占年輕客群"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "1,950~2,350",
+            "revenueGrowth": "+5~7%",
+            "eps": "5.3~6.2",
+            "epsGrowth": "+6~7%",
+            "grossMargin": "N/A",
+            "priceLow": "80",
+            "priceMid": "102",
+            "priceHigh": "120",
+            "pe": "~17x",
+            "dividend": "NT$3.0~3.6",
+            "drivers": [
+                "連續 20+ 年配息預期，機構配置首選",
+                "台灣金融業整合機會",
+                "元大品牌資產持續累積",
+                "AI 投資顧問服務貢獻高毛利費用收入"
+            ],
+            "risks": [
+                "銀行業數位顛覆（FinTech 競爭）",
+                "壽險責任準備金增提壓力"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "2885.TW",
+        "currency": "TWD",
+        "currentPrice": 63.2,
+        "targetMeanPrice": 68.325,
+        "targetLowPrice": 54.5,
+        "targetHighPrice": 82,
+        "recommendationKey": "buy",
+        "numberOfAnalystOpinions": 4,
+        "grossMargins": 1,
+        "profitMargins": 0.33203,
+        "returnOnEquity": 0.17655,
+        "revenueGrowth": 0.878,
+        "earningsGrowth": 0.451,
+        "forwardEps": 4.32805,
+        "trailingEps": 2.63,
+        "forwardPE": 12.572136,
+        "trailingPE": 24.030418,
+        "dividendRate": 1.73,
+        "dividendYield": 0.0274,
+        "currentYearEpsAvg": 4.82671,
+        "currentYearRevenueAvg": 196348323990,
+        "nextYearEpsAvg": 5.02699,
+        "nextYearRevenueAvg": 203270658960,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:01.686Z"
+    }
+}

@@ -1,0 +1,182 @@
+{
+    "id": "NVDA",
+    "name": "輝達",
+    "unit": "美元",
+    "source": "UBS / stockanalysis.com 61 位分析師共識（2026/8）",
+    "updatedAt": "2026-11-28",
+    "note": "財年 1 月底結算；後復權 EPS",
+    "years": [
+        {
+            "year": "FY2025",
+            "status": "actual",
+            "revenue": "130",
+            "revenueGrowth": "+114%",
+            "eps": "2.99",
+            "epsGrowth": "+147%",
+            "grossMargin": "75%",
+            "priceLow": "86",
+            "priceMid": "125",
+            "priceHigh": "153",
+            "pe": "~42x",
+            "dividend": "$0.04 季",
+            "drivers": [
+                "Hopper H100/H200 AI 訓練需求爆炸性成長",
+                "資料中心營收 $115B（同比 +142%）",
+                "Blackwell 架構推出，訂單積壓 > $500B",
+                "CUDA 生態護城河無可撼動"
+            ],
+            "risks": [
+                "美國對華出口限制（中國市占降至 <5%）",
+                "估值過高，P/E 超 40x"
+            ]
+        },
+        {
+            "year": "FY2026",
+            "status": "forecast",
+            "revenue": "195~215",
+            "revenueGrowth": "+50~65%",
+            "eps": "4.20~4.80",
+            "epsGrowth": "+40~60%",
+            "grossMargin": "73~75%",
+            "priceLow": "120",
+            "priceMid": "215",
+            "priceHigh": "320",
+            "pe": "~47x",
+            "dividend": "$0.04 季",
+            "drivers": [
+                "Blackwell/Rubin $500B 訂單積壓陸續交付",
+                "中國市場 H20 重新開放，貢獻 +$25~30B",
+                "超大型雲端廠商 CapEx > $650B",
+                "AI 推理需求驅動新一波 GPU 升級"
+            ],
+            "risks": [
+                "DeepSeek 等低耗能模型衝擊 GPU 需求敘事",
+                "AMD MI300/自研晶片競爭加劇"
+            ]
+        },
+        {
+            "year": "FY2027",
+            "status": "forecast",
+            "revenue": "~400",
+            "revenueGrowth": "+85%",
+            "eps": "9.5~10.5",
+            "epsGrowth": "+95~110%",
+            "grossMargin": "73~75%",
+            "priceLow": "260",
+            "priceMid": "365",
+            "priceHigh": "500",
+            "pe": "~38x",
+            "dividend": "$0.04 季",
+            "drivers": [
+                "Q1 FY2027 營收 $81.62B（+85% YoY），大幅超越共識 $78.4B",
+                "Q1 調整後 EPS $1.98（+140% YoY），連續超預期",
+                "Blackwell/Rubin 訂單積壓持續放量交付",
+                "UBS：預期本季財報（8/26）供需緊張，指引上調空間大"
+            ],
+            "risks": [
+                "股價短期波動大，任何財報不如預期即劇烈修正",
+                "DeepSeek 等低耗能模型衝擊 GPU 需求敘事"
+            ]
+        },
+        {
+            "year": "FY2028",
+            "status": "forecast",
+            "revenue": "~500",
+            "revenueGrowth": "+25%",
+            "eps": "14~16",
+            "epsGrowth": "+45~55%",
+            "grossMargin": "72~75%",
+            "priceLow": "380",
+            "priceMid": "520",
+            "priceHigh": "680",
+            "pe": "~35x",
+            "dividend": "$0.04 季",
+            "drivers": [
+                "UBS 分析師 Timothy Arcuri：EPS 上修至 $15+（原估較低）",
+                "Rubin Ultra 平台放量，AI 基礎設施需求持續強勁",
+                "AI 從訓練轉向規模化推理，需求轉型",
+                "大規模自由現金流回購提升每股價值"
+            ],
+            "risks": [
+                "營收成長率回落後估值面臨壓縮",
+                "英特爾 Gaudi/AMD 追趕可能分食市場"
+            ]
+        },
+        {
+            "year": "FY2029",
+            "status": "forecast",
+            "revenue": "~590",
+            "revenueGrowth": "+18%",
+            "eps": "18~21",
+            "epsGrowth": "+30~35%",
+            "grossMargin": "72~74%",
+            "priceLow": "450",
+            "priceMid": "610",
+            "priceHigh": "800",
+            "pe": "~30x",
+            "dividend": "$0.04 季",
+            "drivers": [
+                "UBS：EPS 有望上看 $20（對應 2028 日曆年，約當財年 FY2029）",
+                "下一代架構（Feynman）佈局，持續每年迭代",
+                "機器人/人形機器人 AI 晶片新賽道",
+                "CUDA 生態護城河愈來愈深，軟體收入上升"
+            ],
+            "risks": [
+                "成長率趨緩，市場需要新故事",
+                "政策/監管風險（AI 壟斷調查）"
+            ]
+        },
+        {
+            "year": "FY2030",
+            "status": "forecast",
+            "revenue": "680~780",
+            "revenueGrowth": "+15~30%",
+            "eps": "23~29",
+            "epsGrowth": "+25~40%",
+            "grossMargin": "~73%",
+            "priceLow": "540",
+            "priceMid": "720",
+            "priceHigh": "950",
+            "pe": "~27x",
+            "dividend": "$0.04 季",
+            "drivers": [
+                "AI 基礎設施 $4T 年度規模，NVDA 占最大份額",
+                "Motley Fool 預估股價 $540~675（P/E 20~25x）",
+                "自由現金流大量回購，長期每股價值提升",
+                "AI CAGR 持續維持 30s% 高速成長"
+            ],
+            "risks": [
+                "自研晶片（Apple/Google/Amazon）替代加速",
+                "估值從高成長轉向成熟期收縮"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "NVDA",
+        "currency": "USD",
+        "currentPrice": 150.49,
+        "targetMeanPrice": 242.4278,
+        "targetLowPrice": 130,
+        "targetHighPrice": 425,
+        "recommendationKey": "buy",
+        "numberOfAnalystOpinions": 59,
+        "grossMargins": 0.74921,
+        "profitMargins": 0.62535,
+        "returnOnEquity": 1.17364,
+        "revenueGrowth": 1.032,
+        "earningsGrowth": 1.077,
+        "forwardEps": 16.60528,
+        "trailingEps": 9.38,
+        "forwardPE": 9.06278,
+        "trailingPE": 16.04371,
+        "dividendRate": 1,
+        "dividendYield": 0.0066000004,
+        "currentYearEpsAvg": 9.67246,
+        "currentYearRevenueAvg": 423796051400,
+        "nextYearEpsAvg": 16.60528,
+        "nextYearRevenueAvg": 726229969860,
+        "currentYearEndDate": "Sun Jan 31",
+        "nextYearEndDate": "Mon Jan 31",
+        "fetchedAt": "2026-11-28T21:37:06.388Z"
+    }
+}

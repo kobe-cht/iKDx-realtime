@@ -1,0 +1,34 @@
+[
+  {
+    "CashDividendPaymentDate": "2018-08-02",
+    "CashEarningsDistribution": 0.5,
+    "CashExDividendTradingDate": "2018-07-02",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2018-07-08"
+  },
+  {
+    "CashDividendPaymentDate": "2019-08-08",
+    "CashEarningsDistribution": 0.3,
+    "CashExDividendTradingDate": "2019-07-08",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2019-07-14"
+  },
+  {
+    "CashDividendPaymentDate": "2021-08-19",
+    "CashEarningsDistribution": 0.5,
+    "CashExDividendTradingDate": "2021-07-19",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2021-07-25"
+  },
+  {
+    "CashDividendPaymentDate": "2022-07-28",
+    "CashEarningsDistribution": 1.82,
+    "CashExDividendTradingDate": "2022-06-28",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2022-07-04"
+  }
+]

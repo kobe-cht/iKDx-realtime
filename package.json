@@ -12,11 +12,26 @@
     "fetch-world-top": "node scripts/fetch-world-top.js",
     "fetch-world-fng": "node scripts/fetch-world-fng.js",
     "sync-world": "node scripts/sync-world-markets.js",
-    "sync-lists": "node scripts/sync-stock-lists.js"
+    "sync-lists": "node scripts/sync-stock-lists.js",
+    "crawl:tw-price": "node crawler/fetch-stocks-technical-price.js",
+    "crawl:index": "node crawler/fetch-index-price.js",
+    "crawl:us-price": "node crawler/fetch-us-stocks-technical-price.js",
+    "crawl:us-fundamental": "node crawler/fetch-us-stocks-fundamental.js",
+    "crawl:tw-dividend": "node crawler/fetch-stocks-fundamental-dividend.js",
+    "crawl:tw-dy-per-pbr": "node crawler/fetch-stocks-fundamental-dy-per-pbr.js",
+    "crawl:tw-financials": "node crawler/fetch-stocks-fundamental-revenue-eps-gm-nm-roe-fcf.js",
+    "crawl:outlook": "node crawler/fetch-stocks-outlook.js",
+    "crawl:funds": "node crawler/fetch-funds-price.js && node crawler/fetch-funds-dividend.js",
+    "crawl:currency": "node crawler/fetch-currency-exchange.js",
+    "crawl:master-index": "node crawler/generate-master-index.js"
   },
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "axios": "^1.6.2"
+    "axios": "^1.6.2",
+    "cheerio": "^1.2.0",
+    "dayjs": "^1.11.21",
+    "lodash": "^4.18.1",
+    "yahoo-finance2": "^3.15.3"
   }
 }

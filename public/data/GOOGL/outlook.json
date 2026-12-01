@@ -1,0 +1,184 @@
+{
+    "id": "GOOGL",
+    "name": "谷歌",
+    "unit": "美元",
+    "source": "Citizens / KeyBanc / TipRanks / stockanalysis.com 64 位分析師共識",
+    "updatedAt": "2026-11-28",
+    "note": "含廣告、GCP 雲端、YouTube；2024 年首次發股息",
+    "years": [
+        {
+            "year": "2025",
+            "status": "actual",
+            "revenue": "~403",
+            "revenueGrowth": "+15%",
+            "eps": "~10.8",
+            "epsGrowth": "+34%",
+            "grossMargin": "~60%",
+            "priceLow": "141",
+            "priceMid": "314",
+            "priceHigh": "329",
+            "pe": "~29x",
+            "dividend": "$0.20 季",
+            "drivers": [
+                "Google Cloud GCP 成長加速（+28%+）",
+                "Gemini AI 整合入搜尋、Gmail、Docs 全面鋪展",
+                "YouTube 廣告與訂閱持續成長",
+                "首次發放股息，機構資金吸引力提升"
+            ],
+            "risks": [
+                "AI 搜尋顛覆傳統廣告模式（ChatGPT 搜尋威脅）",
+                "反壟斷：美國 DOJ 搜尋市場裁決壓力"
+            ]
+        },
+        {
+            "year": "2026",
+            "status": "forecast",
+            "revenue": "~500",
+            "revenueGrowth": "+24%",
+            "eps": "~19.7",
+            "epsGrowth": "+82%",
+            "grossMargin": "60~61%",
+            "priceLow": "260",
+            "priceMid": "310",
+            "priceHigh": "380",
+            "pe": "~16x",
+            "dividend": "$0.22 季",
+            "drivers": [
+                "Yahoo 共識：2026 營收 $4,962~5,053 億、EPS $18.9~20.8（52 位分析師）",
+                "GCP 雲端與 AI 算力需求強勁，Gemini 整合搜尋廣告",
+                "自研 TPU 外租（含 Anthropic）貢獻新營收",
+                "分析師 12 個月目標價 $325~$500，均值約 $407"
+            ],
+            "risks": [
+                "2026 EPS 年增 +82% 偏高，疑含股權投資評價利益；2027 共識 EPS 反降 25%，不宜以 19.7 直接推算 PE",
+                "反壟斷判決若要求分拆，衝擊估值",
+                "AI 資本支出攀升壓縮自由現金流"
+            ]
+        },
+        {
+            "year": "2027",
+            "status": "forecast",
+            "revenue": "~634",
+            "revenueGrowth": "+27%",
+            "eps": "~14.8",
+            "epsGrowth": "-25%",
+            "grossMargin": "60~62%",
+            "priceLow": "325",
+            "priceMid": "406",
+            "priceHigh": "500",
+            "pe": "~27x",
+            "dividend": "$0.22 季",
+            "drivers": [
+                "Yahoo 共識：2027 營收 $5,450~7,414 億、EPS $12.85~17.27（均值 $14.84）",
+                "Citizens：2027 GAAP EPS 上修至 $16.27，估值僅 21.3x（低於歷史均值）",
+                "KeyBanc：2026~2028 營收成長率可維持 20%+，Cloud 動能強",
+                "TPU v7e/v8e 量產，Google 自建 Nvidia 式晶片租賃業務（與 Anthropic 合作）",
+                "GCP AI 收入加速貢獻，雲端市占持續提升"
+            ],
+            "risks": [
+                "反壟斷判決若要求分拆，衝擊估值",
+                "TPU 供應鏈傳分散至 AMD，長期自研優勢是否減弱"
+            ]
+        },
+        {
+            "year": "2028",
+            "status": "forecast",
+            "revenue": "720~780",
+            "revenueGrowth": "+13~23%",
+            "eps": "19~21",
+            "epsGrowth": "+28~42%",
+            "grossMargin": "61~63%",
+            "priceLow": "340",
+            "priceMid": "430",
+            "priceHigh": "520",
+            "pe": "~22x",
+            "dividend": "$0.24 季",
+            "drivers": [
+                "AI 廣告（個人化精準廣告）毛利率超越傳統廣告",
+                "GCP 成為全球第二大雲端平台（超越 Azure）",
+                "Android AI 助理全面商業化",
+                "量子計算（Willow 晶片）早期商業應用開始"
+            ],
+            "risks": [
+                "AI 廣告監管（隱私法規）",
+                "GCP 競爭格局依然激烈"
+            ]
+        },
+        {
+            "year": "2029",
+            "status": "forecast",
+            "revenue": "810~880",
+            "revenueGrowth": "+11~13%",
+            "eps": "17~20",
+            "epsGrowth": "+15~20%",
+            "grossMargin": "62~64%",
+            "priceLow": "255",
+            "priceMid": "320",
+            "priceHigh": "400",
+            "pe": "~17x",
+            "dividend": "$0.26 季",
+            "drivers": [
+                "搜尋+廣告 AI 化完成，ARPU 大幅提升",
+                "Waymo 全球擴張，每公里收費高毛利模式",
+                "YouTube 訂閱（Premium+NFL+體育）持續貨幣化",
+                "AI 醫療/製藥（DeepMind AlphaFold）授權收入"
+            ],
+            "risks": [
+                "搜尋廣告市場份額被 AI 原生應用蠶食",
+                "中美脫鉤影響海外業務"
+            ]
+        },
+        {
+            "year": "2030",
+            "status": "forecast",
+            "revenue": "900~980",
+            "revenueGrowth": "+11~12%",
+            "eps": "19~23",
+            "epsGrowth": "+10~15%",
+            "grossMargin": "63~65%",
+            "priceLow": "280",
+            "priceMid": "360",
+            "priceHigh": "460",
+            "pe": "~17x",
+            "dividend": "$0.28 季",
+            "drivers": [
+                "搜尋+雲端+AI 三位一體，護城河極深",
+                "廣告市場 AI 化後毛利結構持續改善",
+                "Waymo 為自動駕駛商業化最成熟的玩家",
+                "股息成長+回購，長期股東報酬穩健"
+            ],
+            "risks": [
+                "估值持續被 MSFT/NVDA 壓縮",
+                "反壟斷結構性挑戰長期懸而未決"
+            ]
+        }
+    ],
+    "live": {
+        "symbol": "GOOGL",
+        "currency": "USD",
+        "currentPrice": 274.96,
+        "targetMeanPrice": 395.1078,
+        "targetLowPrice": 300,
+        "targetHighPrice": 500,
+        "recommendationKey": "strong_buy",
+        "numberOfAnalystOpinions": 54,
+        "grossMargins": 0.60857,
+        "profitMargins": 0.50031,
+        "returnOnEquity": 0.44286,
+        "revenueGrowth": 0.247,
+        "earningsGrowth": -0.253,
+        "forwardEps": 15.29738,
+        "trailingEps": 19.15,
+        "forwardPE": 17.977129,
+        "trailingPE": 14.358224,
+        "dividendRate": 0.88,
+        "dividendYield": 0.0032,
+        "currentYearEpsAvg": 19.53935,
+        "currentYearRevenueAvg": 499635909180,
+        "nextYearEpsAvg": 14.89727,
+        "nextYearRevenueAvg": 636424058670,
+        "currentYearEndDate": "Thu Dec 31",
+        "nextYearEndDate": "Fri Dec 31",
+        "fetchedAt": "2026-11-28T21:37:11.075Z"
+    }
+}

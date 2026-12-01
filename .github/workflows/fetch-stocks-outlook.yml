@@ -1,0 +1,81 @@
+name: Fetch Stocks Outlook (Analyst Consensus)
+# 每週一次抓取「未來展望」分析師共識（Yahoo Finance quoteSummary 免費 API），
+# 儲存至 public/data/<代號>/outlook.json
+on:
+    schedule:
+        - cron: '0 14 * * 6' # 每週六台灣 22:00（美股週五收盤後）
+    workflow_dispatch:
+        inputs:
+            only:
+                description: '僅抓取指定股票（逗號分隔，例：2330,NVDA），留空=全部'
+                required: false
+                default: ''
+
+concurrency:
+    group: ${{ github.workflow }}
+    cancel-in-progress: false
+
+jobs:
+    fetch-outlook:
+        runs-on: ubuntu-latest
+
+        # 設定權限以允許推送
+        permissions:
+            contents: write
+
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '20'
+                  cache: 'npm'
+
+            - name: Install dependencies
+              run: npm ci
+
+            - name: Determine only argument
+              id: only
+              run: |
+                  if [ -n "${{ github.event.inputs.only }}" ]; then
+                    echo "ARG=--only ${{ github.event.inputs.only }}" >> $GITHUB_OUTPUT
+                  else
+                    echo "ARG=" >> $GITHUB_OUTPUT
+                  fi
+
+            - name: Fetch outlook data
+              run: node crawler/fetch-stocks-outlook.js ${{ steps.only.outputs.ARG }}
+
+            - name: Commit & Push
+              run: |
+                  git config --local user.email "github-actions[bot]@users.noreply.github.com"
+                  git config --local user.name "github-actions[bot]"
+
+                  # 只 stage 本爬蟲寫入的檔案（不使用 git add -A 整個 repo）；
+                  # realtime.json / global.json / world/ 由其他 workflow 負責，不在此提交
+                  git add -A -- \
+                      ':(glob)public/data/*/outlook.json'
+
+                  if git diff --cached --quiet; then
+                    echo "No changes to commit"
+                    exit 0
+                  fi
+
+                  TW_TIME=$(TZ=Asia/Taipei date +"%Y-%m-%d %H:%M")
+                  git commit -m "🤖 chore(outlook): 更新未來展望分析師共識資料 - $TW_TIME"
+                  # 推之前 rebase，避免與 realtime / world 等 workflow 同時推送衝突（與 fetch-realtime.yml 相同策略）
+                  # --autostash：自動暫存未 stage 的變更，避免「cannot pull with rebase: unstaged changes」
+                  for i in $(seq 1 8); do
+                    git pull --rebase --autostash -X theirs origin main || true
+                    if git push; then
+                      echo "Push succeeded on attempt $i"
+                      exit 0
+                    fi
+                    echo "Push failed (attempt $i), retrying..."
+                    # 隨機退避，避免多支 workflow 同時重試再次相撞
+                    sleep $((RANDOM % 10 + 5))
+                  done
+                  echo "::error::Push failed after 8 attempts"
+                  exit 1
