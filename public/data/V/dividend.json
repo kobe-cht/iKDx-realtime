@@ -1,13 +1,5 @@
 [
   {
-    "CashDividendPaymentDate": "2016-11-16",
-    "CashEarningsDistribution": 0.165,
-    "CashExDividendTradingDate": "2016-11-16",
-    "StockEarningsDistribution": 0,
-    "StockExDividendTradingDate": "",
-    "date": "2016-11-16"
-  },
-  {
     "CashDividendPaymentDate": "2017-02-15",
     "CashEarningsDistribution": 0.165,
     "CashExDividendTradingDate": "2017-02-15",
@@ -318,5 +310,13 @@
     "StockEarningsDistribution": 0,
     "StockExDividendTradingDate": "",
     "date": "2026-08-11"
+  },
+  {
+    "CashDividendPaymentDate": "2026-11-10",
+    "CashEarningsDistribution": 0.78,
+    "CashExDividendTradingDate": "2026-11-10",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-11-10"
   }
 ]
