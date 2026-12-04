@@ -1,13 +1,5 @@
 [
   {
-    "CashDividendPaymentDate": "2016-12-19",
-    "CashEarningsDistribution": 2.09224383,
-    "CashExDividendTradingDate": "2016-11-25",
-    "StockEarningsDistribution": 0,
-    "StockExDividendTradingDate": "",
-    "date": "2016-12-03"
-  },
-  {
     "CashDividendPaymentDate": "2017-07-12",
     "CashEarningsDistribution": 0.30014721,
     "CashExDividendTradingDate": "2017-06-13",
