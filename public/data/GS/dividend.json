@@ -310,5 +310,13 @@
     "StockEarningsDistribution": 0,
     "StockExDividendTradingDate": "",
     "date": "2026-09-01"
+  },
+  {
+    "CashDividendPaymentDate": "2026-12-02",
+    "CashEarningsDistribution": 5,
+    "CashExDividendTradingDate": "2026-12-02",
+    "StockEarningsDistribution": 0,
+    "StockExDividendTradingDate": "",
+    "date": "2026-12-02"
   }
 ]
