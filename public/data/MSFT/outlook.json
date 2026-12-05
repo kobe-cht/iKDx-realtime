@@ -3,7 +3,7 @@
     "name": "微軟",
     "unit": "美元",
     "source": "Erste Group Bank / JPMorgan / stockanalysis.com 56 位分析師共識",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "note": "財年 6 月底結算；Azure 雲端為核心成長引擎",
     "years": [
         {
@@ -154,8 +154,8 @@
     "live": {
         "symbol": "MSFT",
         "currency": "USD",
-        "currentPrice": 492.85,
-        "targetMeanPrice": 637.3617,
+        "currentPrice": 450,
+        "targetMeanPrice": 636.17645,
         "targetLowPrice": 440,
         "targetHighPrice": 870,
         "recommendationKey": "strong_buy",
@@ -167,16 +167,16 @@
         "earningsGrowth": 0.323,
         "forwardEps": 24.22781,
         "trailingEps": 19.16,
-        "forwardPE": 20.342325,
-        "trailingPE": 25.72286,
+        "forwardPE": 18.546322,
+        "trailingPE": 23.486431,
         "dividendRate": 3.92,
-        "dividendYield": 0.008,
-        "currentYearEpsAvg": 20.02857,
-        "currentYearRevenueAvg": 395964321340,
-        "nextYearEpsAvg": 24.22781,
-        "nextYearRevenueAvg": 477996506320,
+        "dividendYield": 0.0087,
+        "currentYearEpsAvg": 20.08407,
+        "currentYearRevenueAvg": 395968682130,
+        "nextYearEpsAvg": 24.26357,
+        "nextYearRevenueAvg": 478476487810,
         "currentYearEndDate": "Wed Jun 30",
         "nextYearEndDate": "Fri Jun 30",
-        "fetchedAt": "2026-11-28T21:37:09.514Z"
+        "fetchedAt": "2026-12-05T21:45:53.469Z"
     }
 }

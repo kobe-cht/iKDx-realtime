@@ -3,7 +3,7 @@
     "name": "波克夏",
     "unit": "美元",
     "source": "StockAnalysis / MarketBeat / 24/7 Wall St / Forbes",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "note": "2025 年巴菲特退休，Greg Abel 接任 CEO；不配息",
     "years": [
         {
@@ -154,7 +154,7 @@
     "live": {
         "symbol": "BRK-B",
         "currency": "USD",
-        "currentPrice": 580.79,
+        "currentPrice": 581.95,
         "targetMeanPrice": 564.6667,
         "targetLowPrice": 510,
         "targetHighPrice": 628,
@@ -166,9 +166,9 @@
         "revenueGrowth": 0.112,
         "earningsGrowth": -0.276,
         "forwardEps": 22.81662,
-        "trailingEps": 35.82,
-        "forwardPE": 25.454689,
-        "trailingPE": 16.214127,
+        "trailingEps": 35.73,
+        "forwardPE": 25.505531,
+        "trailingPE": 16.287434,
         "dividendRate": null,
         "dividendYield": 0,
         "currentYearEpsAvg": 22.72563,
@@ -177,6 +177,6 @@
         "nextYearRevenueAvg": 422997500000,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-11-28T21:37:20.471Z"
+        "fetchedAt": "2026-12-05T21:46:04.393Z"
     }
 }

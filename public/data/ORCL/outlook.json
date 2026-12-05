@@ -3,7 +3,7 @@
     "name": "甲骨文",
     "unit": "美元",
     "source": "分析師共識（FactSet/WallStreetZen/Barchart/stockanalysis.com 44位）；管理層指引",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "note": "RPO 積壓達 $5,530 億（史上最大）；OCI AI 超級叢集主要供應商；$500B CapEx 承諾",
     "years": [
         {
@@ -161,7 +161,7 @@
     "live": {
         "symbol": "ORCL",
         "currency": "USD",
-        "currentPrice": 107.13,
+        "currentPrice": 97.52,
         "targetMeanPrice": 236.184,
         "targetLowPrice": 110,
         "targetHighPrice": 400,
@@ -173,17 +173,17 @@
         "revenueGrowth": 0.296,
         "earningsGrowth": 0.545,
         "forwardEps": 11.05881,
-        "trailingEps": 6.58,
-        "forwardPE": 9.687299,
-        "trailingPE": 16.281155,
+        "trailingEps": 6.38,
+        "forwardPE": 8.818308,
+        "trailingPE": 15.285266,
         "dividendRate": 2,
-        "dividendYield": 0.0187,
+        "dividendYield": 0.020499999,
         "currentYearEpsAvg": 8.15047,
-        "currentYearRevenueAvg": 90462336210,
+        "currentYearRevenueAvg": 90463140760,
         "nextYearEpsAvg": 11.05881,
         "nextYearRevenueAvg": 131818019210,
         "currentYearEndDate": "Mon May 31",
         "nextYearEndDate": "Wed May 31",
-        "fetchedAt": "2026-11-28T21:37:18.909Z"
+        "fetchedAt": "2026-12-05T21:46:02.843Z"
     }
 }

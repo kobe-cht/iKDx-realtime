@@ -3,7 +3,7 @@
     "name": "亞馬遜",
     "unit": "美元",
     "source": "Erste Group Bank / MarketBeat / stockanalysis.com 60 位分析師共識",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "note": "AWS 為核心利潤引擎；零售+雲端+AI 三大業務線",
     "years": [
         {
@@ -150,7 +150,7 @@
     "live": {
         "symbol": "AMZN",
         "currency": "USD",
-        "currentPrice": 254.12,
+        "currentPrice": 254.52,
         "targetMeanPrice": 326.34033,
         "targetLowPrice": 230,
         "targetHighPrice": 405,
@@ -163,16 +163,16 @@
         "earningsGrowth": -0.031,
         "forwardEps": 10.92608,
         "trailingEps": 12.37,
-        "forwardPE": 23.258112,
-        "trailingPE": 20.54325,
+        "forwardPE": 23.294724,
+        "trailingPE": 20.575586,
         "dividendRate": null,
         "dividendYield": 0,
-        "currentYearEpsAvg": 12.79857,
-        "currentYearRevenueAvg": 829232641140,
-        "nextYearEpsAvg": 10.67043,
-        "nextYearRevenueAvg": 960547943550,
+        "currentYearEpsAvg": 12.79864,
+        "currentYearRevenueAvg": 829231787740,
+        "nextYearEpsAvg": 10.67048,
+        "nextYearRevenueAvg": 960548419250,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-11-28T21:37:12.641Z"
+        "fetchedAt": "2026-12-05T21:45:56.621Z"
     }
 }

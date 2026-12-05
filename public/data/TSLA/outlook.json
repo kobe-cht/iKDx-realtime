@@ -3,7 +3,7 @@
     "name": "特斯拉",
     "unit": "美元",
     "source": "Erste Group Bank / Cantor Fitzgerald / stockanalysis.com 47 位分析師共識",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "note": "分析師分歧極大；機器人/自駕為最大變數",
     "years": [
         {
@@ -155,8 +155,8 @@
     "live": {
         "symbol": "TSLA",
         "currency": "USD",
-        "currentPrice": 400,
-        "targetMeanPrice": 419.05,
+        "currentPrice": 410.65,
+        "targetMeanPrice": 422.70853,
         "targetLowPrice": 128.11,
         "targetHighPrice": 600,
         "recommendationKey": "buy",
@@ -168,16 +168,16 @@
         "earningsGrowth": -0.436,
         "forwardEps": 2.15922,
         "trailingEps": 0.91,
-        "forwardPE": 184.86168,
-        "trailingPE": 439.56042,
+        "forwardPE": 189.67755,
+        "trailingPE": 451.2637,
         "dividendRate": null,
         "dividendYield": 0,
-        "currentYearEpsAvg": 1.72866,
-        "currentYearRevenueAvg": 107830119250,
-        "nextYearEpsAvg": 2.16378,
-        "nextYearRevenueAvg": 122315408100,
+        "currentYearEpsAvg": 1.72745,
+        "currentYearRevenueAvg": 107153792040,
+        "nextYearEpsAvg": 2.16499,
+        "nextYearRevenueAvg": 122349001880,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-11-28T21:37:17.342Z"
+        "fetchedAt": "2026-12-05T21:46:01.289Z"
     }
 }

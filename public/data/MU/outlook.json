@@ -3,7 +3,7 @@
     "name": "美光科技",
     "unit": "美元",
     "source": "Yahoo Finance 45 位分析師共識（2026-11-01）；公司財報",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-05",
     "note": "財年 8 月底結算；DRAM/HBM/NAND 記憶體龍頭，受 AI 資料中心需求帶動進入超級景氣循環；EPS 為 GAAP，以財年（FY）標示",
     "years": [
         {
@@ -104,8 +104,8 @@
     "live": {
         "symbol": "MU",
         "currency": "USD",
-        "currentPrice": 646.95,
-        "targetMeanPrice": 1529.6888,
+        "currentPrice": 727.08,
+        "targetMeanPrice": 1499.6888,
         "targetLowPrice": 361,
         "targetHighPrice": 3000,
         "recommendationKey": "strong_buy",
@@ -115,18 +115,18 @@
         "returnOnEquity": 0.8826,
         "revenueGrowth": 3.793,
         "earningsGrowth": 10.595,
-        "forwardEps": 204.98972,
-        "trailingEps": 79.98,
-        "forwardPE": 3.156012,
-        "trailingPE": 8.088897,
+        "forwardEps": 203.88693,
+        "trailingEps": 74.33,
+        "forwardPE": 3.5660942,
+        "trailingPE": 9.781784,
         "dividendRate": 0.6,
-        "dividendYield": 0.00090000004,
-        "currentYearEpsAvg": 175.08318,
-        "currentYearRevenueAvg": 275314170530,
-        "nextYearEpsAvg": 204.98972,
-        "nextYearRevenueAvg": 316395708050,
+        "dividendYield": 0.0008,
+        "currentYearEpsAvg": 174.62288,
+        "currentYearRevenueAvg": 274781505370,
+        "nextYearEpsAvg": 203.88693,
+        "nextYearRevenueAvg": 315292428810,
         "currentYearEndDate": "Tue Aug 31",
         "nextYearEndDate": "Thu Aug 31",
-        "fetchedAt": "2026-11-28T21:37:22.037Z"
+        "fetchedAt": "2026-12-05T21:46:05.949Z"
     }
 }
