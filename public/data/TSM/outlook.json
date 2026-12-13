@@ -3,7 +3,7 @@
     "name": "台積電ADR",
     "unit": "美元",
     "source": "公司官方指引（2026/7 法說會上修）+ FactSet／Citi 共識（台股 2330 數據依 1 ADR = 5 普通股、USD/TWD ≈ 31.7 換算）",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-13",
     "note": "EPS/股價單位：美元／每 ADR（1 ADR = 5 普通股）；營收：十億美元；ADR 通常較台股有溢價",
     "years": [
         {
@@ -155,11 +155,11 @@
     "live": {
         "symbol": "TSM",
         "currency": "USD",
-        "currentPrice": 358.41,
+        "currentPrice": 330.97,
         "targetMeanPrice": 590.09296,
         "targetLowPrice": 440,
         "targetHighPrice": 1000,
-        "recommendationKey": "none",
+        "recommendationKey": "strong_buy",
         "numberOfAnalystOpinions": 20,
         "grossMargins": 0.65846,
         "profitMargins": 0.51116,
@@ -168,16 +168,16 @@
         "earningsGrowth": 0.687,
         "forwardEps": 23.41529,
         "trailingEps": 15.43,
-        "forwardPE": 15.306664,
-        "trailingPE": 23.228127,
-        "dividendRate": 3.77,
-        "dividendYield": 0.0105,
+        "forwardPE": 14.134781,
+        "trailingPE": 21.449772,
+        "dividendRate": 4.03,
+        "dividendYield": 0.012200001,
         "currentYearEpsAvg": 17.50426,
-        "currentYearRevenueAvg": 5586709946670,
+        "currentYearRevenueAvg": 5586704271670,
         "nextYearEpsAvg": 23.41529,
-        "nextYearRevenueAvg": 7714642200890,
+        "nextYearRevenueAvg": 7714634664310,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-05T21:45:51.894Z"
+        "fetchedAt": "2026-12-13T05:32:17.676Z"
     }
 }

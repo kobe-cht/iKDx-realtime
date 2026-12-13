@@ -3,7 +3,7 @@
     "name": "元大金",
     "unit": "新台幣",
     "source": "Win 投資 / HelloSafe / 鉅亨網 / Yahoo Finance 分析師共識",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-13",
     "note": "EPS/股價單位：新台幣；連續 18 年穩定配息",
     "years": [
         {
@@ -154,11 +154,11 @@
     "live": {
         "symbol": "2885.TW",
         "currency": "TWD",
-        "currentPrice": 63.7,
+        "currentPrice": 59.4,
         "targetMeanPrice": 68.66,
         "targetLowPrice": 54.5,
         "targetHighPrice": 82,
-        "recommendationKey": "hold",
+        "recommendationKey": "none",
         "numberOfAnalystOpinions": 5,
         "grossMargins": 1,
         "profitMargins": 0.33203,
@@ -167,16 +167,16 @@
         "earningsGrowth": 0.451,
         "forwardEps": 5.02699,
         "trailingEps": 2.63,
-        "forwardPE": 12.992735,
-        "trailingPE": 24.220531,
+        "forwardPE": 12.115674,
+        "trailingPE": 22.58555,
         "dividendRate": 1.73,
-        "dividendYield": 0.0272,
+        "dividendYield": 0.0291,
         "currentYearEpsAvg": 4.85836,
         "currentYearRevenueAvg": 196348323990,
         "nextYearEpsAvg": 4.90274,
         "nextYearRevenueAvg": 203270658960,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-05T21:45:45.579Z"
+        "fetchedAt": "2026-12-13T05:32:11.379Z"
     }
 }

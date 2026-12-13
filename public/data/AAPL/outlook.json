@@ -3,7 +3,7 @@
     "name": "蘋果",
     "unit": "美元",
     "source": "Erste Group Bank / KeyBanc / stockanalysis.com 46 位分析師共識",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-13",
     "note": "財年 9 月底結算；25 億台裝置生態系為護城河",
     "years": [
         {
@@ -155,8 +155,8 @@
     "live": {
         "symbol": "AAPL",
         "currency": "USD",
-        "currentPrice": 345.87,
-        "targetMeanPrice": 347.35843,
+        "currentPrice": 338.65,
+        "targetMeanPrice": 349.41104,
         "targetLowPrice": 250,
         "targetHighPrice": 425,
         "recommendationKey": "buy",
@@ -166,18 +166,18 @@
         "returnOnEquity": 1.42257,
         "revenueGrowth": 0.117,
         "earningsGrowth": 0.141,
-        "forwardEps": 10.57273,
+        "forwardEps": 10.57294,
         "trailingEps": 8.98,
-        "forwardPE": 32.713406,
-        "trailingPE": 38.51559,
+        "forwardPE": 32.02988,
+        "trailingPE": 37.711582,
         "dividendRate": 1.08,
-        "dividendYield": 0.0031,
-        "currentYearEpsAvg": 9.42944,
-        "currentYearRevenueAvg": 528236958590,
-        "nextYearEpsAvg": 10.59913,
-        "nextYearRevenueAvg": 571120334580,
+        "dividendYield": 0.0032,
+        "currentYearEpsAvg": 9.43394,
+        "currentYearRevenueAvg": 528662792630,
+        "nextYearEpsAvg": 10.5986,
+        "nextYearRevenueAvg": 571336260870,
         "currentYearEndDate": "Thu Sep 30",
         "nextYearEndDate": "Sat Sep 30",
-        "fetchedAt": "2026-12-05T21:45:59.733Z"
+        "fetchedAt": "2026-12-13T05:32:25.541Z"
     }
 }
