@@ -3,7 +3,7 @@
     "name": "輝達",
     "unit": "美元",
     "source": "UBS / stockanalysis.com 61 位分析師共識（2026/8）",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-19",
     "note": "財年 1 月底結算；後復權 EPS",
     "years": [
         {
@@ -154,8 +154,8 @@
     "live": {
         "symbol": "NVDA",
         "currency": "USD",
-        "currentPrice": 127.53,
-        "targetMeanPrice": 233.15932,
+        "currentPrice": 141.22,
+        "targetMeanPrice": 231.21103,
         "targetLowPrice": 135,
         "targetHighPrice": 350,
         "recommendationKey": "buy",
@@ -165,18 +165,18 @@
         "returnOnEquity": 1.17364,
         "revenueGrowth": 1.032,
         "earningsGrowth": 1.077,
-        "forwardEps": 16.65172,
-        "trailingEps": 9.31,
-        "forwardPE": 7.658668,
-        "trailingPE": 13.6981735,
+        "forwardEps": 16.62243,
+        "trailingEps": 9.54,
+        "forwardPE": 8.495749,
+        "trailingPE": 14.802936,
         "dividendRate": 1,
-        "dividendYield": 0.0078,
-        "currentYearEpsAvg": 9.65545,
+        "dividendYield": 0.0073,
+        "currentYearEpsAvg": 9.64922,
         "currentYearRevenueAvg": 423218221840,
-        "nextYearEpsAvg": 16.65172,
-        "nextYearRevenueAvg": 726526676760,
+        "nextYearEpsAvg": 16.62243,
+        "nextYearRevenueAvg": 725818778320,
         "currentYearEndDate": "Sun Jan 31",
         "nextYearEndDate": "Mon Jan 31",
-        "fetchedAt": "2026-12-13T05:32:16.104Z"
+        "fetchedAt": "2026-12-19T18:09:34.003Z"
     }
 }

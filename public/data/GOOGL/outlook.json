@@ -3,7 +3,7 @@
     "name": "谷歌",
     "unit": "美元",
     "source": "Citizens / KeyBanc / TipRanks / stockanalysis.com 64 位分析師共識",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-19",
     "note": "含廣告、GCP 雲端、YouTube；2024 年首次發股息",
     "years": [
         {
@@ -156,8 +156,8 @@
     "live": {
         "symbol": "GOOGL",
         "currency": "USD",
-        "currentPrice": 268.85,
-        "targetMeanPrice": 392.16037,
+        "currentPrice": 282.49,
+        "targetMeanPrice": 391.43307,
         "targetLowPrice": 300,
         "targetHighPrice": 500,
         "recommendationKey": "strong_buy",
@@ -168,17 +168,17 @@
         "revenueGrowth": 0.247,
         "earningsGrowth": -0.262,
         "forwardEps": 15.40719,
-        "trailingEps": 18.94,
-        "forwardPE": 17.449646,
-        "trailingPE": 14.194826,
+        "trailingEps": 19.15,
+        "forwardPE": 18.345425,
+        "trailingPE": 14.751436,
         "dividendRate": 0.88,
-        "dividendYield": 0.0033000002,
-        "currentYearEpsAvg": 19.53501,
-        "currentYearRevenueAvg": 499641254860,
-        "nextYearEpsAvg": 14.88784,
-        "nextYearRevenueAvg": 638296740580,
+        "dividendYield": 0.0031,
+        "currentYearEpsAvg": 19.53363,
+        "currentYearRevenueAvg": 499616513880,
+        "nextYearEpsAvg": 14.8835,
+        "nextYearRevenueAvg": 638170840580,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-13T05:32:20.823Z"
+        "fetchedAt": "2026-12-19T18:09:38.676Z"
     }
 }

@@ -3,7 +3,7 @@
     "name": "鴻海",
     "unit": "新台幣",
     "source": "Yahoo Finance 分析師共識（20 位）+ 富邦投顧",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-19",
     "note": "EPS/股價單位：新台幣；AI 伺服器代工龍頭，3+3 策略",
     "years": [
         {
@@ -148,8 +148,8 @@
     "live": {
         "symbol": "2317.TW",
         "currency": "TWD",
-        "currentPrice": 206,
-        "targetMeanPrice": 340.9,
+        "currentPrice": 222.5,
+        "targetMeanPrice": 337.4,
         "targetLowPrice": 267,
         "targetHighPrice": 435,
         "recommendationKey": "strong_buy",
@@ -159,18 +159,18 @@
         "returnOnEquity": 0.13494,
         "revenueGrowth": 0.465,
         "earningsGrowth": 0.338,
-        "forwardEps": 24.36448,
-        "trailingEps": 16.42,
-        "forwardPE": 8.454931,
-        "trailingPE": 12.545676,
+        "forwardEps": 24.86659,
+        "trailingEps": 16.91,
+        "forwardPE": 8.947748,
+        "trailingPE": 13.157895,
         "dividendRate": 7.17,
-        "dividendYield": 0.0348,
-        "currentYearEpsAvg": 19.42533,
-        "currentYearRevenueAvg": 11201782058290,
-        "nextYearEpsAvg": 24.36448,
-        "nextYearRevenueAvg": 14668304847370,
+        "dividendYield": 0.0322,
+        "currentYearEpsAvg": 19.75907,
+        "currentYearRevenueAvg": 11200674061930,
+        "nextYearEpsAvg": 24.86659,
+        "nextYearRevenueAvg": 14697236652940,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-13T05:32:12.955Z"
+        "fetchedAt": "2026-12-19T18:09:30.871Z"
     }
 }

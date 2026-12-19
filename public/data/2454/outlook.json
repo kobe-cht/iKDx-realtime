@@ -3,7 +3,7 @@
     "name": "聯發科",
     "unit": "新台幣",
     "source": "FactSet 26 位分析師共識 + SemiAnalysis TPU 出貨預測（2026/8）",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-19",
     "note": "EPS/股價單位：新台幣；股利殖利率約 6%+",
     "years": [
         {
@@ -155,7 +155,7 @@
     "live": {
         "symbol": "2454.TW",
         "currency": "TWD",
-        "currentPrice": 3485,
+        "currentPrice": 3630,
         "targetMeanPrice": 6126.115,
         "targetLowPrice": 4000,
         "targetHighPrice": 10400,
@@ -168,16 +168,16 @@
         "earningsGrowth": 0.104,
         "forwardEps": 154.6685,
         "trailingEps": 62.2,
-        "forwardPE": 22.53206,
-        "trailingPE": 56.02894,
+        "forwardPE": 23.470068,
+        "trailingPE": 58.360126,
         "dividendRate": 53.5,
-        "dividendYield": 0.0154,
-        "currentYearEpsAvg": 73.11005,
+        "dividendYield": 0.0147,
+        "currentYearEpsAvg": 73.1197,
         "currentYearRevenueAvg": 686535566430,
-        "nextYearEpsAvg": 155.35933,
+        "nextYearEpsAvg": 155.35577,
         "nextYearRevenueAvg": 1197651249770,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-13T05:32:08.234Z"
+        "fetchedAt": "2026-12-19T18:09:26.165Z"
     }
 }

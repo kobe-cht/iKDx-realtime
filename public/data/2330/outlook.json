@@ -3,7 +3,7 @@
     "name": "台積電",
     "unit": "新台幣",
     "source": "公司官方指引（2026/7 法說會上修）+ FactSet／Citi 共識",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-19",
     "note": "EPS/股價單位：新台幣；營收：十億新台幣",
     "years": [
         {
@@ -154,8 +154,8 @@
     "live": {
         "symbol": "2330.TW",
         "currency": "TWD",
-        "currentPrice": 2010,
-        "targetMeanPrice": 3417,
+        "currentPrice": 2125,
+        "targetMeanPrice": 3422.7144,
         "targetLowPrice": 2700,
         "targetHighPrice": 5000,
         "recommendationKey": "strong_buy",
@@ -165,18 +165,18 @@
         "returnOnEquity": 0.4186,
         "revenueGrowth": 0.509,
         "earningsGrowth": 0.687,
-        "forwardEps": 149.95303,
+        "forwardEps": 149.95908,
         "trailingEps": 97.47,
-        "forwardPE": 13.404197,
-        "trailingPE": 20.621729,
+        "forwardPE": 14.170533,
+        "trailingPE": 21.80158,
         "dividendRate": 26,
-        "dividendYield": 0.0128999995,
+        "dividendYield": 0.012200001,
         "currentYearEpsAvg": 110.70286,
-        "currentYearRevenueAvg": 5586704271670,
-        "nextYearEpsAvg": 149.95303,
-        "nextYearRevenueAvg": 7714634664310,
+        "currentYearRevenueAvg": 5589903689440,
+        "nextYearEpsAvg": 149.95908,
+        "nextYearRevenueAvg": 7720999411120,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-13T05:32:06.660Z"
+        "fetchedAt": "2026-12-19T18:09:24.607Z"
     }
 }

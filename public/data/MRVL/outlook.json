@@ -3,7 +3,7 @@
     "name": "邁威爾科技",
     "unit": "美元",
     "source": "Yahoo Finance 44 位分析師共識（2026-11-01）；公司財報",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-19",
     "note": "財年 1 月底結算；AI 客製化晶片（XPU/ASIC）、資料中心光互連與網通晶片；EPS 為 Non-GAAP，以財年（FY）標示",
     "years": [
         {
@@ -80,8 +80,8 @@
     "live": {
         "symbol": "MRVL",
         "currency": "USD",
-        "currentPrice": 148.86,
-        "targetMeanPrice": 254.33058,
+        "currentPrice": 175.2,
+        "targetMeanPrice": 254.8569,
         "targetLowPrice": 145,
         "targetHighPrice": 370,
         "recommendationKey": "strong_buy",
@@ -93,16 +93,16 @@
         "earningsGrowth": -0.659,
         "forwardEps": 8.65334,
         "trailingEps": 1.6,
-        "forwardPE": 17.182531,
-        "trailingPE": 93.0375,
+        "forwardPE": 20.217197,
+        "trailingPE": 109.5,
         "dividendRate": 0.24,
-        "dividendYield": 0.0016,
+        "dividendYield": 0.0014,
         "currentYearEpsAvg": 4.34378,
         "currentYearRevenueAvg": 12203452520,
-        "nextYearEpsAvg": 8.66345,
-        "nextYearRevenueAvg": 21975535440,
+        "nextYearEpsAvg": 8.66589,
+        "nextYearRevenueAvg": 21980137900,
         "currentYearEndDate": "Sun Jan 31",
         "nextYearEndDate": "Mon Jan 31",
-        "fetchedAt": "2026-12-13T05:32:33.430Z"
+        "fetchedAt": "2026-12-19T18:09:51.158Z"
     }
 }
