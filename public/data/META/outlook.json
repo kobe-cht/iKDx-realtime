@@ -3,7 +3,7 @@
     "name": "Meta",
     "unit": "美元",
     "source": "Erste Group Bank / BofA / stockanalysis.com 62 位分析師共識",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-26",
     "note": "廣告為主要營收；Reality Labs 元宇宙投資長期未獲利",
     "years": [
         {
@@ -149,8 +149,8 @@
     "live": {
         "symbol": "META",
         "currency": "USD",
-        "currentPrice": 712.46,
-        "targetMeanPrice": 841.3071,
+        "currentPrice": 736.89,
+        "targetMeanPrice": 840.88336,
         "targetLowPrice": 685,
         "targetHighPrice": 1050,
         "recommendationKey": "strong_buy",
@@ -160,18 +160,18 @@
         "returnOnEquity": 0.32264,
         "revenueGrowth": 0.261,
         "earningsGrowth": 2.648,
-        "forwardEps": 35.55798,
+        "forwardEps": 35.55736,
         "trailingEps": 29.31,
-        "forwardPE": 20.03692,
-        "trailingPE": 24.307747,
+        "forwardPE": 20.723978,
+        "trailingPE": 25.14125,
         "dividendRate": 2.1,
-        "dividendYield": 0.003,
-        "currentYearEpsAvg": 28.99125,
-        "currentYearRevenueAvg": 256903515280,
-        "nextYearEpsAvg": 33.70931,
-        "nextYearRevenueAvg": 313324564430,
+        "dividendYield": 0.0029,
+        "currentYearEpsAvg": 28.99875,
+        "currentYearRevenueAvg": 256861124270,
+        "nextYearEpsAvg": 33.68615,
+        "nextYearRevenueAvg": 313419044920,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-19T18:09:41.786Z"
+        "fetchedAt": "2026-12-26T18:40:27.545Z"
     }
 }

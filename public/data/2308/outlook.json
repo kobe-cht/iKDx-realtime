@@ -3,7 +3,7 @@
     "name": "台達電",
     "unit": "新台幣",
     "source": "Yahoo Finance 分析師共識（22 位）+ 2026 Q3 財報 + 產業報告",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-26",
     "note": "EPS/股價單位：新台幣；AI 伺服器電源解決方案領導廠",
     "years": [
         {
@@ -149,7 +149,7 @@
     "live": {
         "symbol": "2308.TW",
         "currency": "TWD",
-        "currentPrice": 1050,
+        "currentPrice": 1035,
         "targetMeanPrice": 2141.8572,
         "targetLowPrice": 1260,
         "targetHighPrice": 4120,
@@ -160,18 +160,18 @@
         "returnOnEquity": 0.28527,
         "revenueGrowth": 0.311,
         "earningsGrowth": 0.263,
-        "forwardEps": 60.01718,
+        "forwardEps": 60.01028,
         "trailingEps": 33.24,
-        "forwardPE": 17.497002,
-        "trailingPE": 31.588446,
+        "forwardPE": 17.247046,
+        "trailingPE": 31.137182,
         "dividendRate": 11.6,
-        "dividendYield": 0.011,
+        "dividendYield": 0.0112,
         "currentYearEpsAvg": 37.89249,
         "currentYearRevenueAvg": 758381080570,
         "nextYearEpsAvg": 60.01028,
         "nextYearRevenueAvg": 1061568763620,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-19T18:09:27.724Z"
+        "fetchedAt": "2026-12-26T18:40:13.181Z"
     }
 }

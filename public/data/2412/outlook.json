@@ -3,7 +3,7 @@
     "name": "中華電",
     "unit": "新台幣",
     "source": "Yahoo Finance 分析師共識（6 位）+ 公司法說會（2026/11/4，Q3 財報）",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-26",
     "note": "EPS/股價單位：新台幣；台灣最大電信商，高股息防禦標的",
     "years": [
         {
@@ -151,11 +151,11 @@
     "live": {
         "symbol": "2412.TW",
         "currency": "TWD",
-        "currentPrice": 172.5,
+        "currentPrice": 170,
         "targetMeanPrice": 146.66667,
         "targetLowPrice": 129,
         "targetHighPrice": 160,
-        "recommendationKey": "hold",
+        "recommendationKey": "none",
         "numberOfAnalystOpinions": 6,
         "grossMargins": 0.3682,
         "profitMargins": 0.16606002,
@@ -164,16 +164,16 @@
         "earningsGrowth": 0.294,
         "forwardEps": 5.51868,
         "trailingEps": 5.44,
-        "forwardPE": 31.257475,
-        "trailingPE": 31.709558,
+        "forwardPE": 30.804466,
+        "trailingPE": 31.25,
         "dividendRate": 5.2,
-        "dividendYield": 0.0301,
+        "dividendYield": 0.0306,
         "currentYearEpsAvg": 5.35999,
         "currentYearRevenueAvg": 257308943590,
         "nextYearEpsAvg": 5.51868,
         "nextYearRevenueAvg": 259920063760,
         "currentYearEndDate": "Thu Dec 31",
         "nextYearEndDate": "Fri Dec 31",
-        "fetchedAt": "2026-12-19T18:09:32.433Z"
+        "fetchedAt": "2026-12-26T18:40:17.870Z"
     }
 }
