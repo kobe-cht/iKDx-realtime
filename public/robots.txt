@@ -1,0 +1,5 @@
+# 本站只提供資料檔給自家網站使用，禁止任何爬蟲抓取、AI 訓練或重新發佈。
+# Data files for first-party apps only. Crawling, AI/ML training, TDM and redistribution are prohibited.
+
+User-agent: *
+Disallow: /

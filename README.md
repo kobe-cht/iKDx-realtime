@@ -212,3 +212,9 @@ npm run crawl:master-index    # 只重建 public/data/index.json，不連網
 - 世界行情（`fetch-world-realtime.yml`）：平日（UTC）每 10 分鐘、週末每小時
 
 也可以透過 GitHub Actions 頁面手動觸發。
+
+## 版權與防盜
+
+- **版權**：爬蟲程式與產出的資料檔都保留一切權利（`LICENSE`，`package.json` 的 `license` 是 `UNLICENSED`），禁止複製、重新發佈與用於 AI 訓練。注意：改成 `UNLICENSED` 之前已經以 MIT 授權取得的版本，對方仍可依 MIT 使用。
+- **擋爬蟲**：`public/robots.txt` 禁止所有爬蟲；`public/_headers` 對全站加上 `X-Robots-Tag: noindex, nofollow, noai, noimageai` 與 `tdm-reservation: 1`。
+- `/data/*` 目前仍是 `Access-Control-Allow-Origin: *`（股市村、iKDx 網站與 App 都跨網域讀取），任何網站都能直接讀。

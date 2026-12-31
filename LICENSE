@@ -1,0 +1,30 @@
+iKDx-realtime
+Copyright (c) 2025-2026 謝銘泰. All rights reserved.
+版權所有 (c) 2025-2026 謝銘泰，保留一切權利。
+
+本專案的原始碼、介面設計、圖示、文字與資料檔（以下合稱「本作品」）均受著作權法保護。
+未經著作權人事前書面同意，不得：
+
+1. 複製、修改、改作、散布、公開傳輸、轉授權或販售本作品的全部或一部分；
+2. 以本作品架設相同或類似的網站、App 或服務；
+3. 將本作品用於人工智慧或機器學習模型的訓練、微調、評測，或進行文字與資料探勘
+   （Text and Data Mining，依歐盟 DSM 指令（Directive (EU) 2019/790）第 4 條明確保留此權利）；
+4. 以爬蟲、腳本或其它自動化方式大量擷取本作品或其資料檔。
+
+在網站上依正常方式瀏覽與使用，不在此限。
+本專案內含的第三方套件與素材（例如 node_modules、vendor/ 下的函式庫、Microsoft Fluent Emoji 圖檔）依各自原本的授權條款。
+
+The source code, UI design, graphics, text and data files of this project (the "Work")
+are proprietary and protected by copyright law. Without prior written permission from
+the copyright holder, you may not:
+
+1. copy, modify, adapt, distribute, publicly transmit, sublicense or sell the Work, in whole or in part;
+2. use the Work to build an identical or similar website, app or service;
+3. use the Work to train, fine-tune or evaluate any AI / machine learning model, or perform
+   text and data mining (rights expressly reserved under Article 4 of Directive (EU) 2019/790);
+4. scrape or bulk-download the Work or its data files by crawlers, scripts or other automated means.
+
+Normal browsing and use of the website is permitted.
+Third-party libraries and assets included in this project remain under their own licenses.
+
+Work ID: RT-8f8c7d641b32
